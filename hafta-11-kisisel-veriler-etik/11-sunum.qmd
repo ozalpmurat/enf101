@@ -24,6 +24,10 @@ Kimliği **belirli veya belirlenebilir** bir kişiye ilişkin her türlü bilgid
 
 Önemli olan tek başına tanımlaması değil; **başka bilgilerle birleşince** sizi tanımlayabilmesidir.
 
+## Tek Başına mı, Birleşince mi?
+
+![](gorseller/diagram-kisisel-veri.png){width=92%}
+
 ## Kişisel Veri Örnekleri
 
 | Veri | Neden |
@@ -35,7 +39,16 @@ Kimliği **belirli veya belirlenebilir** bir kişiye ilişkin her türlü bilgid
 | Fotoğraf, ses kaydı | Biyometrik |
 | Sağlık, banka bilgisi | **Özel nitelikli** |
 
+## Görüntüler de Kişisel Veridir
+
+Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel veridir.
+
+![](gorseller/foto-guvenlik-kamerasi.jpg){width=62%}
+
 ## Özel Nitelikli Veri
+
+::: {.columns}
+::: {.column width="54%"}
 
 Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti…
 
@@ -43,6 +56,20 @@ Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
 
 ::: {.callout-warning}
 **Özel nitelikli veriler daha sıkı korunur.** Sağlık, din, etnik köken ve biyometrik veriler bu kapsamdadır; işlenmeleri özel şartlara bağlıdır.
+:::
+
+:::
+
+::: {.column width="42%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=5.4cm,keepaspectratio]{gorseller/foto-parmak-izi.jpg}\\[-1mm]
+{\scriptsize\emph{Parmak izi: biyometrik veri}}
+\end{center}
+```
+
+:::
 :::
 
 # KVKK
@@ -55,6 +82,12 @@ Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
 | İlgili kişi | Verisi işlenen — **siz** |
 | Veri işleme | Toplama, saklama, paylaşma |
 
+## Verinin İşlenmesi
+
+![](gorseller/diagram-kvkk-veri-isleme.png){width=94%}
+
+Toplama, kaydetme, saklama, paylaşma ve silme — hepsi "veri işleme" sayılır.
+
 ## İlgili Kişinin Hakları
 
 - İşlenip işlenmediğini **öğrenme**
@@ -66,11 +99,28 @@ Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
 
 ## Hakkınızı Nasıl Kullanırsınız?
 
+::: {.columns}
+::: {.column width="54%"}
+
 Veri sorumlusuna **yazılı başvuru** ile.
 
 Yanıt gelmezse **Kişisel Verileri Koruma Kurulu**'na şikâyet edilebilir.
 
 Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
+
+:::
+
+::: {.column width="42%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=5.4cm,keepaspectratio]{gorseller/ekran-kvkk-aydinlatma.png}\\[-1mm]
+{\scriptsize\emph{Aydınlatma metni ve başvuru formu (yer tutucu)}}
+\end{center}
+```
+
+:::
+:::
 
 # Dijital Ayak İzi
 
@@ -87,9 +137,28 @@ Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 
 ## Üç Özellik
 
+::: {.columns}
+::: {.column width="52%"}
+
 - **Kalıcı:** Silinse de kopyalanmış olabilir
 - **Aranabilir:** Yıllar sonra çıkabilir
 - **Birleştirilebilir:** Farklı kaynaklar birleştirilir
+
+Etkinlik geçmişi bunun somut bir örneğidir.
+
+:::
+
+::: {.column width="44%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-arama-gecmisi.png}\\[-1mm]
+{\scriptsize\emph{Etkinlik geçmişi (yer tutucu)}}
+\end{center}
+```
+
+:::
+:::
 
 ## İş Hayatında
 
@@ -101,17 +170,51 @@ Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 
 ## Uygulama İzinlerini Sorgulayın
 
+::: {.columns}
+::: {.column width="52%"}
+
 - **Gerekli mi?** İşi için şart mı?
 - **Orantılı mı?** Fener uygulaması konumu neden ister?
 - **Ne zaman?** "Yalnızca kullanırken" daha güvenli
 
+:::
+
+::: {.column width="44%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-uygulama-izinleri.png}\\[-1mm]
+{\scriptsize\emph{Uygulama izinleri ekranı (yer tutucu)}}
+\end{center}
+```
+
+:::
+:::
+
 ## Sosyal Medya Ayarları
+
+::: {.columns}
+::: {.column width="52%"}
 
 - **Profil görünürlüğü**
 - **Konum paylaşımını kapatın**
 - **Etiketleme onayı** isteyin
 - **Eski paylaşımları** gözden geçirin
 - **Üçüncü taraf erişimleri** kaldırın
+
+:::
+
+::: {.column width="44%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-gizlilik-ayarlari.png}\\[-1mm]
+{\scriptsize\emph{Gizlilik ayarları ekranı (yer tutucu)}}
+\end{center}
+```
+
+:::
+:::
 
 # Telif ve Lisans
 
@@ -124,6 +227,10 @@ Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 | Telifli | İzin gerekir |
 | Creative Commons | Şartlara uyarak kullanım |
 | Kamu malı (CC0) | Serbest, atıf gerekmez |
+
+## Creative Commons Koşulları
+
+![](gorseller/diagram-cc-lisanslar.png){width=88%}
 
 ## Sık Yapılan Telif Hataları
 
@@ -155,6 +262,10 @@ Lisans ayrı, atıf ayrı bir konudur. İkisi de gerekir.
 - **Zarar vermeyin** — hedef gösterme, taciz, iftira
 - **Gizliliğe saygı gösterin**
 - **Erişilebilirliği düşünün**
+
+## Yap / Yapma
+
+![](gorseller/diagram-dijital-etik.png){width=92%}
 
 # Kapanış
 

@@ -35,6 +35,8 @@ Bu hafta iki soruya cevap arıyoruz: **Bu veriler kimin, nasıl korunur?** ve **
 
 **Kişisel veri**, kimliği belirli veya belirlenebilir bir kişiye ilişkin her türlü bilgidir. Önemli olan, o bilginin tek başına sizi tanımlaması değil; **başka bilgilerle birleştiğinde** sizi tanımlayabilmesidir.
 
+![Tek başına zararsız görünen bilgiler birleşince kimliği belirlenebilir kişiyi oluşturur.](gorseller/diagram-kisisel-veri.png){width=88%}
+
 | Kişisel veri | Neden kişisel veri |
 |:---|:---|
 | Ad, soyad | Doğrudan kimlik |
@@ -46,6 +48,8 @@ Bu hafta iki soruya cevap arıyoruz: **Bu veriler kimin, nasıl korunur?** ve **
 | Fotoğraf, ses kaydı | Biyometrik veri |
 | Sağlık ve banka bilgileri | **Özel nitelikli** kişisel veri |
 
+![Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel veridir.](gorseller/foto-guvenlik-kamerasi.jpg){width=56%}
+
 ::: {.callout-warning}
 ## Özel nitelikli kişisel veri
 
@@ -53,6 +57,8 @@ Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **
 
 Bu tür bilgileri çevrimiçi ortamda paylaşırken çok daha dikkatli olmak gerekir.
 :::
+
+![Biyometrik veriler (örneğin parmak izi) özel nitelikli kişisel veridir.](gorseller/foto-parmak-izi.jpg){width=48%}
 
 # KVKK: Kişisel Verilerin Korunması
 
@@ -63,6 +69,8 @@ Bu tür bilgileri çevrimiçi ortamda paylaşırken çok daha dikkatli olmak ger
 | **Veri sorumlusu** | Veriyi işleyen kurum veya kişi (örneğin üniversiteniz) |
 | **İlgili kişi** | Verisi işlenen kişi — yani **siz** |
 | **Veri işleme** | Toplama, kaydetme, saklama, paylaşma, silme |
+
+![Kişisel verinin işlenmesi: toplamadan silmeye kadar bütün adımlar "veri işleme" sayılır.](gorseller/diagram-kvkk-veri-isleme.png){width=88%}
 
 ## İlkeler
 
@@ -88,6 +96,8 @@ Veri sorumlusuna (örneğin üniversitenize) yazılı başvurarak bu haklarını
 Kurumsal web sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" başlıkları altında bu bilgiler bulunur.
 :::
 
+![Kurumsal sitelerde "Aydınlatma Metni" ve "Başvuru Formu" bölümleri (yer tutucu).](gorseller/ekran-kvkk-aydinlatma.png){width=60%}
+
 # Dijital Ayak İzi
 
 **Dijital ayak izi**, çevrimiçi ortamda yaptığınız her şeyin bıraktığı izdir.
@@ -104,6 +114,8 @@ Ayak izinin üç özelliği onu önemli kılar:
 - **Kalıcıdır:** Paylaştığınız şey silinse de kopyalanmış olabilir.
 - **Aranabilir:** Yıllar sonra bile bir arama sonucunda çıkabilir.
 - **Birleştirilebilir:** Farklı kaynaklardaki veriler birleştirilerek sizinle ilişkilendirilebilir.
+
+![Tarayıcı ve hesap etkinlik geçmişi, dijital ayak izinin somut bir örneğidir (yer tutucu).](gorseller/ekran-arama-gecmisi.png){width=60%}
 
 ::: {.callout-warning}
 ## Üniversite ve iş hayatında
@@ -123,6 +135,8 @@ Bir uygulama yüklediğinizde çeşitli izinler ister: konum, kamera, mikrofon, 
 - **Orantılı mı?** Bir fener uygulaması konumunuzu neden istiyor?
 - **Ne zaman?** "Yalnızca kullanırken" seçeneği, "her zaman"dan daha güvenlidir.
 
+![Bir uygulamanın istediği izinler: konum, kamera, mikrofon, kişiler (yer tutucu).](gorseller/ekran-uygulama-izinleri.png){width=56%}
+
 ## Sosyal medya gizlilik ayarları
 
 - Profilinizin **kimlere göründüğünü** belirleyin.
@@ -130,6 +144,8 @@ Bir uygulama yüklediğinizde çeşitli izinler ister: konum, kamera, mikrofon, 
 - **Etiketleme onayı** isteyin; başkaları sizi izniniz olmadan etiketlemesin.
 - Eski paylaşımlarınızın görünürlüğünü **gözden geçirin**.
 - **Üçüncü taraf uygulamalara** verilen erişimleri kontrol edin ve gereksizleri kaldırın.
+
+![Sosyal medya hesabının gizlilik ayarları ekranı (yer tutucu).](gorseller/ekran-gizlilik-ayarlari.png){width=56%}
 
 # Telif Hakkı ve Lisanslar
 
@@ -142,6 +158,8 @@ Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi ko
 | **Telifli** (izin verilmemiş) | Kullanamazsınız; izin almanız gerekir |
 | **Creative Commons** | Lisans şartlarına uyarak kullanabilirsiniz (genellikle atıf) |
 | **Kamu malı (CC0)** | Serbestçe kullanabilirsiniz; atıf gerekmez |
+
+![Creative Commons lisansını oluşturan dört koşul ve en yaygın örnekleri.](gorseller/diagram-cc-lisanslar.png){width=84%}
 
 ::: {.callout-warning}
 ## Sık yapılan telif hataları
@@ -173,6 +191,8 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir.
 - **Zarar vermeyin.** Kişileri hedef göstermek, taciz etmek, iftira etmek.
 - **Gizliliğe saygı gösterin.** Başkalarının özel bilgilerini paylaşmayın.
 - **Erişilebilirliği düşünün.** Hazırladığınız belge ve sunular herkes için erişilebilir olsun.
+
+![Dijital ortamda yapılması ve yapılmaması gereken davranışlar.](gorseller/diagram-dijital-etik.png){width=92%}
 
 # Uygulama: Dijital Ayak İzinizi İnceleyin
 
@@ -225,5 +245,6 @@ Bu uygulama notla değerlendirilmez. Amacı, dijital ayak iziniz ve gizlilik aya
 - **Creative Commons** — lisans türleri ve arama araçları. (creativecommons.org)
 - **BTK** — İnternet'in bilinçli ve güvenli kullanımına ilişkin yayınlar. (btk.gov.tr)
 - **W3C Erişilebilirlik Girişimi** — erişilebilirlik ilkeleri. (w3.org/WAI)
+- **Görsel kaynakları:** Güvenlik kamerası — *Surveillance camera*, Neslihan Turan, CC0 (Wikimedia Commons). Parmak izi görseli — *Fingerprint Scanner*, mikemacmarketing, CC BY 2.0 (Wikimedia Commons). Bu haftanın şemaları (kişisel verinin birleşmesi, veri işleme adımları, dijital ayak izi, telif basamakları, Creative Commons koşulları, dijital etik) bu ders için hazırlanmıştır. Ekran görüntüsü yer tutucuları, gerçek görüntü konulana kadar belgede durur.
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
