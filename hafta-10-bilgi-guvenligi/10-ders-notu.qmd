@@ -82,8 +82,9 @@ Bütün parolaları akılda tutmak mümkün değildir. **Parola yöneticisi** ya
 - Bunları şifreli bir kasada saklar
 - Yalnızca **bir ana parolayı** hatırlamanız yeterlidir
 - Parolaları siteye otomatik doldurur
+- Bilgisayarda **tarayıcı eklentisi** (Firefox, Chrome, Safari ve diğerleri), telefonda **mobil uygulama** (Android, iOS) olarak çalışır; kasa bütün cihazlarınızda eşitlenir
 
-![Ücretsiz bir parola yöneticisi (Proton Pass, Firefox eklentisi): kayıtlı hesaplar ve şifreli kasası.](gorseller/ekran-parola-yoneticisi.png){width=62%}
+![Ücretsiz bir parola yöneticisi (Proton Pass): kayıtlı hesaplar ve şifreli kasası. Görselde Firefox eklentisi görülüyor.](gorseller/ekran-parola-yoneticisi.png){width=62%}
 
 ## Çok adımlı doğrulama (MFA)
 
@@ -185,7 +186,7 @@ Zombi bilgisayarlar genellikle toplu hâlde kullanılır. Bir İnternet sitesini
 
 Bu nedenle "Bilgisayarımda önemli bir veri yok, güvenlik beni ilgilendirmez." demek yanlıştır. Bilgisayarınız, farkında olmadan başkalarına yönelik saldırılarda kullanılabilir ve bu durum hukuki sorunlara yol açabilir.
 
-## Nasıl bulaşır?
+## Zararlı yazılımlar nasıl bulaşır?
 
 - **Beklenmedik ekler:** Özellikle `.exe`, `.zip` dosyaları
 - **Sahte indirme siteleri:** "Ücretsiz program" vaadiyle sunulan yazılımlar
@@ -264,8 +265,8 @@ Günlük hayatta uygulanacak pratik önlemler:
 - **Ortak bilgisayarda oturumu kapatın:** Sekmeyi kapatmak yetmez; "çıkış yap" demek gerekir.
 - **Tarayıcıya parola kaydetmeyin:** Özellikle ortak cihazlarda dikkat edin.
 - **Genel WiFi ağlarında hassas işlem yapmayın** (5. hafta).
-- **Kullanmadığınız hesapları kapatın:** Her hesap bir risk yüzeyidir.
-- **Veri ihlali bildirimlerini takip edin:** Bir hizmet sızarsa parolanızı değiştirin.
+- **Kullanmadığınız çevrimiçi hesapları kapatın:** Kullanmadığınız hizmetler parolanızı ve kişisel bilgilerinizi tutmaya devam eder; her açık hesap, ele geçirilmeyi bekleyen bir kapıdır.
+- **Sızıntı bildirimlerini takip edin:** Kullandığınız bir hizmet sızıntıya uğrarsa bunu size çoğunlukla **e-posta** (bazen SMS veya uygulama bildirimi) ile **hizmetin kendisi** bildirir. Böyle bir bildirim aldığınızda o hizmetin parolasını — aynı parolayı başka yerde kullandıysanız onları da — değiştirin. E-postanızın bilinen sızıntılarda geçip geçmediğini **Have I Been Pwned** gibi ücretsiz kontrol sitelerinden sorgulayabilirsiniz.
 
 ## Güvenlik duvarı ve varsayılan ayarlar
 

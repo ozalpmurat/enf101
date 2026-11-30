@@ -84,7 +84,7 @@ Birbirinden ilgisiz kelimeleri birleştirmek hem akılda kalır hem tahmin edile
 :::
 :::
 
-Ücretsiz bir parola yöneticisi: **Proton Pass** (Firefox eklentisi). Soldaki pencerede kayıtlı hesaplar ve şifreli kasa görülüyor.
+Ücretsiz bir parola yöneticisi: **Proton Pass**. Firefox, Chrome, Safari gibi tarayıcılarda **eklenti**, Android ve iOS'ta **mobil uygulama** olarak çalışır; kasa bütün cihazlarda eşitlenir. Soldaki pencerede Firefox eklentisi ve şifreli kasa görülüyor.
 
 ## Çok Adımlı Doğrulama (MFA)
 
@@ -185,9 +185,9 @@ Hiçbir kurum e-posta veya telefonla parola istemez.
 
 Toplu hâlde kullanılır: siteyi devre dışı bırakma, spam, **kripto para madenciliği**, saldırı. Farkında olmadan başkalarına hizmet eder; hukuki sorun çıkarabilir.
 
-## Nasıl Bulaşır?
+## Zararlı Yazılımlar Nasıl Bulaşır?
 
-Truva atı ya da güncellenmemiş yazılım açığıyla sessizce ele geçirilir.
+Çoğunlukla **kullanıcının kendisi** eliyle: kandırılan kullanıcı zararlı bir dosyayı çalıştırır ya da **güncellenmemiş bir açık** kullanılır.
 
 ::: {.columns}
 ::: {.column width="60%"}
@@ -300,8 +300,8 @@ Dosyalar şifrelendiğinde **yedek varsa** fidye ödemek gerekmez. 4\. haftanın
 - **Ortak cihazda oturumu kapatın** — sekmeyi kapatmak yetmez
 - **Tarayıcıya parola kaydetmeyin** (ortak cihazda)
 - **Genel WiFi'da hassas işlem yapmayın**
-- **Kullanmadığınız hesapları kapatın**
-- **Veri ihlali bildirimlerini** takip edin
+- **Kullanmadığınız çevrimiçi hesapları kapatın** — açık kalan eski hesap, bir giriş kapısıdır
+- **Sızıntı bildirimi gelirse parolanızı değiştirin** — bildirimi e-posta/SMS ile hizmetin kendisi gönderir
 
 ## Güvenlik Duvarı ve Varsayılan Ayarlar
 

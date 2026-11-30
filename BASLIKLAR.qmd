@@ -289,7 +289,7 @@ format:
   - En sık görülen biçimler
 - Zararlı Yazılımlar
   - Zombi bilgisayarlar
-  - Nasıl bulaşır?
+  - Zararlı yazılımlar nasıl bulaşır?
   - VirusTotal ile ikinci bir görüş
 - Güncelleme ve Yedekleme
   - Güncellemeler neden önemli?
