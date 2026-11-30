@@ -283,7 +283,7 @@ format:
 - Parola Yönetimi
   - Güçlü parola nasıl olur?
   - Parola yöneticisi
-  - İki adımlı doğrulama (2FA) — çok adımlı doğrulamanın (MFA) en yaygın biçimi
+  - Çok adımlı doğrulama (MFA)
 - Sosyal Mühendislik
 - Oltalama (Phishing)
   - En sık görülen biçimler
