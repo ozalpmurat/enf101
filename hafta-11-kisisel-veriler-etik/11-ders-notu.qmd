@@ -213,11 +213,11 @@ Peki okuyucu ne yapabilir?
 
 ![Creative Commons koşulları.](gorseller/gorsel-cc-kosullari.png){width=84%}
 
-Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir ve türev eser üretebilirsiniz).
+Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir, uyarlayabilir — yani türev eser üretebilirsiniz).
 
 # Dijital Etik ve Sorumlu Davranış
 
-Teknolojiyi kullanmak bir **sorumluluk** getirir.
+Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız olduğumuzu düşünsek de çevrimiçi söylediklerimiz gerçek kişilere ulaşır ve kalıcı izler bırakır: düşünmeden gönderilen bir mesaj birini incitebilir, yanlış bir bilgi hızla yayılabilir. Bu bölümde, çevrimiçi ortamda **nezaketli davranmanın** (netiket) ve **dijital etiğin** temel ilkelerini ele alıyoruz.
 
 ## Çevrimiçi nezaket (netiket)
 
@@ -239,21 +239,10 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir.
 
 # Uygulama: Dijital Ayak İzinizi İnceleyin
 
-## Adım 1 — Arama motorunda kendinizi arayın
-
-Kendi adınızı arama motorunda aratın. Çıkan sonuçları inceleyin: hangi bilgiler görünüyor? Beklediğiniz gibi mi?
-
-## Adım 2 — Uygulama izinlerini gözden geçirin
-
-Telefonunuzdaki uygulamaların izinlerini kontrol edin. Gereksiz bulduğunuz **en az iki izni** kapatın.
-
-## Adım 3 — Sosyal medya gizliliğini düzenleyin
-
-Bir hesabınızın gizlilik ayarlarını açın: profil görünürlüğü, konum paylaşımı, etiketleme onayı. En az bir ayarı değiştirin.
-
-## Adım 4 — Bir lisansı inceleyin
-
-Ödev ya da sunuda kullanmayı düşündüğünüz bir görsel bulun. Lisansını kontrol edin: kullanabilir misiniz? Atıf gerekli mi?
+1. **Arama motorunda kendinizi arayın.** Kendi adınızı arama motorunda aratın; çıkan sonuçları inceleyin — hangi bilgiler görünüyor, beklediğiniz gibi mi?
+2. **Uygulama izinlerini gözden geçirin.** Telefonunuzdaki uygulamaların izinlerini kontrol edin; gereksiz bulduğunuz **en az iki izni** kapatın.
+3. **Sosyal medya gizliliğini düzenleyin.** Bir hesabınızın gizlilik ayarlarını açın (profil görünürlüğü, konum paylaşımı, etiketleme onayı); en az bir ayarı değiştirin.
+4. **Bir lisansı inceleyin.** Ödev ya da sunuda kullanmayı düşündüğünüz bir görsel bulun; lisansını kontrol edin — kullanabilir misiniz, atıf gerekli mi?
 
 ::: {.callout-tip}
 ## Teslim ve değerlendirme
