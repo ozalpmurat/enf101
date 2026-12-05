@@ -211,9 +211,9 @@ Peki okuyucu ne yapabilir?
 
 **Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir. Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlanabildiği **"müşterekler"** (İngilizce *commons*) düşüncesinden alır; 2001'de kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir. Amaç, telifli eser ile kamu malı arasında bir orta yol sunmaktır.
 
-Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını, yalnızca atıf isteyen **CC BY**'dir.
-
 ![Creative Commons koşulları.](gorseller/gorsel-cc-kosullari.png){width=84%}
+
+Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını, yalnızca atıf isteyen **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir ve uyarlayabilirsiniz).
 
 # Dijital Etik ve Sorumlu Davranış
 
