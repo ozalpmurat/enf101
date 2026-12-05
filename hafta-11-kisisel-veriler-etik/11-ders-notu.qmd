@@ -167,6 +167,23 @@ Bir uygulama yüklediğinizde çeşitli izinler ister: konum, kamera, mikrofon, 
 
 Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi koşullarla kullanabileceğini belirler. Türkiye'de telif hakları **5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)** ile korunur; FSEK, eser sahibinin **mali** ve **manevi** haklarını düzenler.
 
+## Telifin doğuşu ve kullanım sınırları
+
+Bir blog yazısında telif hakkı, lisans veya kullanım koşulları hakkında hiçbir açıklama bulunmaması, yazının serbestçe kullanılabileceği anlamına gelmez. Türkiye'de 5846 sayılı FSEK kapsamında, gerekli **"eser" şartlarını** taşıyan bir blog yazısı, yayımlandığı anda **kendiliğinden** telif korumasına girer. Bunun için © işareti konulması, telif hakkı bildirimi yapılması, lisans belirtilmesi veya Bakanlığa tescil ettirilmesi **zorunlu değildir**.
+
+Peki okuyucu ne yapabilir?
+
+::: {tbl-colwidths="[48,52]"}
+| Kullanım | Genel hukuki durum |
+|:---|:---|
+| Yazıyı okuyup bilgi edinmek | Serbest |
+| Yazının bağlantısını paylaşmak | Serbest |
+| Yazıdan kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
+| Yazının tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
+| Yazıyı kaynak göstererek kopyalamak | Tek başına yeterli değil |
+| Yazıyı değiştirerek kendi yazısı gibi yayımlamak | İzin gerekir |
+:::
+
 İnternet'te paylaşılan eserlerin kullanım haklarını belirtmek için **ortak bir dil** ihtiyacı doğmuş ve **Creative Commons** (Türkçesi: *yaratıcı müşterekler*; kısaca **CC**) adı verilen model önerilmiştir. Bu sayede insanlar, ürettikleri eserin başkaları tarafından nasıl kullanılabileceğini herkesin anlayabileceği biçimde belirtebilir.
 
 ![Eser kullanımında üç basamak: telifli, Creative Commons ve kamu malı.](gorseller/gorsel-lisans-basamaklari.png){width=52%}
@@ -188,23 +205,6 @@ Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi ko
 - **Müzik/video:** Sunuda telifli müzik kullanmak.
 
 **Doğru yol:** lisansı uygun kaynakları tercih etmek ve her zaman kaynak göstermek.
-:::
-
-## Telifin doğuşu ve kullanım sınırları
-
-Bir blog yazısında telif hakkı, lisans veya kullanım koşulları hakkında hiçbir açıklama bulunmaması, yazının serbestçe kullanılabileceği anlamına gelmez. Türkiye'de 5846 sayılı FSEK kapsamında, gerekli **"eser" şartlarını** taşıyan bir blog yazısı, yayımlandığı anda **kendiliğinden** telif korumasına girer. Bunun için © işareti konulması, telif hakkı bildirimi yapılması, lisans belirtilmesi veya Bakanlığa tescil ettirilmesi **zorunlu değildir**.
-
-Peki okuyucu ne yapabilir?
-
-::: {tbl-colwidths="[48,52]"}
-| Kullanım | Genel hukuki durum |
-|:---|:---|
-| Yazıyı okuyup bilgi edinmek | Serbest |
-| Yazının bağlantısını paylaşmak | Serbest |
-| Yazıdan kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
-| Yazının tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
-| Yazıyı kaynak göstererek kopyalamak | Tek başına yeterli değil |
-| Yazıyı değiştirerek kendi yazısı gibi yayımlamak | İzin gerekir |
 :::
 
 ## Creative Commons telif modeli
