@@ -213,16 +213,7 @@ Peki okuyucu ne yapabilir?
 
 Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını, yalnızca atıf isteyen **CC BY**'dir.
 
-![Creative Commons koşulları (atıf, paylaşım, ticari olmayan, türetilemez); lisanslar bu koşulların birleşimidir.](gorseller/gorsel-cc-kosullari.png){width=84%}
-
-::: {tbl-colwidths="[30,70]"}
-| Koşul | Anlamı |
-|:---|:---|
-| **BY** — Atıf | Eseri kullanırken kaynağı belirtmek gerekir. |
-| **SA** — Paylaşım | Eserden üretilen yeni eser, aynı lisansla paylaşılmalıdır. |
-| **NC** — Ticari Olmayan | Eser ticari amaçla kullanılamaz. |
-| **ND** — Türetilemez | Eser değiştirilerek başka bir eser üretilemez. |
-:::
+![Creative Commons koşulları.](gorseller/gorsel-cc-kosullari.png){width=84%}
 
 # Dijital Etik ve Sorumlu Davranış
 
