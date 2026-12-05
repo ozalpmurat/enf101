@@ -1,5 +1,5 @@
 # 11. hafta: kişisel verinin işlenmesi — beş adım.
-# Toplama → Kaydetme → İşleme → Paylaşma → Silme.
+# Toplama → Kaydetme → Düzenleme → Paylaşma → Silme.
 #
 # Kullanım:
 #   python3 diyagram_betikleri/diagram-kvkk-veri-isleme.py            # PNG üretir
@@ -8,7 +8,7 @@
 # Çıktı: hafta-11-kisisel-veriler-etik/gorseller/diagram-kvkk-veri-isleme.png
 #
 # Şemanın içine başlık yazılmaz (AGENTS.md §8). Adımlar, ders notundaki
-# "Veri işleme" tanımını (toplama, kaydetme, işleme, paylaşma, silme) izler.
+# "Veri işleme" tanımını (toplama, kaydetme, düzenleme, paylaşma, silme) izler.
 
 import sys
 from pathlib import Path
@@ -32,12 +32,12 @@ YESIL_Z = "#E3F2E6"
 plt.rcParams["font.family"] = "DejaVu Sans"
 
 G, Y = 18.0, 4.4
-M = 0.56
-KUTU_W, KUTU_H = 2.8, 1.8
+M = 0.45
+KUTU_W, KUTU_H = 2.95, 1.8
 ARA = (G - 2 * M - 5 * KUTU_W) / 4
 Y0 = (Y - KUTU_H) / 2
 
-ADIMLAR = ["Toplama", "Kaydetme", "İşleme", "Paylaşma", "Silme"]
+ADIMLAR = ["Toplama", "Kaydetme", "Düzenleme", "Paylaşma", "Silme"]
 ETIKET_FS = 10.5
 IC_PAY = 0.3
 

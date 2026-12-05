@@ -86,7 +86,7 @@ Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
 
 ![](gorseller/diagram-kvkk-veri-isleme.png){width=94%}
 
-Toplama, kaydetme, saklama, paylaşma ve silme — hepsi "veri işleme" sayılır.
+Toplama, kaydetme, düzenleme, paylaşma ve silme — hepsi "veri işleme" sayılır.
 
 ## İlgili Kişinin Hakları
 

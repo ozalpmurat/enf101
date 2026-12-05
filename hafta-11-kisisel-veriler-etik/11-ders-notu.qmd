@@ -75,7 +75,7 @@ Biyometrik veriler (parmak izi, iris gibi) özel nitelikli kişisel veridir.
 |:---|:---|
 | **Veri sorumlusu** | Veriyi işleyen kurum veya kişi (örneğin üniversiteniz) |
 | **İlgili kişi** | Verisi işlenen kişi — yani **siz** |
-| **Veri işleme** | Toplama, kaydetme, işleme, paylaşma, silme |
+| **Veri işleme** | Toplama, kaydetme, düzenleme, paylaşma, silme |
 :::
 
 ![Kişisel verinin işlenmesi: toplamadan silmeye kadar bütün adımlar "veri işleme" sayılır.](gorseller/diagram-kvkk-veri-isleme.png){width=88%}
@@ -165,7 +165,19 @@ Bir uygulama yüklediğinizde çeşitli izinler ister: konum, kamera, mikrofon, 
 
 # Telif Hakkı ve Lisanslar
 
-Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi koşullarla kullanabileceğini belirler.
+Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi koşullarla kullanabileceğini belirler. Türkiye'de telif hakları **5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)** ile korunur.
+
+::: {.callout-note}
+## İlgili yasal düzenlemeler
+
+Telif, **fikri mülkiyet**in bir parçasıdır; konuya yakın başka düzenlemeler de vardır:
+
+- **6769 sayılı Sınai Mülkiyet Kanunu** — marka, patent ve tasarım gibi sınai haklar.
+- **5651 sayılı Kanun** — İnternet ortamındaki yayınlar ve içerik sorumluluğu.
+- **5237 sayılı Türk Ceza Kanunu** — bilişim suçları (izinsiz erişim, sistemi engelleme, verileri bozma).
+- **6698 sayılı KVKK** — kişisel veriler (4. bölümde ele alındı).
+- **Bern Sözleşmesi** — telif hakkının uluslararası temeli.
+:::
 
 ![Eser kullanımında üç basamak: telifli, Creative Commons ve kamu malı.](gorseller/gorsel-lisans-basamaklari.png){width=52%}
 
@@ -264,6 +276,7 @@ Bu uygulama notla değerlendirilmez. Amacı, dijital ayak iziniz ve gizlilik aya
 # Kaynaklar
 
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — kanun metni, aydınlatma metinleri, başvuru formları. (kvkk.gov.tr)
+- **Mevzuat Bilgi Sistemi** — 5846 FSEK, 6769, 5651 ve 5237 sayılı kanunların güncel metinleri. (mevzuat.gov.tr)
 - **Creative Commons** — lisans türleri ve arama araçları. (creativecommons.org)
 - **BTK** — İnternet'in bilinçli ve güvenli kullanımına ilişkin yayınlar. (btk.gov.tr)
 - **W3C Erişilebilirlik Girişimi** — erişilebilirlik ilkeleri. (w3.org/WAI)
