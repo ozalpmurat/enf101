@@ -190,6 +190,23 @@ Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi ko
 **Doğru yol:** lisansı uygun kaynakları tercih etmek ve her zaman kaynak göstermek.
 :::
 
+## Telifin doğuşu ve kullanım sınırları
+
+Bir blog yazısında telif hakkı, lisans veya kullanım koşulları hakkında hiçbir açıklama bulunmaması, yazının serbestçe kullanılabileceği anlamına gelmez. Türkiye'de 5846 sayılı FSEK kapsamında, gerekli **"eser" şartlarını** taşıyan bir blog yazısı, yayımlandığı anda **kendiliğinden** telif korumasına girer. Bunun için © işareti konulması, telif hakkı bildirimi yapılması, lisans belirtilmesi veya Bakanlığa tescil ettirilmesi **zorunlu değildir**.
+
+Peki okuyucu ne yapabilir?
+
+::: {tbl-colwidths="[48,52]"}
+| Kullanım | Genel hukuki durum |
+|:---|:---|
+| Yazıyı okuyup bilgi edinmek | Serbest |
+| Yazının bağlantısını paylaşmak | Serbest |
+| Yazıdan kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
+| Yazının tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
+| Yazıyı kaynak göstererek kopyalamak | Tek başına yeterli değil |
+| Yazıyı değiştirerek kendi yazısı gibi yayımlamak | İzin gerekir |
+:::
+
 ## Creative Commons telif modeli
 
 **Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir. Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlanabildiği **"müşterekler"** (İngilizce *commons*) düşüncesinden alır ve 2001'de hukukçu **Lawrence Lessig** ile **Hal Abelson** ve **Eric Eldred** tarafından kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir. Amaç, telifli eser ile kamu malı arasında bir orta yol sunmaktır.
@@ -269,6 +286,7 @@ Bu uygulama notla değerlendirilmez. Amacı, dijital ayak iziniz ve gizlilik aya
 
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — kanun metni, aydınlatma metinleri, başvuru formları. (kvkk.gov.tr)
 - **Mevzuat Bilgi Sistemi** — 5846 sayılı Fikir ve Sanat Eserleri Kanunu'nun güncel metni. (mevzuat.gov.tr)
+- **Telif Hakları Genel Müdürlüğü** — telif hakkı bilgilendirmesi ve mevzuat. (telifhaklari.ktb.gov.tr)
 - **Creative Commons** — lisans türleri ve arama araçları. (creativecommons.org)
 - **BTK** — İnternet'in bilinçli ve güvenli kullanımına ilişkin yayınlar. (btk.gov.tr)
 - **W3C Erişilebilirlik Girişimi** — erişilebilirlik ilkeleri. (w3.org/WAI)

@@ -320,6 +320,7 @@ format:
   - Uygulama izinleri
   - Sosyal medya gizlilik ayarları
 - Telif Hakkı ve Lisanslar
+  - Telifin doğuşu ve kullanım sınırları
   - Creative Commons telif modeli
 - Dijital Etik ve Sorumlu Davranış
   - Çevrimiçi nezaket (netiket)
