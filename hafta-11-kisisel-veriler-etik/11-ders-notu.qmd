@@ -46,7 +46,7 @@ Bu hafta üç soruya cevap arıyoruz: **Bu veriler kimin?**, **nasıl korunuyor?
 | Doğum tarihi, doğum yeri | Kimlikle birleşir |
 | Konum bilgisi | Konumunuz kimliğinize bağlanır |
 | IP adresi | Cihazınız kimliğinize bağlanır |
-| Fotoğraf, ses kaydı | Biyometrik veri |
+| Fotoğraf, ses kaydı | Kişiyi tanımlar |
 | Sağlık ve banka bilgileri | **Özel nitelikli** kişisel veri |
 :::
 
@@ -114,9 +114,9 @@ Veri sorumlusuna (örneğin üniversitenize) yazılı başvurarak bu haklarını
 
 # Dijital Ayak İzi
 
-**Dijital ayak izi**, çevrimiçi ortamda yaptığınız her şeyin bıraktığı izdir.
+**Dijital ayak izi**, çevrimiçi ortamda yaptığınız her şeyin bıraktığı izdir. Bir arama, bir beğeni, bir konum kaydı ya da yıllar önceki bir paylaşım — hepsi bu izin bir parçasıdır. Bu izler zamanla birleşerek hakkınızda ayrıntılı bir tablo oluşturur.
 
-![Dijital ayak izi](gorseller/diagram-ayakizi.png){width=76%}
+![Aktif ve pasif izlerin birleşimi dijital ayak izini oluşturur.](gorseller/diagram-ayakizi.png){width=76%}
 
 ::: {tbl-colwidths="[16,36,48]"}
 | Tür | Kapsam | Örnekler |
@@ -169,7 +169,7 @@ Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi ko
 
 ## Telifin doğuşu ve kullanım sınırları
 
-İnternet'te gördüğünüz bir blog yazısı, bir sosyal medya gönderisi, bir fotoğraf, bir video ya da bir çizimin altında telif hakkı, lisans veya kullanım koşullarına dair hiçbir açıklama bulunmaması, o eserin serbestçe kullanılabileceği anlamına gelmez. Türkiye'de 5846 sayılı FSEK kapsamında, gerekli **eser** şartlarını taşıyan her çalışma, yayımlandığı anda **kendiliğinden** telif korumasına girer. Bunun için © işareti konulması, telif hakkı bildirimi yapılması, lisans belirtilmesi veya Bakanlığa tescil ettirilmesi **zorunlu değildir**.
+İnternet'te gördüğünüz bir blog yazısı, bir sosyal medya gönderisi, bir fotoğraf, bir video ya da bir çizimin altında telif hakkı, lisans veya kullanım koşullarına dair hiçbir açıklama bulunmaması, o eserin serbestçe kullanılabileceği anlamına gelmez. FSEK kapsamında, gerekli **eser** şartlarını taşıyan her çalışma, **meydana geldiği anda** kendiliğinden telif korumasına girer. Bunun için © işareti konulması, telif hakkı bildirimi yapılması, lisans belirtilmesi veya Kültür ve Turizm Bakanlığı'na tescil ettirilmesi **zorunlu değildir**.
 
 Peki okuyucu ne yapabilir?
 
@@ -251,10 +251,10 @@ Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik aya
 # Özet
 
 - **Kişisel veri**, kimliği belirli veya belirlenebilir kişiye ilişkin her bilgidir; **özel nitelikli** veriler daha sıkı korunur.
-- **KVKK** kapsamında ilgili kişi olarak **haklarınız** vardır: öğrenme, düzeltme, silme, tazminat.
+- **KVKK** kapsamında ilgili kişi olarak **haklarınız** vardır: öğrenme, düzeltme, silme, tazminat. Avrupa Birliği'nde aynı işi **GDPR** yapar.
 - **Dijital ayak izi** kalıcı, aranabilir ve birleştirilebilir; aktif ve pasif iz olarak ikiye ayrılır.
 - **Uygulama izinleri** ve **gizlilik ayarları** düzenli olarak gözden geçirilmelidir.
-- **Telif hakkı** eserle birlikte doğar; **Creative Commons** lisansları şartlı kullanım sağlar.
+- **Telif hakkı** eserle birlikte, hiçbir bildirim gerekmeden doğar; **Creative Commons** lisansları (BY, SA, NC, ND koşullarının birleşimi) şartlı kullanım sağlar.
 - **Kaynak göstermek**, kullanım hakkı vermez; lisans ayrı bir konudur.
 - **Dijital etik**: kaynağı belirtmek, izinsiz erişmemek, zarar vermemek, gizliliğe saygı.
 
