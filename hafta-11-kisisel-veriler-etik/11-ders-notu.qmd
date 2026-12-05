@@ -184,18 +184,6 @@ Peki okuyucu ne yapabilir?
 | Yazıyı değiştirerek kendi yazısı gibi yayımlamak | İzin gerekir |
 :::
 
-İnternet'te paylaşılan eserlerin kullanım haklarını belirtmek için **ortak bir dil** ihtiyacı doğmuş ve **Creative Commons** (Türkçesi: *yaratıcı müşterekler*; kısaca **CC**) adı verilen model önerilmiştir. Bu sayede insanlar, ürettikleri eserin başkaları tarafından nasıl kullanılabileceğini herkesin anlayabileceği biçimde belirtebilir.
-
-![Eser kullanımında üç basamak: telifli, Creative Commons ve kamu malı.](gorseller/gorsel-lisans-basamaklari.png){width=52%}
-
-::: {tbl-colwidths="[32,68]"}
-| Durum | Ne yapabilirsiniz |
-|:---|:---|
-| **Telifli** (izin verilmemiş) | Kullanamazsınız; izin almanız gerekir |
-| **Creative Commons** | Lisans şartlarına uyarak kullanabilirsiniz (genellikle atıf) |
-| **Kamu malı (CC0)** | Serbestçe kullanabilirsiniz; atıf gerekmez |
-:::
-
 ::: {.callout-warning}
 ## Sık yapılan telif hataları
 
@@ -208,6 +196,18 @@ Peki okuyucu ne yapabilir?
 :::
 
 ## Creative Commons telif modeli
+
+İnternet'te paylaşılan eserlerin kullanım haklarını belirtmek için **ortak bir dil** ihtiyacı doğmuş ve **Creative Commons** (Türkçesi: *yaratıcı müşterekler*; kısaca **CC**) adı verilen model önerilmiştir. Bu sayede insanlar, ürettikleri eserin başkaları tarafından nasıl kullanılabileceğini herkesin anlayabileceği biçimde belirtebilir.
+
+![Eser kullanımında üç basamak: telifli, Creative Commons ve kamu malı.](gorseller/gorsel-lisans-basamaklari.png){width=52%}
+
+::: {tbl-colwidths="[32,68]"}
+| Durum | Ne yapabilirsiniz |
+|:---|:---|
+| **Telifli** (izin verilmemiş) | Kullanamazsınız; izin almanız gerekir |
+| **Creative Commons** | Lisans şartlarına uyarak kullanabilirsiniz (genellikle atıf) |
+| **Kamu malı (CC0)** | Serbestçe kullanabilirsiniz; atıf gerekmez |
+:::
 
 **Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir. Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlanabildiği **"müşterekler"** (İngilizce *commons*) düşüncesinden alır ve 2001'de hukukçu **Lawrence Lessig** ile **Hal Abelson** ve **Eric Eldred** tarafından kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir. Amaç, telifli eser ile kamu malı arasında bir orta yol sunmaktır.
 
