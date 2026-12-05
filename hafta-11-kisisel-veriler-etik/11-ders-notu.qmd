@@ -209,11 +209,20 @@ Peki okuyucu ne yapabilir?
 | **Kamu malı (CC0)** | Serbestçe kullanabilirsiniz; atıf gerekmez |
 :::
 
-**Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir. Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlanabildiği **"müşterekler"** (İngilizce *commons*) düşüncesinden alır ve 2001'de hukukçu **Lawrence Lessig** ile **Hal Abelson** ve **Eric Eldred** tarafından kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir. Amaç, telifli eser ile kamu malı arasında bir orta yol sunmaktır.
+**Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir. Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlanabildiği **"müşterekler"** (İngilizce *commons*) düşüncesinden alır; 2001'de kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir. Amaç, telifli eser ile kamu malı arasında bir orta yol sunmaktır.
 
-Bu koşullar kısaca **BY** (atıf), **SA** (aynı koşullarla paylaşım), **NC** (ticari kullanım yok) ve **ND** (değiştirme yok) harfleriyle gösterilir; lisanslar bunların birleşiminden oluşur. En yaygını, yalnızca atıf isteyen **CC BY**'dir.
+Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını, yalnızca atıf isteyen **CC BY**'dir.
 
 ![Creative Commons koşulları (atıf, paylaşım, ticari olmayan, türetilemez); lisanslar bu koşulların birleşimidir.](gorseller/gorsel-cc-kosullari.png){width=84%}
+
+::: {tbl-colwidths="[30,70]"}
+| Koşul | Anlamı |
+|:---|:---|
+| **BY** — Atıf | Eseri kullanırken kaynağı belirtmek gerekir. |
+| **SA** — Paylaşım | Eserden üretilen yeni eser, aynı lisansla paylaşılmalıdır. |
+| **NC** — Ticari Olmayan | Eser ticari amaçla kullanılamaz. |
+| **ND** — Türetilemez | Eser değiştirilerek başka bir eser üretilemez. |
+:::
 
 # Dijital Etik ve Sorumlu Davranış
 
