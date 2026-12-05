@@ -95,6 +95,9 @@ değildir. İlkeler, içeriğin amacına ve hedef kitlesine göre uyarlanır.
   altyazısıdır.
 - Tablolarda asıl içerik sütunu, hücreler tek satıra sığmıyorsa genişletilir;
   tablo sayfa veya ekran arasında bölünmez.
+- Tablonun ilk (etiket) sütunu **asgari genişlikte** tutulur: hücreleri tek
+  satıra sığacak kadar dar, gereksiz yere geniş değil. Böylece asıl içerik
+  sütununa daha çok yer kalır ve satırlar boşuna iki satıra taşmaz.
 - Görsel seçiminde “bir işi olmalı” ifadesi **işlev** olarak açıklanır: bilgi
   vermek, örnek göstermek veya atmosfer kurmak. Dekoratif görsel dikkat
   dağıtıyorsa kullanılmaz.
