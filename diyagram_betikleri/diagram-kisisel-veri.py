@@ -8,8 +8,8 @@
 #
 # Çıktı: hafta-11-kisisel-veriler-etik/gorseller/diagram-kisisel-veri.png
 #
-# Şemanın içine genel başlık yazılmaz (AGENTS.md §8). "Tek başına" ve
-# "birleşince" ifadeleri bölge etiketidir, şekil başlığı değildir.
+# Şemanın içine genel başlık yazılmaz (AGENTS.md §8). Yalnızca okun üstündeki
+# "birleşince" ifadesi kalır; sol sütunun etiketi yoktur.
 
 import sys
 from pathlib import Path
@@ -31,17 +31,17 @@ GRI = "#595959"
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 
-G, Y = 18.0, 6.6
+G, Y = 18.0, 6.1
 
 PARCALAR = ["Ad, soyad", "Doğum tarihi", "Konum bilgisi", "IP adresi", "Fotoğraf, ses"]
 
 CHIP_X, CHIP_W, CHIP_H, CHIP_ARA = 0.5, 5.6, 0.8, 0.22
-CHIP_Y0 = 0.85
+CHIP_Y0 = 0.61
 
-KART_X, KART_W, KART_Y, KART_H = 10.9, 6.6, 0.9, 4.9
+KART_X, KART_W, KART_Y, KART_H = 10.9, 6.6, 0.61, 4.88
 KART_MERKEZ = KART_X + KART_W / 2
 
-BOLGE_FS, CHIP_FS, OK_FS, SONUC_FS, ALT_FS = 11, 10.5, 11, 12.5, 9.5
+CHIP_FS, OK_FS, SONUC_FS, ALT_FS = 10.5, 11, 12.5, 9.5
 
 
 def metin_olc(fig, ax, metin, fs, bold):
@@ -62,8 +62,6 @@ def kur():
     ax.axis("off")
 
     # sol bölge: veri parçaları
-    ax.text(CHIP_X + CHIP_W / 2, Y - 0.5, "Tek başına", ha="center", va="center",
-            fontsize=BOLGE_FS, color=MAVI, fontweight="bold", zorder=3)
     for i, p in enumerate(PARCALAR):
         y = CHIP_Y0 + (len(PARCALAR) - 1 - i) * (CHIP_H + CHIP_ARA)
         ax.add_patch(FancyBboxPatch((CHIP_X, y), CHIP_W, CHIP_H,
@@ -107,8 +105,7 @@ def kontrol(fig, ax):
         if g > chip_sinir:
             print(f"TAŞIYOR  parça: {g:.2f} > {chip_sinir:.2f}  ({p})")
             sorun += 1
-    for metin, fs, bold, sinir in (("Tek başına", BOLGE_FS, True, chip_sinir),
-                                   ("birleşince", OK_FS, True, 3.0),
+    for metin, fs, bold, sinir in (("birleşince", OK_FS, True, 3.0),
                                    ("sizi tanımlar", SONUC_FS, True, kart_sinir),
                                    ("kimliği belirlenebilir kişi", ALT_FS, False, kart_sinir)):
         g = metin_olc(fig, ax, metin, fs, bold)
