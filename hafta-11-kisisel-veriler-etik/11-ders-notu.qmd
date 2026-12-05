@@ -221,17 +221,19 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 
 ## Çevrimiçi nezaket (netiket)
 
+Çevrimiçi ortamda geçerli nezaket kurallarına **netiket** denir (İngilizce *netiquette*; *net* ve *etiquette* sözcüklerinden türetilmiştir).
+
 - **Yazdığınızı göndermeden okuyun.** Yazılı iletişimde ton kaybolur; şaka, hakaret gibi anlaşılabilir.
 - **Büyük harfle yazmayın.** Çevrimiçi ortamda bağırmak sayılır.
 - **Kişisel tartışmayı herkese açık yapmayın.** Özel mesaj kullanın.
 - **Başkasının fotoğrafını izinsiz paylaşmayın.**
-- **Yanlış bilgiyi düzeltin**, yaymayın.
+- **Şüpheli bilgiyi yaymayın.** Paylaşmadan önce doğrulayın; yanlış çıkarsa düzeltin.
 
 ## Dijital etiğin ilkeleri
 
 - **Kaynağı belirtin.** Başkasının emeğini kendinizin gibi sunmayın.
 - **İzinsiz erişmeyin.** Başkasının hesabına, dosyasına, cihazına izinsiz girmek suçtur.
-- **Zarar vermeyin.** Kişileri hedef göstermek, taciz etmek, iftira etmek.
+- **Zarar vermeyin.** Kişileri hedef göstermek, taciz etmek ya da iftira etmek de birer zarardır.
 - **Gizliliğe saygı gösterin.** Başkalarının özel bilgilerini paylaşmayın.
 - **Erişilebilirliği düşünün.** Hazırladığınız belge ve sunular herkes için erişilebilir olsun.
 
@@ -244,11 +246,7 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 3. **Sosyal medya gizliliğini düzenleyin.** Bir hesabınızın gizlilik ayarlarını açın (profil görünürlüğü, konum paylaşımı, etiketleme onayı); en az bir ayarı değiştirin.
 4. **Bir lisansı inceleyin.** Ödev ya da sunuda kullanmayı düşündüğünüz bir görsel bulun; lisansını kontrol edin — kullanabilir misiniz, atıf gerekli mi?
 
-::: {.callout-tip}
-## Teslim ve değerlendirme
-
-Bu uygulama notla değerlendirilmez. Amacı, dijital ayak iziniz ve gizlilik ayarlarınız üzerinde somut denetim yapmanızdır.
-:::
+Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik ayarlarınız üzerinde somut bir denetim yapmanızdır.
 
 # Özet
 
