@@ -169,19 +169,19 @@ Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi ko
 
 ## Telifin doğuşu ve kullanım sınırları
 
-Bir blog yazısında telif hakkı, lisans veya kullanım koşulları hakkında hiçbir açıklama bulunmaması, yazının serbestçe kullanılabileceği anlamına gelmez. Türkiye'de 5846 sayılı FSEK kapsamında, gerekli **"eser" şartlarını** taşıyan bir blog yazısı, yayımlandığı anda **kendiliğinden** telif korumasına girer. Bunun için © işareti konulması, telif hakkı bildirimi yapılması, lisans belirtilmesi veya Bakanlığa tescil ettirilmesi **zorunlu değildir**.
+İnternet'te gördüğünüz bir blog yazısı, bir sosyal medya gönderisi, bir fotoğraf, bir video ya da bir çizimin altında telif hakkı, lisans veya kullanım koşullarına dair hiçbir açıklama bulunmaması, o eserin serbestçe kullanılabileceği anlamına gelmez. Türkiye'de 5846 sayılı FSEK kapsamında, gerekli **eser** şartlarını taşıyan her çalışma, yayımlandığı anda **kendiliğinden** telif korumasına girer. Bunun için © işareti konulması, telif hakkı bildirimi yapılması, lisans belirtilmesi veya Bakanlığa tescil ettirilmesi **zorunlu değildir**.
 
 Peki okuyucu ne yapabilir?
 
 ::: {tbl-colwidths="[48,52]"}
 | Kullanım | Genel hukuki durum |
 |:---|:---|
-| Yazıyı okuyup bilgi edinmek | Serbest |
-| Yazının bağlantısını paylaşmak | Serbest |
-| Yazıdan kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
-| Yazının tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
-| Yazıyı kaynak göstererek kopyalamak | Tek başına yeterli değil |
-| Yazıyı değiştirerek kendi yazısı gibi yayımlamak | İzin gerekir |
+| Eseri okuyup ya da izleyip bilgi edinmek | Serbest |
+| Eserin bağlantısını paylaşmak | Serbest |
+| Eserden kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
+| Eserin tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
+| Eseri kaynak göstererek kopyalamak | Tek başına yeterli değil |
+| Eseri değiştirerek kendi eseri gibi yayımlamak | İzin gerekir |
 :::
 
 ::: {.callout-warning}
