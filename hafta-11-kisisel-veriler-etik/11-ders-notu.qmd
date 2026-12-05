@@ -213,7 +213,7 @@ Peki okuyucu ne yapabilir?
 
 ![Creative Commons koşulları.](gorseller/gorsel-cc-kosullari.png){width=84%}
 
-Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını, yalnızca atıf isteyen **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir ve uyarlayabilirsiniz).
+Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir ve türev eser üretebilirsiniz).
 
 # Dijital Etik ve Sorumlu Davranış
 
