@@ -115,7 +115,7 @@ Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 ```{=latex}
 \begin{center}
 \includegraphics[width=\linewidth,height=5.4cm,keepaspectratio]{gorseller/ekran-kvkk-aydinlatma.png}\\[-1mm]
-{\scriptsize\emph{Aydınlatma metni ve başvuru formu (yer tutucu)}}
+{\scriptsize\emph{Üniversitenin aydınlatma metni sayfası}}
 \end{center}
 ```
 
