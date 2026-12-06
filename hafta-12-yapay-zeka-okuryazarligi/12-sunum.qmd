@@ -120,7 +120,7 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
 ## Eğitim Donanımı
 
-![](gorseller/foto-gpu.jpg){width=44%} ![](gorseller/foto-veri-merkezi.jpg){width=44%}
+![](gorseller/foto-gpu.jpg){height=4.6cm} ![](gorseller/foto-veri-merkezi.jpg){height=4.6cm}
 
 Model eğitimi: bir grafik işlemci (GPU) ve binlerce sunucunun bulunduğu bir veri merkezi
 

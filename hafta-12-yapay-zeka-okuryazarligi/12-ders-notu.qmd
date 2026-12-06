@@ -154,12 +154,12 @@ Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir
 \begin{figure}[H]
 \centering
 \begin{minipage}[t]{0.47\linewidth}\centering
-\includegraphics[width=\linewidth,keepaspectratio,alt={Grafik işlemci (GPU, örnek).}]{gorseller/foto-gpu.jpg}
+\includegraphics[height=5cm,keepaspectratio,alt={Grafik işlemci (GPU, örnek).}]{gorseller/foto-gpu.jpg}
 
 \subcaption{\label{}Grafik işlemci (GPU, örnek).}
 \end{minipage}\hfill
 \begin{minipage}[t]{0.47\linewidth}\centering
-\includegraphics[width=\linewidth,keepaspectratio,alt={Bir veri merkezinde teknisyen (örnek).}]{gorseller/foto-veri-merkezi.jpg}
+\includegraphics[height=5cm,keepaspectratio,alt={Bir veri merkezinde teknisyen (örnek).}]{gorseller/foto-veri-merkezi.jpg}
 
 \subcaption{\label{}Bir veri merkezinde teknisyen (örnek).}
 \end{minipage}
@@ -282,6 +282,6 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâyı günlük hayatınız
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — yapay zekâ ve kişisel veriler. (kvkk.gov.tr)
 - **TÜBİTAK BİLGEM** — yapay zekâ ve bilişim güvenliği yayınları. (tubitak.gov.tr)
 
-**Görsel kaynakları:** Grafik işlemci (GPU) — *Gigabyte GV-NX66T128VP*, Evan-Amos, kamu malı (Wikimedia Commons). Veri merkezi — *Technician monitoring room at NERSC data center*, Derrick Coetzee, CC0 (Wikimedia Commons). Akıllı hoparlör — *Harman Kardon Invoke Speaker*, Jdubman, CC BY-SA 4.0 (Wikimedia Commons). İnsansı robot — *Ameca Generation 1*, Willy Jackson, CC BY-SA 4.0 (Wikimedia Commons). Bu haftanın şemaları (yapay zekânın sınırları, çay demleme algoritması, veri–model–eğitim akışı, geleneksel programlama ile makine öğrenmesi karşılaştırması, yapay zekâ–makine öğrenmesi–derin öğrenme katmanları, büyük verinin üç boyutu, veri–yapay zekâ döngüsü, yanılgı ve etik sorular) bu ders için hazırlanmıştır. Sesli asistan ve sohbet yanılgısı ekran görüntüleri ile gizlilik koşulları görüntüsü için yer tutucu bırakılmıştır; bu görselleri kullanıcı ekleyecektir.
+**Görsel kaynakları:** Grafik işlemci (GPU) — *Gigabyte GV-NX66T128VP*, Evan-Amos, kamu malı (Wikimedia Commons). Veri merkezi ve teknisyen — *North Central Telephone Cooperative Rural Broadband keeps TN and KY High-Speed (20180927-RD-LSC-0995)*, USDA Photo by Lance Cheung, kamu malı (Wikimedia Commons). Akıllı hoparlör — *Harman Kardon Invoke Speaker*, Jdubman, CC BY-SA 4.0 (Wikimedia Commons). İnsansı robot — *Ameca Generation 1*, Willy Jackson, CC BY-SA 4.0 (Wikimedia Commons). Bu haftanın şemaları (yapay zekânın sınırları, çay demleme algoritması, veri–model–eğitim akışı, geleneksel programlama ile makine öğrenmesi karşılaştırması, yapay zekâ–makine öğrenmesi–derin öğrenme katmanları, büyük verinin üç boyutu, veri–yapay zekâ döngüsü, yanılgı ve etik sorular) bu ders için hazırlanmıştır. Sesli asistan ve sohbet yanılgısı ekran görüntüleri ile gizlilik koşulları görüntüsü için yer tutucu bırakılmıştır; bu görselleri kullanıcı ekleyecektir.
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
