@@ -17,6 +17,14 @@ format: beamer
 - Sınırlarını ve yanılgılarını tanır.
 - Etik soruları tartışır.
 
+## Bu Haftanın Temel Fikri
+
+Yapay zekâ **desen bulan** bir sistemdir; bu onu hem çok güçlü hem de **yanılabilir** kılar.
+
+- Bu hafta: yapay zekâyı **anlamak**
+- Gelecek hafta: bu bilgiyi **kullanmak**
+- Doğru kullanım, **sınırları bilmekle** başlar
+
 # Yapay Zekâ Nedir?
 
 ## Desen Bulan Sistem
@@ -64,7 +72,7 @@ Sesli asistanlar ve insansı robotlar: yapay zekâyı somutlaştıran iki örnek
 
 Arama motorunuz, e-posta hesabınız, klavye önerileriniz — hepsi yapay zekâ içerir.
 
-Bunu **fark etmek**, teknolojiyle ilişkinizi değiştirir.
+Bunu **fark etmek**, teknolojiyle ilişkinizi iyileştirebilir.
 
 # Nasıl Öğrenir?
 
@@ -73,6 +81,12 @@ Bunu **fark etmek**, teknolojiyle ilişkinizi değiştirir.
 ![](gorseller/diagram-yz-ml-dl.png){width=62%}
 
 Her derin öğrenme bir makine öğrenmesidir; her makine öğrenmesi bir yapay zekâdır — **tersi doğru değildir**.
+
+## Üç Alan, Üç Doğuş
+
+- **Yapay zekâ (1956):** terim, ABD'deki Dartmouth Konferansı'nda doğdu
+- **Makine öğrenmesi (1959):** Arthur Samuel, dama oynayan programıyla
+- **Derin öğrenme (2006'dan itibaren):** çok katmanlı yapay sinir ağları
 
 ## Algoritma Nedir?
 
@@ -86,15 +100,24 @@ Bir işi bilgisayara yaptırmanın yolu, onu **adım adım** tanımlamaktır. Bu
 - **Karar:** bir koşul akışı ikiye böler
 - **Tekrar:** bir adım önceki bir adıma dönebilir
 
-Bu kurallar **programlama dilleri**yle yazılır; yapay zekâda en yaygını **Python**'dur.
+Bu kurallar **programlama dilleri**yle yazılır; yapay zekâ alanında en yaygın kullanılan **programlama dili Python**'dur.
 
-**Bu ders kod yazmayı öğretmez** — algoritmayı, yapay zekânın neyi farklı yaptığını görmek için tanıyoruz.
+**Bu ders boyunca kod yazmanız gerekmeyecek** — algoritmayı, yapay zekânın neyi farklı yaptığını görmek için tanıyoruz.
 
 ## Kural Yazmak mı, Örneklerden Öğrenmek mi?
 
 ![](gorseller/diagram-geleneksel-vs-ml.png){width=88%}
 
 Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**.
+
+## Modele Ne Verilir?
+
+Makine öğrenmesinde modele giren **tek** şey vardır: **veri**.
+
+O veri iki parçadan oluşur:
+
+- **Örnekler** — modele gösterilen durumlar
+- **Etiketler** — her örneğin doğru cevabı
 
 ## Kuralları Yazmak Yerine Örneklerden Öğrenmek
 
@@ -122,7 +145,16 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
 ![](gorseller/foto-gpu.jpg){height=4.6cm} ![](gorseller/foto-veri-merkezi.jpg){height=4.6cm}
 
-Model eğitimi: bir grafik işlemci (GPU) ve binlerce sunucunun bulunduğu bir veri merkezi
+Model eğitimi donanımı: bir grafik işlemci (GPU) ve bir veri merkezi
+
+## GPU'nun Yanında: TPU ve NPU
+
+Yalnızca yapay zekâ için tasarlanmış **özel işlemciler** de kullanılır:
+
+- **TPU** — tensor işlem birimi (*Tensor Processing Unit*)
+- **NPU** — sinir ağı işlemcisi (*Neural Processing Unit*)
+
+Bugün yine de eğitimin temeli **GPU**'dur.
 
 ## Büyük Veri
 
@@ -166,11 +198,11 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — cevap akla y
 
 | Sınır | Ne demek |
 |:---|:---|
-| Önyargı | Eğitim verisindeki önyargıyı yansıtır |
-| Güncellik | Eğitim tarihinden sonrasını bilemez |
-| Bağlam | Sizin durumunuzu bilmez |
-| Kaynak | Verdiği kaynak uydurma olabilir |
-| Hesap | Uzun işlemlerde hata yapabilir |
+| Önyargı | Eğitildiği verideki önyargıları yansıtır |
+| Güncellik | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir) |
+| Bağlam | Sizin durumunuzu, amacınızı bilmez |
+| Kaynak gösterme | Verdiği kaynaklar uydurma olabilir |
+| Matematik ve mantık | Uzun işlemlerde hata yapabilir |
 
 # Etik Sorular
 
@@ -182,6 +214,10 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — cevap akla y
 - **Şeffaflık:** Karar açıklanabiliyor mu?
 - **Emek ve telif:** Üretilen içerik kimin?
 - **İş hayatı:** Hangi beceriler değer kazanacak?
+
+## Etik Sorular — Şema
+
+![](gorseller/diagram-etik-sorular.png){width=86%}
 
 ## Kesin Cevap Yok
 
