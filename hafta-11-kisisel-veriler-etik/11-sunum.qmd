@@ -25,9 +25,7 @@ Kimliği **belirli veya belirlenebilir** bir kişiye ilişkin her türlü bilgid
 
 Önemli olan tek başına tanımlaması değil; **başka bilgilerle birleşince** sizi tanımlayabilmesidir.
 
-## Tek Başına mı, Birleşince mi?
-
-![](gorseller/diagram-kisisel-veri.png){width=92%}
+![](gorseller/diagram-kisisel-veri.png){width=82%}
 
 ## Kişisel Veri Örnekleri
 
@@ -48,30 +46,9 @@ Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel
 
 ## Özel Nitelikli Veri
 
-::: {.columns}
-::: {.column width="54%"}
+![](gorseller/foto-biyometrik.jpg){width=66%}
 
-Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti…
-
-Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
-
-::: {.callout-warning}
-**Özel nitelikli veriler daha sıkı korunur.** Sağlık, din, etnik köken ve biyometrik veriler bu kapsamdadır; işlenmeleri özel şartlara bağlıdır.
-:::
-
-:::
-
-::: {.column width="42%"}
-
-```{=latex}
-\begin{center}
-\includegraphics[width=\linewidth,height=4.4cm,keepaspectratio]{gorseller/foto-biyometrik.jpg}\\[-1mm]
-{\scriptsize\emph{Biyometrik veri: parmak izi ve iris}}
-\end{center}
-```
-
-:::
-:::
+Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir; daha sıkı korunur ve işlenmeleri özel şartlara bağlıdır.
 
 # KVKK
 
@@ -105,28 +82,14 @@ Toplama, kaydetme, düzenleme, paylaşma ve silme — hepsi "veri işleme" sayı
 
 ## Hakkınızı Nasıl Kullanırsınız?
 
-::: {.columns}
-::: {.column width="54%"}
-
-Veri sorumlusuna **yazılı başvuru** ile.
-
-Yanıt gelmezse **Kişisel Verileri Koruma Kurulu**'na şikâyet edilebilir.
-
-Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
-
-:::
-
-::: {.column width="42%"}
-
 ```{=latex}
 \begin{center}
-\includegraphics[width=\linewidth,height=5.4cm,keepaspectratio]{gorseller/ekran-kvkk-aydinlatma.png}\\[-1mm]
+\includegraphics[width=0.55\linewidth,keepaspectratio]{gorseller/ekran-kvkk-aydinlatma.png}\\[-1mm]
 {\scriptsize\emph{Üniversitenin aydınlatma metni sayfası}}
 \end{center}
 ```
 
-:::
-:::
+Veri sorumlusuna **yazılı başvuru** ile. Yanıt gelmezse **Kişisel Verileri Koruma Kurulu**'na şikâyet edilebilir. Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 
 # Dijital Ayak İzi
 
@@ -134,39 +97,20 @@ Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 
 **Dijital ayak izi**, çevrimiçi ortamda yaptığınız her şeyin bıraktığı izdir.
 
-![](gorseller/diagram-ayakizi.png){width=76%}
+![](gorseller/diagram-ayakizi.png){width=92%}
 
-## İki Tür
-
-| Tür | Kapsam |
-|:---|:---|
-| **Aktif** | Bilerek paylaştıklarınız |
-| **Pasif** | Kendiliğinden toplananlar |
-
-## Üç Özellik
-
-::: {.columns}
-::: {.column width="52%"}
-
-- **Kalıcı:** Silinse de kopyalanmış olabilir
-- **Aranabilir:** Yıllar sonra çıkabilir
-- **Birleştirilebilir:** Farklı kaynaklar birleştirilir
-
-Etkinlik geçmişi bunun somut bir örneğidir.
-
-:::
-
-::: {.column width="44%"}
+## Dijital Ayak İzinin Üç Özelliği
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-arama-gecmisi.png}\\[-1mm]
+\includegraphics[width=0.5\linewidth,keepaspectratio]{gorseller/ekran-arama-gecmisi.png}\\[-1mm]
 {\scriptsize\emph{Tarayıcı etkinlik geçmişi (örnek)}}
 \end{center}
 ```
 
-:::
-:::
+- **Kalıcı:** Silinse de kopyalanmış olabilir
+- **Aranabilir:** Yıllar sonra çıkabilir
+- **Birleştirilebilir:** Farklı kaynaklar birleştirilir
 
 ## İş Hayatında
 
@@ -178,26 +122,16 @@ Etkinlik geçmişi bunun somut bir örneğidir.
 
 ## Uygulama İzinlerini Sorgulayın
 
-::: {.columns}
-::: {.column width="52%"}
-
-- **Gerekli mi?** İşi için şart mı?
-- **Orantılı mı?** Fener uygulaması konumu neden ister?
-- **Ne zaman?** "Yalnızca kullanırken" daha güvenli
-
-:::
-
-::: {.column width="44%"}
-
 ```{=latex}
 \begin{center}
-\includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-uygulama-izinleri.png}\\[-1mm]
+\includegraphics[width=0.94\linewidth,keepaspectratio]{gorseller/ekran-uygulama-izinleri.png}\\[-1mm]
 {\scriptsize\emph{Android'de uygulama izinleri (örnek)}}
 \end{center}
 ```
 
-:::
-:::
+- **Gerekli mi?** İşi için şart mı?
+- **Orantılı mı?** Fener uygulaması konumu neden ister?
+- **Ne zaman?** "Yalnızca kullanırken" daha güvenli
 
 ## Sosyal Medya Ayarları
 
@@ -236,28 +170,56 @@ Bunun için **© işareti, telif bildirimi, lisans belirtme veya tescil zorunlu 
 
 ## Okuyucu Ne Yapabilir?
 
-| Kullanım | Genel hukuki durum |
-|:---|:---|
-| Eseri okuyup ya da izleyip bilgi edinmek | Serbest |
-| Eserin bağlantısını paylaşmak | Serbest |
-| Eserden kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
-| Eserin tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
-| Eseri kaynak göstererek kopyalamak | Tek başına yeterli değil |
-| Eseri değiştirerek kendi eseri gibi yayımlamak | İzin gerekir |
+```{=latex}
+\begin{center}
+{\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{7.8cm}>{\raggedright\arraybackslash}p{4.3cm}@{}}
+\textbf{Kullanım} & \textbf{Genel hukuki durum}\\
+\midrule[0.3pt]
+Eseri okuyup ya da izleyip bilgi edinmek & Serbest\\
+Eserin bağlantısını paylaşmak & Serbest\\
+Eserden kısa ve amacına uygun alıntı yapmak & FSEK koşullarıyla mümkün\\
+Eserin tamamını başka bir sitede yayımlamak & Kural olarak izin gerekir\\
+Eseri kaynak göstererek kopyalamak & Tek başına yeterli değil\\
+Eseri değiştirerek kendi eseri gibi yayımlamak & İzin gerekir\\
+\bottomrule[0.3pt]
+\end{tabular}}
+\end{center}
+```
 
 ## Lisans Basamakları
 
-![](gorseller/gorsel-lisans-basamaklari.png){width=52%}
+::: {.columns}
+::: {.column width="44%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=5.6cm,keepaspectratio]{gorseller/gorsel-lisans-basamaklari.png}
+\end{center}
+```
+
+:::
+
+::: {.column width="52%"}
+
+"Tamamen kullanıma kapalı" ile "tamamen serbest" arasında paylaşım yapmak için **Creative Commons** adı verilen düzenlemeler vardır.
+
+:::
+:::
 
 ## Creative Commons
 
 **Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir.
 
-Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlandığı **"müşterekler"** (İngilizce *commons*) düşüncesinden alır; 2001'de kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir.
+Telif hakkı kural olarak **"tüm hakları saklı"** demektir; Creative Commons ile eser sahibi, eserini **belirlediği koşullarla** başkalarının kullanımına açar. Adını, herkesin ortaklaşa yararlandığı **"müşterekler"** (İngilizce *commons*) düşüncesinden alır; 2001'de kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir.
 
 ## Creative Commons Koşulları
 
-![](gorseller/gorsel-cc-kosullari.png){width=60%}
+```{=latex}
+\begin{center}
+\includegraphics[width=0.62\linewidth,keepaspectratio]{gorseller/gorsel-cc-kosullari.png}
+\end{center}
+```
 
 Bir CC lisansı **BY, SA, NC, ND** koşullarının birleşimidir. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla kullanma, paylaşma, uyarlama — türev eser üretme).
 
@@ -278,7 +240,7 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 
 Çevrimiçi nezaket kurallarına **netiket** denir (İngilizce *netiquette*).
 
-- **Göndermeden okuyun** — ton kaybolur
+- **Mesajı göndermeden önce bir daha okuyun**
 - **Büyük harfle yazmayın** — bağırmak sayılır
 - **Kişisel tartışmayı herkese açık yapmayın**
 - **İzinsiz fotoğraf paylaşmayın**
