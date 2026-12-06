@@ -35,8 +35,8 @@ Kimliği **belirli veya belirlenebilir** bir kişiye ilişkin her türlü bilgid
 | Ad, soyad, TC kimlik no | Doğrudan kimlik |
 | Telefon, e-posta, adres | İletişim |
 | Doğum tarihi ve yeri | Kimlikle birleşir |
-| Konum, IP adresi | Cihaza/kişiye bağlanır |
-| Fotoğraf, ses kaydı | Biyometrik |
+| Konum, IP adresi | Kimliğinize bağlanır |
+| Fotoğraf, ses kaydı | Kişiyi tanımlar |
 | Sağlık, banka bilgisi | **Özel nitelikli** |
 
 ## Görüntüler de Kişisel Veridir
@@ -80,7 +80,9 @@ Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
 |:---|:---|
 | Veri sorumlusu | Veriyi işleyen kurum |
 | İlgili kişi | Verisi işlenen — **siz** |
-| Veri işleme | Toplama, saklama, paylaşma |
+| Veri işleme | Toplama, kaydetme, düzenleme, paylaşma, silme |
+
+Türkiye'de kişisel verileri **KVKK** korur; Avrupa Birliği'nde aynı işi **GDPR** yapar.
 
 ## Verinin İşlenmesi
 
@@ -247,13 +249,19 @@ Lisans ayrı, atıf ayrı bir konudur. İkisi de gerekir.
 
 # Dijital Etik
 
+## Sorumluluk
+
+Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız olduğumuzu düşünsek de söylediklerimiz **gerçek kişilere** ulaşır ve **kalıcı izler** bırakır.
+
 ## Çevrimiçi Nezaket
+
+Çevrimiçi nezaket kurallarına **netiket** denir (İngilizce *netiquette*).
 
 - **Göndermeden okuyun** — ton kaybolur
 - **Büyük harfle yazmayın** — bağırmak sayılır
 - **Kişisel tartışmayı herkese açık yapmayın**
 - **İzinsiz fotoğraf paylaşmayın**
-- **Yanlış bilgiyi yaymayın**
+- **Şüpheli bilgiyi yaymayın** — önce doğrulayın
 
 ## Dijital Etiğin İlkeleri
 
@@ -282,9 +290,10 @@ Notla değerlendirilmez.
 
 - **Kişisel veri**: kimliği belirli/belirlenebilir kişiye ilişkin bilgi
 - **Özel nitelikli veri** daha sıkı korunur
-- **KVKK**: öğrenme, düzeltme, silme, tazminat hakları
+- **KVKK**: öğrenme, düzeltme, silme, tazminat; AB'de **GDPR**
 - **Dijital ayak izi**: kalıcı, aranabilir, birleştirilebilir
 - **İzinler ve gizlilik ayarları** düzenli gözden geçirilmeli
+- **Telif kendiliğinden doğar**; **CC** lisansları (BY, SA, NC, ND) şartlı kullanım sağlar
 - **Kaynak göstermek kullanım hakkı vermez**
 - **Dijital etik**: kaynak belirt, izinsiz erişme, zarar verme
 
