@@ -145,7 +145,7 @@ Bir uygulama yüklediğinizde çeşitli izinler ister: konum, kamera, mikrofon, 
 - **Orantılı mı?** Bir fener uygulaması konumunuzu neden istiyor?
 - **Ne zaman?** "Yalnızca kullanırken" seçeneği, "her zaman"dan daha güvenlidir.
 
-![Bir uygulamanın istediği izinler: konum, kamera, mikrofon, kişiler (yer tutucu).](gorseller/ekran-uygulama-izinleri.png){width=56%}
+![Android'de bir uygulamanın izinlerine ulaşma: uygulamayı seçip izinlerini görüntüleme (örnek).](gorseller/ekran-uygulama-izinleri.png){width=92%}
 
 ## Sosyal medya gizlilik ayarları
 
@@ -271,6 +271,6 @@ Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik aya
 - **Creative Commons** — lisans türleri ve arama araçları. (creativecommons.org)
 - **BTK** — İnternet'in bilinçli ve güvenli kullanımına ilişkin yayınlar. (btk.gov.tr)
 - **W3C Erişilebilirlik Girişimi** — erişilebilirlik ilkeleri. (w3.org/WAI)
-- **Görsel kaynakları:** Güvenlik kamerası — *BlueSkyCCTV10*, Raysonho (Open Grid Scheduler), CC0 (Wikimedia Commons). Biyometrik görsel (parmak izi ve iris) yapay zekâ ile üretilmiştir. KVKK ilkeleri, telif basamakları ve Creative Commons koşulları görselleri Napkin (napkin.ai) ile üretilmiştir. Diğer şemalar (kişisel verinin birleşmesi, veri işleme adımları, dijital ayak izi, dijital etik) bu ders için hazırlanmıştır. Aydınlatma metni ekran görüntüsü Bilecik Şeyh Edebali Üniversitesi web sitesinden, etkinlik geçmişi ekran görüntüsü bir tarayıcıdan örnek olarak alınmıştır. Kalan ekran görüntüsü yer tutucuları, gerçek görüntü konulana kadar belgede durur.
+- **Görsel kaynakları:** Güvenlik kamerası — *BlueSkyCCTV10*, Raysonho (Open Grid Scheduler), CC0 (Wikimedia Commons). Biyometrik görsel (parmak izi ve iris) yapay zekâ ile üretilmiştir. KVKK ilkeleri, telif basamakları ve Creative Commons koşulları görselleri Napkin (napkin.ai) ile üretilmiştir. Diğer şemalar (kişisel verinin birleşmesi, veri işleme adımları, dijital ayak izi, dijital etik) bu ders için hazırlanmıştır. Aydınlatma metni ekran görüntüsü Bilecik Şeyh Edebali Üniversitesi web sitesinden, etkinlik geçmişi ekran görüntüsü bir tarayıcıdan, uygulama izinleri ekran görüntüsü Android'den örnek olarak alınmıştır. Kalan ekran görüntüsü yer tutucusu, gerçek görüntü konulana kadar belgede durur.
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.

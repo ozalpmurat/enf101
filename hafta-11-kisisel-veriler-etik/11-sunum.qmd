@@ -184,7 +184,7 @@ Etkinlik geçmişi bunun somut bir örneğidir.
 ```{=latex}
 \begin{center}
 \includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-uygulama-izinleri.png}\\[-1mm]
-{\scriptsize\emph{Uygulama izinleri ekranı (yer tutucu)}}
+{\scriptsize\emph{Android'de uygulama izinleri (örnek)}}
 \end{center}
 ```
 
