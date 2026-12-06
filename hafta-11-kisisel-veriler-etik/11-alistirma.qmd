@@ -68,19 +68,19 @@ C) İznin zorunlu olduğunu\
 D) Uygulamanın ücretsiz olduğunu\
 E) İznin işlevle orantılı olmadığını
 
-**6.** Creative Commons lisanslı bir eser için genellikle ne gerekir?\
-A) Hiçbir şey\
-B) İzin için ücret ödemek\
-C) Lisans şartlarına uymak, çoğunlukla atıf yapmak\
-D) Eseri değiştirmeden kullanmak\
-E) Lisansı iptal ettirmek
+**6.** İnternet'te gördüğünüz bir yazının altında telif veya lisans bilgisi bulunmuyorsa aşağıdakilerden hangisi doğrudur?\
+A) Yazı serbestçe kullanılabilir\
+B) Yazı kamu malı sayılır\
+C) Yazı yalnızca yazılı izinle korunur\
+D) Yazı yine de telif koruması altındadır\
+E) Yazının telif süresi dolmuştur
 
-**7.** Bir görselin altına kaynak yazmak ne sağlar?\
-A) Görseli kullanma hakkı verir\
-B) Telif sorununu ortadan kaldırır\
-C) Görseli kamu malı yapar\
-D) Yalnızca kaynağı belirtir; kullanım hakkı vermez\
-E) Eserin sahibinden sonradan izin alınmasını gerektirir
+**7.** Yalnızca **CC BY** koşuluyla paylaşılan bir eseri kullanırken genellikle tek koşul nedir?\
+A) Kaynağı belirtmek\
+B) Ücret ödemek\
+C) Ticari amaçla kullanmamak\
+D) Eseri değiştirmemek\
+E) Yazarından yazılı izin istemek
 
 **8.** Aşağıdakilerden hangisi dijital etiğe uygun bir davranıştır?\
 A) Başkasının hesabına izinsiz girmek\
@@ -106,9 +106,9 @@ E) Bir tartışmada karşı tarafı küçümsemek
 | 3 | A | İlgili kişi, kişisel verisi işlenen gerçek kişidir. Veriyi işleyen taraf veri sorumlusudur. |
 | 4 | C | Çerezler ve konum kaydı kullanıcı bir şey yapmadan toplanır; bu pasif izdir. Diğerleri aktif izdir. |
 | 5 | E | Doğru değerlendirme E seçeneğindedir: fener uygulamasının işini yapmak için konuma ihtiyacı yoktur; bu izin işlevle orantılı değildir. |
-| 6 | C | Creative Commons lisansları kullanıma izin verir ancak şartları vardır; en yaygını atıf yapmaktır. |
-| 7 | D | Kaynak gösterme kaynağı belirtir; kullanım hakkı lisans konusudur ve ayrıdır. |
-| 8 | B | Yanlış bilgiyi düzeltmek sorumlu davranıştır. Diğer üç seçenek etik dışı ve bazıları suçtur. |
+| 6 | D | Eser, altında açıklama olmasa da meydana geldiği anda telif koruması altındadır (FSEK); © işareti veya tescil gerekmez. |
+| 7 | A | CC BY yalnızca atıf (kaynağı belirtme) koşulunu ister; ticari kullanım ve değiştirme serbesttir. |
+| 8 | B | Yanlış bilgiyi düzeltmek sorumlu davranıştır. Diğer dört seçenek etik dışıdır ve bazıları suçtur. |
 | 9 | Yanlış | Paylaşım silinse de kopyalanmış, arşivlenmiş veya ekran görüntüsü alınmış olabilir; iz tamamen kaybolmaz. |
 | 10 | Doğru | KVKK kapsamında ilgili kişinin verilerinin silinmesini veya yok edilmesini isteme hakkı vardır. |
 
