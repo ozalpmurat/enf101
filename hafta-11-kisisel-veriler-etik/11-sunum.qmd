@@ -208,8 +208,8 @@ Etkinlik geçmişi bunun somut bir örneğidir.
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-gizlilik-ayarlari.png}\\[-1mm]
-{\scriptsize\emph{Gizlilik ayarları ekranı (yer tutucu)}}
+\includegraphics[width=\linewidth,height=4.6cm,keepaspectratio]{gorseller/diagram-gizlilik-ayarlari.png}\\[-1mm]
+{\scriptsize\emph{Sosyal medya gizlilik ayarları (temsilî)}}
 \end{center}
 ```
 
