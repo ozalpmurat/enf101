@@ -36,7 +36,8 @@ Kimliği **belirli veya belirlenebilir** bir kişiye ilişkin her türlü bilgid
 | Doğum tarihi ve yeri | Kimlikle birleşir |
 | Konum, IP adresi | Kimliğinize bağlanır |
 | Fotoğraf, ses kaydı | Kişiyi tanımlar |
-| Sağlık, banka bilgisi | **Özel nitelikli** |
+| Sağlık bilgisi | **Özel nitelikli** |
+| Banka, finans bilgisi | Hassas; **özel nitelikli değil** |
 
 ## Görüntüler de Kişisel Veridir
 
@@ -48,7 +49,7 @@ Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=0.66\linewidth,keepaspectratio]{gorseller/foto-biyometrik.jpg}
+\includegraphics[width=0.66\linewidth,keepaspectratio]{gorseller/gorsel-biyometrik.jpg}
 \end{center}
 ```
 
@@ -62,7 +63,7 @@ Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **
 
 | Kavram | Anlamı |
 |:---|:---|
-| Veri sorumlusu | Veriyi işleyen kurum |
+| Veri sorumlusu | Verilerin işlenme amacını ve biçimini belirleyen kurum |
 | İlgili kişi | Verisi işlenen — **siz** |
 | Veri işleme | Toplama, kaydetme, düzenleme, paylaşma, silme |
 
@@ -99,7 +100,7 @@ Kişisel veriler işlenirken **beş temel ilkeye** uyulur:
 ```{=latex}
 \begin{center}
 \includegraphics[width=0.55\linewidth,keepaspectratio]{gorseller/ekran-kvkk-aydinlatma.png}\\[-1mm]
-{\scriptsize\emph{Üniversitenin aydınlatma metni sayfası}}
+{\scriptsize\emph{Bilecik Şeyh Edebali Üniversitesi'nin aydınlatma metni sayfası}}
 \end{center}
 ```
 
@@ -128,7 +129,7 @@ Veri sorumlusuna **yazılı başvuru** ile. Yanıt gelmezse **Kişisel Verileri 
 
 ## İş Hayatında
 
-İşverenler ve komiteler aday hakkında **açık kaynak araştırması** yapar.
+İşverenler ve kabul komiteleri aday hakkında **herkese açık kaynaklardan araştırma** yapar.
 
 **Paylaşırken ölçü:** *"Bunu beş yıl sonra işverenim görsün ister miydim?"*
 
@@ -286,7 +287,7 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
 \textbf{Yanlış inanış} & \textbf{Gerçek}\\
 \midrule[0.3pt]
-"Ücretsiz uygulamalar karşılıksızdır" & Bedeli \textbf{verinizdir}\\
+"Ücretsiz uygulamalar karşılıksızdır" & Bedelini \textbf{verilerinizle} ödersiniz\\
 "Paylaşımı silmek izimi siler" & Kopyalanmış olabilir\\
 "Kaynak gösterirsem kullanabilirim" & Kaynak göstermek \textbf{kullanım hakkı vermez}\\
 "Altında telif yoksa serbesttir" & Koruma \textbf{kendiliğinden} doğar\\
@@ -314,7 +315,7 @@ Notla değerlendirilmez.
 - **İzinler ve gizlilik ayarları** düzenli gözden geçirilmeli
 - **Telif kendiliğinden doğar**; **CC** lisansları (BY, SA, NC, ND) şartlı kullanım sağlar
 - **Kaynak göstermek kullanım hakkı vermez**
-- **Dijital etik**: kaynak belirt, izinsiz erişme, zarar verme, gizliliğe saygı
+- **Dijital etik**: kaynak belirt, izinsiz erişme, zarar verme, gizliliğe saygı, erişilebilirliği düşün
 
 ## Gelecek Hafta
 

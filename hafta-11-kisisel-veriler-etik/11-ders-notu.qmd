@@ -13,12 +13,12 @@ format:
 
 Her gün, farkında olmadan çok sayıda veri bırakıyoruz: bir uygulamaya verilen konum izni, bir siteye bırakılan çerez, bir sosyal medya paylaşımı, bir alışveriş kaydı. Bunların bir kısmı sıradan görünür; ama bir araya geldiklerinde **kim olduğunuzu, ne yaptığınızı ve neyi tercih ettiğinizi** anlatan bir tablo oluşturur.
 
-Bu hafta üç soruya cevap arıyoruz: **Bu veriler kimin?**, **nasıl korunuyor?** ve **çevrimiçi ortamda nasıl sorumlu davranılır?**
+Bu hafta dört soruya cevap arıyoruz: **Bu veriler kimin?**, **Nasıl korunuyor?**, **Başkasının eserini nasıl kullanabiliriz?** ve **Çevrimiçi ortamda nasıl sorumlu davranılır?**
 
 ::: {.callout-note}
 ## Bu haftanın temel fikri
 
-İnternet'te ücretsiz görünen hizmetlerin çoğunda ödenen bedel paradır değil, **veridir**. Bunu bilmek, bilinçli kullanıcı olmanın ilk adımıdır.
+İnternet'te ücretsiz görünen hizmetlerin çoğunda ödenen bedel para değil, **veridir**. Bunu bilmek, bilinçli kullanıcı olmanın ilk adımıdır.
 :::
 
 # Bu Haftanın Öğrenme Çıktıları
@@ -47,7 +47,8 @@ Bu hafta üç soruya cevap arıyoruz: **Bu veriler kimin?**, **nasıl korunuyor?
 | Konum bilgisi | Konumunuz kimliğinize bağlanır |
 | IP adresi | Cihazınız kimliğinize bağlanır |
 | Fotoğraf, ses kaydı | Kişiyi tanımlar |
-| Sağlık ve banka bilgileri | **Özel nitelikli** kişisel veri |
+| Sağlık bilgileri | **Özel nitelikli** kişisel veri |
+| Banka ve finans bilgileri | Hassas; ama **özel nitelikli değil** |
 :::
 
 ![Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel veridir.](gorseller/foto-guvenlik-kamerasi.jpg){width=56%}
@@ -58,7 +59,7 @@ Bu hafta üç soruya cevap arıyoruz: **Bu veriler kimin?**, **nasıl korunuyor?
 Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir ve daha sıkı korunur. Size veya başkasına ait olan bu tür bilgileri çevrimiçi ortamda paylaşırken çok daha dikkatli olmak gerekir.
 :::
 
-![Biyometrik veriler (parmak izi, iris gibi) özel nitelikli kişisel veridir.](gorseller/foto-biyometrik.jpg){width=80%}
+![Biyometrik veriler (parmak izi, iris gibi) özel nitelikli kişisel veridir.](gorseller/gorsel-biyometrik.jpg){width=80%}
 
 # KVKK: Kişisel Verilerin Korunması
 
@@ -67,7 +68,7 @@ Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **
 ::: {tbl-colwidths="[26,74]"}
 | Kavram | Anlamı |
 |:---|:---|
-| **Veri sorumlusu** | Veriyi işleyen kurum veya kişi (örneğin üniversiteniz) |
+| **Veri sorumlusu** | Verilerin işlenme amacını ve biçimini belirleyen kurum (ör. üniversiteniz) |
 | **İlgili kişi** | Verisi işlenen kişi — yani **siz** |
 | **Veri işleme** | Toplama, kaydetme, düzenleme, paylaşma, silme |
 :::
@@ -84,7 +85,7 @@ Türkiye'de kişisel verileri **KVKK** korur; Avrupa Birliği'nde aynı işi **G
 
 Kişisel veriler işlenirken şu ilkelere uyulmalıdır: hukuka ve dürüstlük kurallarına uygunluk, belirli ve meşru amaç, ölçülülük, doğruluk ve güncellik, belirli süre saklama.
 
-![Kişisel verilerin işlenme ilkeleri.](gorseller/gorsel-kvkk-ilkeler.png){width=66%}
+![Kişisel verilerin işlenmesinde uyulması gereken beş temel ilke.](gorseller/gorsel-kvkk-ilkeler.png){width=66%}
 
 ## İlgili kişinin hakları
 
@@ -104,7 +105,7 @@ Verisi işlenen kişi olarak **haklarınız** vardır:
 Veri sorumlusuna (örneğin üniversitenize) yazılı başvurarak bu haklarınızı kullanabilirsiniz. Başvurunuz reddedilirse veya yanıt verilmezse **Kişisel Verileri Koruma Kurulu**'na şikâyet edebilirsiniz. Kurumsal web sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" başlıkları altında bu bilgiler bulunur.
 :::
 
-![Bir üniversitenin "Genel Bilgilendirme ve Aydınlatma Metni" sayfası (örnek).](gorseller/ekran-kvkk-aydinlatma.png){width=72%}
+![Bilecik Şeyh Edebali Üniversitesi'nin aydınlatma metni sayfası (örnek).](gorseller/ekran-kvkk-aydinlatma.png){width=72%}
 
 # Dijital Ayak İzi
 
@@ -130,7 +131,7 @@ Ayak izinin üç özelliği onu önemli kılar:
 ::: {.callout-warning}
 ## Üniversite ve iş hayatında
 
-İşverenler ve kabul komiteleri, adaylar hakkında **açık kaynak araştırması** yapabilir. Sosyal medyadaki bir paylaşım, yıllar sonra bir iş başvurunuzu etkileyebilir.
+İşverenler ve kabul komiteleri, adaylar hakkında **herkese açık kaynaklardan araştırma** yapabilir. Sosyal medyadaki bir paylaşım, yıllar sonra bir iş başvurunuzu etkileyebilir.
 
 **Pratik ölçü:** Paylaşmadan önce şu soruyu sorun — *"Bunu beş yıl sonra işverenimin görmesini ister miydim?"*
 :::
@@ -178,20 +179,9 @@ Peki okuyucu ne yapabilir?
 | Eseri değiştirerek kendi eseri gibi yayımlamak | İzin gerekir |
 :::
 
-::: {.callout-warning}
-## Sık yapılan telif hataları
-
-- **Görsel:** İnternet'ten bulunan fotoğrafı ödevde kullanmak — kaynak göstermek **kullanım hakkı vermez**.
-- **Metin:** Uzun bir bölümü alıntılayıp kaynak belirtmemek.
-- **Yazılım:** Korsan yazılım kullanmak — hem hukuka aykırı hem güvenlik riski.
-- **Müzik/video:** Sunuda telifli müzik kullanmak.
-
-**Doğru yol:** lisansı uygun kaynakları tercih etmek ve her zaman kaynak göstermek.
-:::
-
 ## Creative Commons telif modeli
 
-İnternet'te paylaşılan eserlerin kullanım haklarını belirtmek için **ortak bir dil** ihtiyacı doğmuş ve **Creative Commons** (Türkçesi: *yaratıcı müşterekler*; kısaca **CC**) adı verilen model önerilmiştir. Bu sayede insanlar, ürettikleri eserin başkaları tarafından nasıl kullanılabileceğini herkesin anlayabileceği biçimde belirtebilir.
+İnternet'te paylaşılan eserlerin kullanım haklarını belirtmek için herkesin anlayacağı **ortak bir dile** ihtiyaç vardır. Bu ihtiyaçtan doğan **Creative Commons** modeli, yazılımdaki **açık kaynak** düşüncesinin eserler ve içerikler dünyasındaki karşılığı olarak görülebilir.
 
 ![Eser kullanımında üç basamak: telifli, Creative Commons ve kamu malı.](gorseller/gorsel-lisans-basamaklari.png){width=52%}
 
@@ -205,9 +195,20 @@ Peki okuyucu ne yapabilir?
 
 **Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir. Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlanabildiği **"müşterekler"** (İngilizce *commons*) düşüncesinden alır; 2001'de kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir. Amaç, telifli eser ile kamu malı arasında bir orta yol sunmaktır.
 
-![Creative Commons koşulları.](gorseller/gorsel-cc-kosullari.png){width=84%}
+![Creative Commons lisansını oluşturan BY, SA, NC ve ND koşulları.](gorseller/gorsel-cc-kosullari.png){width=84%}
 
 Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir, uyarlayabilir — yani türev eser üretebilirsiniz).
+
+::: {.callout-warning}
+## Sık yapılan telif hataları
+
+- **Görsel:** İnternet'ten bulunan fotoğrafı ödevde kullanmak — kaynak göstermek **kullanım hakkı vermez**.
+- **Metin:** Uzun bir bölümü alıntılayıp kaynak belirtmemek.
+- **Yazılım:** Korsan yazılım kullanmak — hem hukuka aykırı hem güvenlik riski.
+- **Müzik/video:** Sunuda telifli müzik kullanmak.
+
+**Doğru yol:** lisansı uygun kaynakları tercih etmek ve her zaman kaynak göstermek.
+:::
 
 # Dijital Etik ve Sorumlu Davranış
 
@@ -217,7 +218,7 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 
 Çevrimiçi ortamda geçerli nezaket kurallarına **netiket** denir (İngilizce *netiquette*; *net* ve *etiquette* sözcüklerinden türetilmiştir).
 
-- **Yazdığınızı göndermeden okuyun.** Yazılı iletişimde ton kaybolur; şaka, hakaret gibi anlaşılabilir.
+- **Yazdığınızı göndermeden okuyun.** Yazılı iletişimde ton kaybolur; bir şaka hakaret olarak anlaşılabilir.
 - **Büyük harfle yazmayın.** Çevrimiçi ortamda bağırmak sayılır.
 - **Kişisel tartışmayı herkese açık yapmayın.** Özel mesaj kullanın.
 - **Başkasının fotoğrafını izinsiz paylaşmayın.**
@@ -250,7 +251,7 @@ Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik aya
 - **Uygulama izinleri** ve **gizlilik ayarları** düzenli olarak gözden geçirilmelidir.
 - **Telif hakkı** eserle birlikte, hiçbir bildirim gerekmeden doğar; **Creative Commons** lisansları (BY, SA, NC, ND koşullarının birleşimi) şartlı kullanım sağlar.
 - **Kaynak göstermek**, kullanım hakkı vermez; lisans ayrı bir konudur.
-- **Dijital etik**: kaynağı belirtmek, izinsiz erişmemek, zarar vermemek, gizliliğe saygı.
+- **Dijital etik**: kaynağı belirtmek, izinsiz erişmemek, zarar vermemek, gizliliğe saygı, erişilebilirlik.
 
 # Kendini Sınama Soruları
 
@@ -261,7 +262,7 @@ Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik aya
 5. Bir uygulama izni isterken hangi üç soruyu sormalısınız?
 6. Telifli bir görseli ödevde kullanmanın doğru yolu nedir?
 7. Kaynak göstermek neden kullanım hakkı vermez?
-8. Dijital etiğin üç ilkesini yazın.
+8. Dijital etiğin ilkelerinden üçünü yazın.
 
 # Kaynaklar
 

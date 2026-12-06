@@ -103,7 +103,7 @@ E) Bir tartışmada karşı tarafı küçümsemek
 |:-----|:------|:----------------------------------------------------------------------------------------------------------------------------------|
 | 1 | E | Kişisel veri olmayan ifade E seçeneğindedir: hava durumu tahmini kişiye ilişkin bir bilgi değildir. Telefon numarası, TC kimlik numarası, okul numarası ve e-posta adresi kişiyi belirlenebilir kılar. |
 | 2 | B | Sağlık bilgisi özel nitelikli kişisel veridir ve daha sıkı korunur. |
-| 3 | A | İlgili kişi, kişisel verisi işlenen gerçek kişidir. Veriyi işleyen taraf veri sorumlusudur. |
+| 3 | A | İlgili kişi, kişisel verisi işlenen gerçek kişidir. Verilerin işlenme amacını ve biçimini belirleyen taraf ise veri sorumlusudur. |
 | 4 | C | Çerezler ve konum kaydı kullanıcı bir şey yapmadan toplanır; bu pasif izdir. Diğerleri aktif izdir. |
 | 5 | E | Doğru değerlendirme E seçeneğindedir: fener uygulamasının işini yapmak için konuma ihtiyacı yoktur; bu izin işlevle orantılı değildir. |
 | 6 | D | Eser, altında açıklama olmasa da meydana geldiği anda telif koruması altındadır (FSEK); © işareti veya tescil gerekmez. |
