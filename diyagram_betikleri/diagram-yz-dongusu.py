@@ -1,5 +1,5 @@
 # 12. hafta: büyük veri ile yapay zekâ arasındaki döngü.
-# İki kutu (BÜYÜK VERİ, YAPAY ZEKÂ) ve aralarında iki yönlü iki ok.
+# İki kutu (BÜYÜK VERİ, YAPAY ZEKÂ) ve aralarında kesişmeyen iki yay.
 #
 # Kullanım:
 #   python3 diyagram_betikleri/diagram-yz-dongusu.py            # PNG üretir
@@ -9,7 +9,9 @@
 #
 # Şemanın içine başlık yazılmaz (AGENTS.md §8). Bu şema, tek yönlü
 # "veri → model → eğitim" akışından (diagram-yz-akis) farklıdır: burada iki
-# taraf birbirini besleyen bir halka oluşturur.
+# taraf birbirini besleyen bir halka oluşturur. Üst yay soldan sağa, alt yay
+# sağdan sola akar; ikisi de kutuların dışına doğru kavislenir, böylece
+# ortada kesişmezler ve etiketler yayın üstüne binmez.
 
 import sys
 from pathlib import Path
@@ -31,15 +33,19 @@ GRI = "#595959"
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 
-G, Y = 16.0, 6.0
+G, Y = 16.0, 6.4
 
-KUTU_W, KUTU_H, KUTU_Y = 4.8, 1.9, 2.05
+KUTU_W, KUTU_H, KUTU_Y = 4.8, 1.9, 2.25
 SOL_X = 0.6
 SAG_X = G - 0.6 - KUTU_W
 MERKEZ_Y = KUTU_Y + KUTU_H / 2
 
 BASLIK_FS, ALT_FS, ETIKET_FS = 13, 9.5, 9.5
 IC_PAY = 0.35
+
+# Yayın uç noktaları ve kavis miktarı.
+KAVIS = 0.45
+UC_KAYMA = 0.40   # uçların merkez çizgisinden dikey kayması
 
 KUTULAR = [
     (SOL_X, "BÜYÜK VERİ", "çok, hızlı, çeşitli"),
@@ -66,6 +72,7 @@ def kur():
     ax.set_xlim(0, G)
     ax.set_ylim(0, Y)
     ax.axis("off")
+
     for i, (x, baslik, alt) in enumerate(KUTULAR):
         kenar, zemin = (LAC, ZEMIN) if i == 0 else (MAVI, ACIK)
         ax.add_patch(FancyBboxPatch((x, KUTU_Y), KUTU_W, KUTU_H,
@@ -76,21 +83,23 @@ def kur():
                 fontsize=BASLIK_FS, color=kenar, fontweight="bold", zorder=3)
         ax.text(cx, MERKEZ_Y - 0.45, alt, ha="center", va="center",
                 fontsize=ALT_FS, color=GRI, zorder=3)
-    # üst ok: büyük veri → yapay zekâ
-    ax.add_patch(FancyArrowPatch((SOL_X + KUTU_W, MERKEZ_Y + 0.45),
-                                 (SAG_X, MERKEZ_Y + 0.45),
-                                 connectionstyle="arc3,rad=0.25",
+
+    # Üst yay: büyük veri → yapay zekâ (kutuların üstüne doğru kavislenir).
+    ax.add_patch(FancyArrowPatch((SOL_X + KUTU_W, MERKEZ_Y + UC_KAYMA),
+                                 (SAG_X, MERKEZ_Y + UC_KAYMA),
+                                 connectionstyle=f"arc3,rad={-KAVIS}",
                                  arrowstyle="-|>", mutation_scale=18,
                                  linewidth=2.2, color=MAVI, zorder=3))
-    ax.text(G / 2, MERKEZ_Y + 1.6, UST_ETIKET, ha="center", va="center",
+    ax.text(G / 2, MERKEZ_Y + 2.0, UST_ETIKET, ha="center", va="center",
             fontsize=ETIKET_FS, color=GRI, fontweight="bold", zorder=3)
-    # alt ok: yapay zekâ → büyük veri
-    ax.add_patch(FancyArrowPatch((SAG_X, MERKEZ_Y - 0.45),
-                                 (SOL_X + KUTU_W, MERKEZ_Y - 0.45),
-                                 connectionstyle="arc3,rad=0.25",
+
+    # Alt yay: yapay zekâ → büyük veri (kutuların altına doğru kavislenir).
+    ax.add_patch(FancyArrowPatch((SAG_X, MERKEZ_Y - UC_KAYMA),
+                                 (SOL_X + KUTU_W, MERKEZ_Y - UC_KAYMA),
+                                 connectionstyle=f"arc3,rad={-KAVIS}",
                                  arrowstyle="-|>", mutation_scale=18,
                                  linewidth=2.2, color=MAVI, zorder=3))
-    ax.text(G / 2, MERKEZ_Y - 1.6, ALT_ETIKET, ha="center", va="center",
+    ax.text(G / 2, MERKEZ_Y - 2.0, ALT_ETIKET, ha="center", va="center",
             fontsize=ETIKET_FS, color=GRI, fontweight="bold", zorder=3)
     return fig, ax
 
