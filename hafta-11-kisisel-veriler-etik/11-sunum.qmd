@@ -70,6 +70,16 @@ Türkiye'de kişisel verileri **KVKK** korur; Avrupa Birliği'nde aynı işi **G
 
 Toplama, kaydetme, düzenleme, paylaşma ve silme — hepsi "veri işleme" sayılır.
 
+## İlkeler
+
+Kişisel veriler işlenirken **beş temel ilkeye** uyulur:
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.58\linewidth,height=5.4cm,keepaspectratio]{gorseller/gorsel-kvkk-ilkeler.png}
+\end{center}
+```
+
 ## İlgili Kişinin Hakları
 
 - İşlenip işlenmediğini **öğrenme**
@@ -230,6 +240,10 @@ Bir CC lisansı **BY, SA, NC, ND** koşullarının birleşimidir. En yaygını *
 - **Yazılım:** Korsan kullanmak
 - **Müzik/video:** Sunuda telifli müzik
 
+::: {.callout-warning}
+**Kaynak göstermek kullanım hakkı vermez.** Lisans ayrı, atıf ayrı bir konudur; ikisi de gerekir.
+:::
+
 # Dijital Etik
 
 ## Sorumluluk
@@ -259,6 +273,24 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 ![](gorseller/diagram-dijital-etik.png){width=92%}
 
 # Kapanış
+
+## Doğru Bilinen Yanlışlar
+
+```{=latex}
+\begin{center}
+{\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
+\textbf{Yanlış inanış} & \textbf{Gerçek}\\
+\midrule[0.3pt]
+"Ücretsiz uygulamalar karşılıksızdır" & Bedeli \textbf{verinizdir}\\
+"Paylaşımı silmek izimi siler" & Kopyalanmış olabilir\\
+"Kaynak gösterirsem kullanabilirim" & Kaynak göstermek \textbf{kullanım hakkı vermez}\\
+"Altında telif yoksa serbesttir" & Koruma \textbf{kendiliğinden} doğar\\
+"Sıradan biriyim, verim önemsiz" & Veriler birleşince \textbf{sizi tanımlar}\\
+\bottomrule[0.3pt]
+\end{tabular}}
+\end{center}
+```
 
 ## Uygulama: Dijital Ayak İzinizi İnceleyin
 
