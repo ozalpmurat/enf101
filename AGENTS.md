@@ -3,7 +3,7 @@
 Bu dosya, bu klasörde çalışan yapay zekâ ajanları ve içerik üreten kişiler için hazırlanmıştır.
 Projenin nasıl kurulduğunu, hangi kurallara uyulduğunu ve hangi tuzaklara düşülmemesi gerektiğini anlatır.
 
-Son güncelleme: 05.11.2026
+Son güncelleme: 06.12.2026
 
 **Genel editoryal ilkeler.** Bu dosya projeye özel, bağlayıcı kuralları içerir. Ders
 malzemelerinin dili, kapsamı, görselleri ve yerleşimi için daha genel ilkeler kök dizindeki
@@ -61,7 +61,7 @@ Ders, klasik "temel bilgi teknolojileri" kapsamındadır. **Programlama öğreti
 ├─ WINDOWS-KURULUM.md            Windows'ta depo kurulumu ve derleme adımları (PowerShell)
 └─ hafta-NN-konu/                NN = 01 … 14, konu = kısa konu adı
    ├─ NN-ders-notu.qmd + .pdf    8–12 sayfa
-   ├─ NN-sunum.qmd + .pdf        25–38 slayt (hedef ~30)
+   ├─ NN-sunum.qmd + .pdf        38–40 slayt (hedef)
    ├─ NN-alistirma.qmd + .pdf     3 sayfa · 10 soru (5 şıklı) + cevap anahtarı
    └─ gorseller/*.png            o haftanın diyagramları
 ```
@@ -238,7 +238,7 @@ daha önce "Carlito" ve "TeX Gyre Heros" denendi, ikisi de geliştiricinin makin
 için derleme kırıldı. Şu an TeX'in her kurulumda bulunan varsayılan fontu kullanılıyor.
 Font değiştirilecekse, seçilen fontun **her işletim sisteminde** var olduğundan emin olunmalıdır.
 
-**4. Slayt sayısı hedefi ~30.** 25–38 aralığı kabul edilebilir; 40'ı geçen sunu sadeleştirilmelidir.
+**4. Slayt sayısı hedefi 38–40'tır.** 38'in altındaki sunu genişletilmeli, 40'ı geçen sunu sadeleştirilmelidir.
 
 **5. Graphviz şemaları beamer'da slaytı taşar.** Beamer şablonu, Quarto'nun ürettiği Graphviz
 görselini slayt sınırına sığdırmaz; görseli sabit 25,4 × 17,8 cm olarak basar ve şema ekrandan taşar.
@@ -771,7 +771,7 @@ Kapatılan başlıklar ve kararları:
   `lightbg`; §8) geri eklendi — şablon yenilenirken düşmüşlerdi ve TikZ şeması içeren örnek sunumu
   "Undefined color `enfnavy`" hatasıyla derlenmez hâle getirmişlerdi.
 
-- **Sunu kalabalığı:** Hedef ~30, kabul edilen üst sınır 38 slayttır. Yeni bir konu eklenirse
+- **Sunu kalabalığı:** Hedef 38–40 slayttır; 40'ı geçmemelidir. Yeni bir konu eklenirse
   başka bir yerden yer açmak gerekir.
 
 - **Uyarı kutuları:** iki haftada ikişer olan `callout-warning` kutuları tüm sunulara
