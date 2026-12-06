@@ -220,19 +220,40 @@ Etkinlik geçmişi bunun somut bir örneğidir.
 
 # Telif ve Lisans
 
-## Eserle Birlikte Doğar
+## Telif Kendiliğinden Doğar
 
-![](gorseller/diagram-lisans.png){width=76%}
+Bir eser **meydana geldiği anda** telif koruması doğar. Türkiye'de **5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)** telif haklarını düzenler.
 
-| Durum | Ne yapabilirsiniz |
+İnternet'te gördüğünüz bir yazının, fotoğrafın ya da videonun altında telif/lisans açıklaması **bulunmaması**, onun serbestçe kullanılabileceği anlamına gelmez.
+
+Bunun için **© işareti, telif bildirimi, lisans belirtme veya tescil zorunlu değildir.**
+
+## Okuyucu Ne Yapabilir?
+
+| Kullanım | Genel hukuki durum |
 |:---|:---|
-| Telifli | İzin gerekir |
-| Creative Commons | Şartlara uyarak kullanım |
-| Kamu malı (CC0) | Serbest, atıf gerekmez |
+| Eseri okuyup ya da izleyip bilgi edinmek | Serbest |
+| Eserin bağlantısını paylaşmak | Serbest |
+| Eserden kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
+| Eserin tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
+| Eseri kaynak göstererek kopyalamak | Tek başına yeterli değil |
+| Eseri değiştirerek kendi eseri gibi yayımlamak | İzin gerekir |
+
+## Lisans Basamakları
+
+![](gorseller/gorsel-lisans-basamaklari.png){width=52%}
+
+## Creative Commons
+
+**Creative Commons (CC)**, eser sahibine **"bazı hakları saklı"** demeyi sağlayan bir lisans ailesidir.
+
+Telif hakkı "tüm hakları saklı" iken, CC ile sahibi eserini belirlediği koşullarla herkesin kullanımına açar. Adını, herkesin ortaklaşa yararlandığı **"müşterekler"** (İngilizce *commons*) düşüncesinden alır; 2001'de kurulan, kâr amacı gütmeyen bir kuruluş tarafından geliştirilmiştir.
 
 ## Creative Commons Koşulları
 
-![](gorseller/diagram-cc-lisanslar.png){width=88%}
+![](gorseller/gorsel-cc-kosullari.png){width=60%}
+
+Bir CC lisansı **BY, SA, NC, ND** koşullarının birleşimidir. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla kullanma, paylaşma, uyarlama — türev eser üretme).
 
 ## Sık Yapılan Telif Hataları
 
@@ -240,12 +261,6 @@ Etkinlik geçmişi bunun somut bir örneğidir.
 - **Metin:** Uzun alıntıyı kaynaksız almak
 - **Yazılım:** Korsan kullanmak
 - **Müzik/video:** Sunuda telifli müzik
-
-## Kritik Ayrım
-
-**Kaynak göstermek, kullanım hakkı vermez.**
-
-Lisans ayrı, atıf ayrı bir konudur. İkisi de gerekir.
 
 # Dijital Etik
 
