@@ -82,9 +82,15 @@ Bu ders boyunca kullandığınız pek çok araç — arama motorunuz, e-posta he
 
 # Yapay Zekâ Nasıl Öğrenir?
 
-Yapay zekânın çoğu bugünkü biçimi **makine öğrenmesi**ne dayanır: programa kural yazmak yerine, **örneklerden öğrenmesi** sağlanır. **Derin öğrenme** ise makine öğrenmesinin, çok katmanlı modellerle görüntü, ses ve metin gibi karmaşık verileri işleyen alt alanıdır. Bu üç alan iç içedir: her derin öğrenme bir makine öğrenmesidir, her makine öğrenmesi de bir yapay zekâdır — ama tersi doğru değildir.
+Yapay zekânın çoğu bugünkü biçimi **makine öğrenmesi**ne dayanır: programa kural yazmak yerine, **örneklerden öğrenmesi** sağlanır.
 
 ![Yapay zekâ, makine öğrenmesi ve derin öğrenme arasındaki kapsama ilişkisi.](gorseller/diagram-yz-ml-dl.png){width=52%}
+
+Yapay zekâ, makine öğrenmesi ve derin öğrenme iç içe alanlardır: her derin öğrenme bir makine öğrenmesi, her makine öğrenmesi de bir yapay zekâdır — ama tersi doğru değildir. Bu üç alan farklı zamanlarda doğdu:
+
+- **Yapay zekâ (1956):** İnsan zekâsı gerektiren işleri bilgisayara yaptırma alanı; terim, ABD'deki Dartmouth Konferansı'nda ortaya atıldı.
+- **Makine öğrenmesi (1959):** Kuralları elle yazmak yerine örneklerden öğrenmeye dayanan dal; terimi Arthur Samuel, dama oynayan programıyla kullandı.
+- **Derin öğrenme (2006'dan itibaren):** Makine öğrenmesinin, çok katmanlı yapay sinir ağlarıyla görüntü, ses ve metin gibi karmaşık verileri işleyen alt alanı.
 
 ## Algoritma: adım adım tanımlamak
 
@@ -130,7 +136,9 @@ Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabil
 
 ## Derin öğrenme ve GPU bağlantısı
 
-Çok sayıda katmandan oluşan **derin öğrenme** modelleri, örneklerden daha karmaşık desenleri çıkarır; eğitimleri ise çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı, GPU'nun aynı işi CPU'ya göre çok daha hızlı tamamlamasını sağlar. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur. Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur. GPU'nun yanında, yalnızca yapay zekâ için tasarlanmış **TPU** (tensor işlem birimi) ve **NPU** (sinir ağı işlemcisi) gibi özel işlemciler de kullanılır.
+Çok sayıda katmandan oluşan **derin öğrenme** modelleri, örneklerden daha karmaşık desenleri çıkarır; eğitimleri ise çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU, Graphics Processing Unit)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı, GPU'nun aynı işi CPU'ya göre çok daha hızlı tamamlamasını sağlar. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur.
+
+Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur. GPU'nun yanında, yalnızca yapay zekâ için tasarlanmış **TPU** (tensor işlem birimi, Tensor Processing Unit) ve **NPU** (sinir ağı işlemcisi, Neural Processing Unit) gibi özel işlemciler de kullanılır.
 
 ::: {#fig-yz-donanim layout-ncol=2}
 ![Grafik işlemci (GPU, örnek).](gorseller/foto-gpu.jpg){width=88%}
