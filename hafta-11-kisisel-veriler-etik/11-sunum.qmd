@@ -9,12 +9,13 @@ format: beamer
 
 ## Öğrenme Çıktıları
 
-- Kişisel veri kavramını açıklar.
-- KVKK'nın temel ilkelerini ve haklarını bilir.
-- Dijital ayak izini açıklar.
-- Gizlilik ayarlarını ve izinleri yönetir.
-- Telif ve lisans türlerini ayırt eder.
-- Dijital ortamda sorumlu davranır.
+- Kişisel veri kavramını ve hangi bilgilerin kişisel veri olduğunu açıklar.
+- KVKK'nın temel ilkelerini ve ilgili kişinin haklarını bilir.
+- Dijital ayak izini ve etkilerini açıklar.
+- Gizlilik ayarlarını ve uygulama izinlerini yönetir.
+- Telif hakkı ve lisans türlerini ayırt eder.
+- Kaynak göstermenin etik ve hukuki gerekliliğini açıklar.
+- Dijital ortamda sorumlu davranış ilkelerini uygular.
 
 # Kişisel Veri
 
@@ -76,6 +77,8 @@ Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
 
 ## Temel Kavramlar
 
+**KVKK** (6698 sayılı Kişisel Verilerin Korunması Kanunu) kişisel verilerin işlenmesine ilişkin kuralları belirler.
+
 | Kavram | Anlamı |
 |:---|:---|
 | Veri sorumlusu | Veriyi işleyen kurum |
@@ -97,6 +100,7 @@ Toplama, kaydetme, düzenleme, paylaşma ve silme — hepsi "veri işleme" sayı
 - Amacını **öğrenme**
 - Eksik/yanlışsa **düzeltilmesini isteme**
 - **Silinmesini isteme**
+- Aktarıldığı üçüncü kişileri **öğrenme**
 - Zarara uğradıysanız **tazminat**
 
 ## Hakkınızı Nasıl Kullanırsınız?
@@ -310,7 +314,7 @@ Notla değerlendirilmez.
 - **İzinler ve gizlilik ayarları** düzenli gözden geçirilmeli
 - **Telif kendiliğinden doğar**; **CC** lisansları (BY, SA, NC, ND) şartlı kullanım sağlar
 - **Kaynak göstermek kullanım hakkı vermez**
-- **Dijital etik**: kaynak belirt, izinsiz erişme, zarar verme
+- **Dijital etik**: kaynak belirt, izinsiz erişme, zarar verme, gizliliğe saygı
 
 ## Gelecek Hafta
 
