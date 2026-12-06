@@ -125,7 +125,7 @@ Ayak izinin üç özelliği onu önemli kılar:
 - **Aranabilir:** Yıllar sonra bile bir arama sonucunda çıkabilir.
 - **Birleştirilebilir:** Farklı kaynaklardaki veriler birleştirilerek sizinle ilişkilendirilebilir.
 
-![Tarayıcı ve hesap etkinlik geçmişi, dijital ayak izinin somut bir örneğidir (yer tutucu).](gorseller/ekran-arama-gecmisi.png){width=60%}
+![Tarayıcı etkinlik geçmişi: ziyaret edilen sayfalar tarih ve saatleriyle listelenir (örnek).](gorseller/ekran-arama-gecmisi.png){width=62%}
 
 ::: {.callout-warning}
 ## Üniversite ve iş hayatında
@@ -271,6 +271,6 @@ Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik aya
 - **Creative Commons** — lisans türleri ve arama araçları. (creativecommons.org)
 - **BTK** — İnternet'in bilinçli ve güvenli kullanımına ilişkin yayınlar. (btk.gov.tr)
 - **W3C Erişilebilirlik Girişimi** — erişilebilirlik ilkeleri. (w3.org/WAI)
-- **Görsel kaynakları:** Güvenlik kamerası — *BlueSkyCCTV10*, Raysonho (Open Grid Scheduler), CC0 (Wikimedia Commons). Biyometrik görsel (parmak izi ve iris) yapay zekâ ile üretilmiştir. KVKK ilkeleri, telif basamakları ve Creative Commons koşulları görselleri Napkin (napkin.ai) ile üretilmiştir. Diğer şemalar (kişisel verinin birleşmesi, veri işleme adımları, dijital ayak izi, dijital etik) bu ders için hazırlanmıştır. Aydınlatma metni ekran görüntüsü Bilecik Şeyh Edebali Üniversitesi web sitesinden alınmıştır. Kalan ekran görüntüsü yer tutucuları, gerçek görüntü konulana kadar belgede durur.
+- **Görsel kaynakları:** Güvenlik kamerası — *BlueSkyCCTV10*, Raysonho (Open Grid Scheduler), CC0 (Wikimedia Commons). Biyometrik görsel (parmak izi ve iris) yapay zekâ ile üretilmiştir. KVKK ilkeleri, telif basamakları ve Creative Commons koşulları görselleri Napkin (napkin.ai) ile üretilmiştir. Diğer şemalar (kişisel verinin birleşmesi, veri işleme adımları, dijital ayak izi, dijital etik) bu ders için hazırlanmıştır. Aydınlatma metni ekran görüntüsü Bilecik Şeyh Edebali Üniversitesi web sitesinden, etkinlik geçmişi ekran görüntüsü bir tarayıcıdan örnek olarak alınmıştır. Kalan ekran görüntüsü yer tutucuları, gerçek görüntü konulana kadar belgede durur.
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.

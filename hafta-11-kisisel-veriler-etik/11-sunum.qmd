@@ -153,7 +153,7 @@ Etkinlik geçmişi bunun somut bir örneğidir.
 ```{=latex}
 \begin{center}
 \includegraphics[width=\linewidth,height=5.0cm,keepaspectratio]{gorseller/ekran-arama-gecmisi.png}\\[-1mm]
-{\scriptsize\emph{Etkinlik geçmişi (yer tutucu)}}
+{\scriptsize\emph{Tarayıcı etkinlik geçmişi (örnek)}}
 \end{center}
 ```
 
