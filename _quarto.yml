@@ -17,3 +17,5 @@ format:
     aspectratio: 169
     slide-number: true
     section-titles: true
+    filters:
+      - filters/gorsel-ortala.lua

@@ -102,6 +102,10 @@ Yapay zekâ, makine öğrenmesi ve derin öğrenme iç içe alanlardır: her der
 - **Makine öğrenmesi (1959):** Kuralları elle yazmak yerine örneklerden öğrenmeye dayanan dal; terimi Arthur Samuel, dama oynayan programıyla kullandı.
 - **Derin öğrenme (2006'dan itibaren):** Makine öğrenmesinin, çok katmanlı yapay sinir ağlarıyla görüntü, ses ve metin gibi karmaşık verileri işleyen alt alanı.
 
+Bu temelin üzerinde, son yıllarda **üretici yapay zekâ** dönemi başladı: **2022**'de yayımlanan ChatGPT, metin üretebilen bu modelleri geniş kitlelere taşıdı. Üretici yapay zekâyı bir sonraki hafta ayrıntılı ele alacağız.
+
+![Yapay zekânın kısa tarihçesi: yapay zekâ (1956), makine öğrenmesi (1959), derin öğrenme (2006) ve üretici yapay zekâ (2022).](gorseller/diagram-yz-tarihce.png){width=95%}
+
 ## Algoritma: adım adım tanımlamak
 
 Bir işi bilgisayara yaptırmanın yolu, o işi **adım adım** tanımlamaktan geçer. Bu adım dizisine **algoritma** denir. Algoritmayı insan yazar; bilgisayar yalnızca yazılanı uygular.
@@ -173,6 +177,8 @@ Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir
 **Büyük veri**, geleneksel yöntemlerle işlenemeyecek kadar çok, hızlı ve çeşitli veri kütlesidir. Bu üç özellik, onu sıradan veri yığınlarından ayırır:
 
 ![Büyük verinin üç boyutu: hacim, hız ve çeşitlilik.](gorseller/diagram-buyuk-veri-3v.png){width=88%}
+
+Büyük veri günlük hayatın birçok kaynağından birikir: **sosyal medya** gönderi, yorum ve beğenileri; **arama motoru** sorguları; **konum ve trafik** verisi; **alışveriş ve bankacılık** işlemleri; **sensörler (IoT)** ile **uydu görüntüleri**. Türkiye'de **e-Devlet** ve bankacılık sistemleri de her gün yoğun bir işlem verisi üretir.
 
 Yapay zekâ ile ilişkisi döngüseldir:
 

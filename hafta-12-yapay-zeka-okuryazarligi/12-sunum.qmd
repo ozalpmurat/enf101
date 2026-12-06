@@ -37,7 +37,7 @@ Yapay zekâ **desen bulan** bir sistemdir; bu onu hem çok güçlü hem de **yan
 
 ![](gorseller/diagram-yz-sinir.png){width=86%}
 
-## Doğru Zihinsel Model
+## Yapay Zekâ Neye Benzer?
 
 "Her şeyi bilen uzman" değil…
 
@@ -60,7 +60,7 @@ Bu benzetme, ne zaman güveneceğinizi gösterir.
 | Sağlık | Görüntüden tarama |
 | Metin üretimi | Sohbet, özetleme |
 
-## Gerçekte Nasıl Görünür
+## Somut Yapay Zekâ Örnekleri
 
 ![](gorseller/foto-akilli-hoparlor.jpg){width=26%} ![](gorseller/foto-robot.jpg){width=32%}
 
@@ -76,6 +76,10 @@ Bunu **fark etmek**, teknolojiyle ilişkinizi iyileştirebilir.
 
 # Nasıl Öğrenir?
 
+## Üç Alan, Üç Tanım
+
+![](gorseller/diagram-uc-alan-tanim.png){width=100%}
+
 ## Yapay Zekâ, Makine Öğrenmesi, Derin Öğrenme
 
 ![](gorseller/diagram-yz-ml-dl.png){width=62%}
@@ -84,9 +88,9 @@ Her derin öğrenme bir makine öğrenmesidir; her makine öğrenmesi bir yapay 
 
 ## Üç Alan, Üç Doğuş
 
-- **Yapay zekâ (1956):** terim, ABD'deki Dartmouth Konferansı'nda doğdu
-- **Makine öğrenmesi (1959):** Arthur Samuel, dama oynayan programıyla
-- **Derin öğrenme (2006'dan itibaren):** çok katmanlı yapay sinir ağları
+![](gorseller/diagram-yz-tarihce.png){width=96%}
+
+Üç alan farklı zamanlarda doğdu; üretici yapay zekâ (2022) bu temelin üzerinde yükselen yeni bir dönem.
 
 ## Algoritma Nedir?
 
@@ -104,26 +108,15 @@ Bu kurallar **programlama dilleri**yle yazılır; yapay zekâ alanında en yayg�
 
 **Bu ders boyunca kod yazmanız gerekmeyecek** — algoritmayı, yapay zekânın neyi farklı yaptığını görmek için tanıyoruz.
 
-## Kural Yazmak mı, Örneklerden Öğrenmek mi?
+## Kuralları Yazmak mı, Örneklerden Öğrenmek mi?
 
-![](gorseller/diagram-geleneksel-vs-ml.png){width=88%}
+![](gorseller/diagram-geleneksel-vs-ml.png){width=76%}
 
-Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**.
+Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**. Modele giren tek şey **veri**dir: **örnekler** ve her örneğin doğru cevabı olan **etiketler**.
 
-## Modele Ne Verilir?
+## Veri, Model, Eğitim: Model Nasıl Öğrenir?
 
-Makine öğrenmesinde modele giren **tek** şey vardır: **veri**.
-
-O veri iki parçadan oluşur:
-
-- **Örnekler** — modele gösterilen durumlar
-- **Etiketler** — her örneğin doğru cevabı
-
-## Kuralları Yazmak Yerine Örneklerden Öğrenmek
-
-![](gorseller/diagram-yz-akis.png){width=78%}
-
-## Üç Adım
+![](gorseller/diagram-yz-akis.png){width=72%}
 
 1. **Veri:** Çok sayıda örnek verilir
 2. **Model:** Ortak desenler bulunur
@@ -139,7 +132,7 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
 - Eğitim tek bir makinede yapılmaz.
 - Binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde** yürütülür.
-- 2. haftadaki **süper bilgisayarlar** çoğu zaman tam bu iş için kurulur.
+- 2\. haftadaki **süper bilgisayarlar** çoğu zaman tam bu iş için kurulur.
 
 ## Eğitim Donanımı
 
@@ -162,6 +155,14 @@ Geleneksel yöntemlerle işlenemeyecek kadar **çok, hızlı ve çeşitli** veri
 
 ![](gorseller/diagram-buyuk-veri-3v.png){width=82%}
 
+**Günlük hayattan kaynaklar:**
+
+- **Sosyal medya:** gönderi, yorum, beğeni
+- **Arama ve konum:** sorgular, trafik verisi
+- **Alışveriş ve bankacılık:** kart işlemleri
+- **Sensörler (IoT)** ve uydu görüntüleri
+- **e-Devlet:** kamu hizmetlerinden akan işlem verisi
+
 ## Veri–Yapay Zekâ Döngüsü
 
 ![](gorseller/diagram-yz-dongusu.png){width=82%}
@@ -178,12 +179,10 @@ Kişisel veri veya özel belge yüklemeyin.
 
 ## Yanılgı (Halüsinasyon)
 
-Model, **kendinden emin bir tonda yanlış bilgi** üretebilir.
-
-Olmayan bir kitap, makale veya olaydan söz edebilir.
+Model, **kendinden emin bir tonda yanlış bilgi** üretebilir: olmayan bir kitap, makale veya olaydan söz edebilir.
 
 ::: {.callout-warning}
-**Yapay zekâ emin bir tonda yanlış söyleyebilir.** Kendinden emin üslup doğruluk göstergesi değildir; önemli bilgiyi bağımsız bir kaynaktan doğrulayın.
+Emin görünen üslup doğruluk göstergesi değildir. Önemli bilgiyi bağımsız bir kaynaktan doğrulayın.
 :::
 
 ## Neden Olur?
@@ -217,13 +216,9 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — cevap akla y
 
 ## Etik Sorular — Şema
 
-![](gorseller/diagram-etik-sorular.png){width=86%}
+![](gorseller/diagram-etik-sorular.png){width=100%}
 
-## Kesin Cevap Yok
-
-Bu sorular toplum olarak tartışılıyor.
-
-Sizin için önemli olan: **bu soruların farkında olmak**.
+Bu soruların kesin cevabı yok; toplum olarak tartışılıyor. Sizin için önemli olan **bu soruların farkında olmak**.
 
 # Kapanış
 
