@@ -76,15 +76,15 @@ Bunu **fark etmek**, teknolojiyle ilişkinizi iyileştirebilir.
 
 # Nasıl Öğrenir?
 
-## Üç Alan, Üç Tanım
-
-![](gorseller/diagram-uc-alan-tanim.png){width=100%}
-
 ## Yapay Zekâ, Makine Öğrenmesi, Derin Öğrenme
 
 ![](gorseller/diagram-yz-ml-dl.png){width=62%}
 
 Her derin öğrenme bir makine öğrenmesidir; her makine öğrenmesi bir yapay zekâdır — **tersi doğru değildir**.
+
+## Üç Alan, Üç Tanım
+
+![](gorseller/diagram-uc-alan-tanim.png){width=100%}
 
 ## Üç Alan, Üç Doğuş
 
