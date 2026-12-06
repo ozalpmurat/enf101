@@ -64,8 +64,8 @@ Daha **sıkı** korunur. Paylaşırken çok daha dikkatli olunmalıdır.
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=\linewidth,height=5.4cm,keepaspectratio]{gorseller/foto-parmak-izi.png}\\[-1mm]
-{\scriptsize\emph{Parmak izi: biyometrik veri (yer tutucu)}}
+\includegraphics[width=\linewidth,height=4.4cm,keepaspectratio]{gorseller/foto-biyometrik.jpg}\\[-1mm]
+{\scriptsize\emph{Biyometrik veri: parmak izi ve iris}}
 \end{center}
 ```
 
