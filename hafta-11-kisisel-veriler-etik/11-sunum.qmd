@@ -132,6 +132,8 @@ Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 
 ## Çevrimiçi Bıraktığınız İzler
 
+**Dijital ayak izi**, çevrimiçi ortamda yaptığınız her şeyin bıraktığı izdir.
+
 ![](gorseller/diagram-ayakizi.png){width=76%}
 
 ## İki Tür
