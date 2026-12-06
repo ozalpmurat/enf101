@@ -25,7 +25,7 @@ Yapay zekâ, **desen bulan** bir sistemdir. Bu, onu çok güçlü ama aynı zama
 
 - Yapay zekânın ne olduğunu ve ne olmadığını açıklar.
 - Günlük hayatta yapay zekânın hangi alanlarda kullanıldığını örneklendirir.
-- Algoritma kavramını ve akış diyagramının öğelerini (sıra, karar, tekrar) açıklar.
+- Algoritmanın üç temel öğesini (sıra, karar, tekrar) ve akış diyagramını açıklar.
 - Yapay zekânın veriyle nasıl öğrendiğini kavramsal düzeyde açıklar.
 - Büyük veri kavramının yapay zekâ ile ilişkisini açıklar.
 - Yapay zekânın sınırlarını ve yanılgılarını tanır.
@@ -33,18 +33,11 @@ Yapay zekâ, **desen bulan** bir sistemdir. Bu, onu çok güçlü ama aynı zama
 
 # Yapay Zekâ Nedir?
 
-**Yapay zekâ (YZ)**, insanların yaptığı bazı işleri — tanıma, sınıflandırma, tahmin, üretme — bilgisayarların yapabilmesini sağlayan yöntemlerin bütünüdür.
+**Yapay zekâ**, insanların yaptığı bazı işleri — tanıma, sınıflandırma, tahmin, üretme — bilgisayarların yapabilmesini sağlayan yöntemlerin bütünüdür.
 
-Önemli bir ayrım: yapay zekâ, **yapay olarak bilinçli** değildir. Düşünmez, anlamaz, niyet taşımaz. Yaptığı şey, elindeki **verilerdeki desenleri** bulup bu desenlere göre çıktı üretmektir.
+Önemli bir ayrım: yapay zekâ **bilinçli değildir**. Düşünmez, anlamaz, niyet taşımaz. Yaptığı şey, elindeki **verilerdeki desenleri** bulup bu desenlere göre çıktı üretmektir.
 
-![Yapay zekâ: ne yapabilir, ne yapamaz](gorseller/diagram-yz-sinir.png){width=78%}
-
-| Yapabilir | Yapamaz |
-|:---|:---|
-| Desen bulur, sınıflandırır | Nedenini **anlamaz** |
-| Özetler, çevirir, üretir | **Her zaman** doğru değildir |
-| Çok hızlı işler | **Sorumluluk** almaz |
-| Çok veriyi işler | Bağlamı tam kavramaz |
+![Yapay zekâ: ne yapabilir, ne yapamaz](gorseller/diagram-yz-sinir.png){width=86%}
 
 ::: {.callout-tip}
 ## Doğru zihinsel model
@@ -69,6 +62,16 @@ Yapay zekâ çoğu zaman adı geçmeden karşımıza çıkar:
 | **Sağlık** | Görüntüden tarama desteği | Görsel sınıflandırma |
 | **Metin üretimi** | Sohbet asistanları, özetleme | Dil modelleri |
 
+::: {#fig-yz-gunluk layout-ncol=2}
+![Akıllı hoparlör: sesli asistanlar sesi yazıya çevirip komutu yorumlar (örnek).](gorseller/foto-akilli-hoparlor.jpg){height=4.6cm}
+
+![İnsansı robot: tanıma, hareket ve etkileşim için yapay zekâ kullanır (örnek).](gorseller/foto-robot.jpg){height=4.6cm}
+
+Yapay zekânın somut iki yüzü: bir sesli asistan ve bir insansı robot
+:::
+
+<!-- YER TUTUCU (ekran-sesli-asistan.png): Bir sesli asistanın sesli komutu yazıya çevirdiği anı gösteren ekran görüntüsü; hangi sistem olduğu altyazıda belirtilecek. Kullanıcı ekleyecek. -->
+
 ::: {.callout-note}
 ## Görünmez ama her yerde
 
@@ -77,7 +80,9 @@ Bu ders boyunca kullandığınız pek çok araç — arama motorunuz, e-posta he
 
 # Yapay Zekâ Nasıl Öğrenir?
 
-Yapay zekânın çoğu bugünkü biçimi **makine öğrenmesi**ne dayanır: programa kural yazmak yerine, **örneklerden öğrenmesi** sağlanır.
+Yapay zekânın çoğu bugünkü biçimi **makine öğrenmesi**ne dayanır: programa kural yazmak yerine, **örneklerden öğrenmesi** sağlanır. Yapay zekâ, makine öğrenmesi ve **derin öğrenme** iç içe alanlardır: her derin öğrenme bir makine öğrenmesidir, her makine öğrenmesi de bir yapay zekâdır — ama tersi doğru değildir.
+
+![Yapay zekâ, makine öğrenmesi ve derin öğrenme arasındaki kapsama ilişkisi.](gorseller/diagram-yz-ml-dl.png){width=52%}
 
 ## Algoritma: adım adım tanımlamak
 
@@ -97,7 +102,7 @@ Bu adımlar bir **akış diyagramı** ile görselleştirilebilir. Şemada kutula
 
 Şemadaki "yeterince demlendi mi?" adımı bir **karardır** ve akışı ikiye böler; "bekle" adımı ise aynı karara geri döner. Böylece bir algoritmanın üç temel öğesi görünür olur: **sıra**, **karar** ve **tekrar**.
 
-Bu kurallar **programlama dilleri** denen özel dillerle yazılır; yapay zekâ alanında en yaygın kullanılanı **Python**'dur.
+Bu kurallar **programlama dilleriyle** yazılır; yapay zekâ alanında en yaygın kullanılanı **Python**'dur.
 
 ::: {.callout-note}
 ## Bu ders programlama öğretmez
@@ -105,26 +110,46 @@ Bu kurallar **programlama dilleri** denen özel dillerle yazılır; yapay zekâ 
 Algoritmayı burada, yapay zekânın neyi **farklı** yaptığını görebilmek için tanıdık. Geleneksel programlamada kuralları insan yazar; makine öğrenmesinde ise kurallar örneklerden çıkarılır. Bu ders boyunca kod yazmayacaksınız.
 :::
 
+## Kuralları yazmak yerine örneklerden öğrenmek
+
+İki yaklaşımı yan yana koymak aradaki farkı netleştirir — solda kuralları insan yazar, sağda kuralı **örneklerden model çıkarır**:
+
+![Geleneksel programlama ile makine öğrenmesi: kuralları insan yazar ya da model örneklerden çıkarır.](gorseller/diagram-geleneksel-vs-ml.png){width=90%}
+
 ![Yapay zekâ nasıl 'öğrenir'](gorseller/diagram-yz-akis.png){width=80%}
 
 Süreç üç adımda özetlenebilir:
 
 1. **Veri:** Sisteme çok sayıda örnek verilir. Örneğin milyonlarca etiketlenmiş fotoğraf ("bu kedi", "bu köpek").
-2. **Model:** Sistem bu örneklerdeki ortak desenleri bulur.
+2. **Model:** Sistem bu örneklerdeki ortak desenleri bulur ve bunları bir **model**de özetler.
 3. **Eğitim:** Model, yanlış yaptığında düzeltilir; bu süreç milyonlarca kez tekrarlanır.
 
 Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabilir.
 
 ## Derin öğrenme ve GPU bağlantısı
 
-Bu eğitim süreci çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı, aynı işi CPU'ya göre çok daha hızlı tamamlamasını sağlar. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur. Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur.
+Çok sayıda katmandan oluşan **derin öğrenme** modelleri, örneklerden daha karmaşık desenleri çıkarır; eğitimleri ise çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı, GPU'nun aynı işi CPU'ya göre çok daha hızlı tamamlamasını sağlar. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur. Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur.
+
+::: {#fig-yz-donanim layout-ncol=2}
+![Eğitim için tasarlanmış bir grafik işlemci (GPU, örnek).](gorseller/foto-gpu.jpg){width=88%}
+
+![Binlerce sunucunun bulunduğu bir veri merkezi (örnek).](gorseller/foto-veri-merkezi.jpg){width=88%}
+
+Model eğitiminin donanımı: bir grafik işlemci ve bir veri merkezi
+:::
 
 ## Büyük veri
 
-**Büyük veri**, geleneksel yöntemlerle işlenemeyecek kadar çok, hızlı ve çeşitli veri kütlesidir. Yapay zekâ ile ilişkisi döngüseldir:
+**Büyük veri**, geleneksel yöntemlerle işlenemeyecek kadar çok, hızlı ve çeşitli veri kütlesidir. Bu üç özellik, onu sıradan veri yığınlarından ayırır:
+
+![Büyük verinin üç boyutu: hacim, hız ve çeşitlilik.](gorseller/diagram-buyuk-veri-3v.png){width=88%}
+
+Yapay zekâ ile ilişkisi döngüseldir:
 
 - **Büyük veri → Yapay zekâ:** Modeller, eğitilmek için büyük veriye ihtiyaç duyar.
 - **Yapay zekâ → Büyük veri:** Sistemler, kullanıldıkça yeni veri üretir; bu da modelleri besler.
+
+![Büyük veri ile yapay zekâ birbirini besleyen bir döngü oluşturur.](gorseller/diagram-yz-dongusu.png){width=70%}
 
 Bu döngü, yapay zekânın neden hızla geliştiğini açıklar — ama aynı zamanda **veri gizliliği** sorununu da büyütür.
 
@@ -150,6 +175,10 @@ Model, **doğruyu aramaz**; bir sonraki kelimeyi tahmin eder. Bu tahmin çoğu z
 **Sonuç:** Yapay zekâdan aldığınız her olgusal bilgi — sayı, tarih, isim, kaynak — mutlaka bağımsız olarak doğrulanmalıdır.
 :::
 
+![Kendinden emin bir cevap doğru olmayabilir; önemli bilgi bağımsız bir kaynaktan doğrulanmalıdır.](gorseller/diagram-halusinasyon.png){width=90%}
+
+<!-- YER TUTUCU (ekran-sohbet-yanilgi.png): Bir sohbet asistanının kendinden emin ama yanlış veya uydurma bir cevap verdiği kare (ör. olmayan bir kaynak, uydurma sayı ya da tarih). Kullanıcı ekleyecek. -->
+
 ## Diğer sınırlar
 
 | Sınır | Ne demek |
@@ -171,6 +200,8 @@ Yapay zekâ kullanımı bazı soruları gündeme getirir:
 - **Emek ve telif:** Modeller, telifli eserlerle eğitildiyse üretilen içerik kimin?
 - **İş hayatı:** Hangi işler dönüşecek, hangi beceriler değer kazanacak?
 
+![Yapay zekânın gündeme getirdiği altı etik soru.](gorseller/diagram-etik-sorular.png){width=90%}
+
 Bu soruların kesin cevapları yok; toplum olarak tartışılıyor. Sizin için önemli olan, **bu soruların farkında olmak**.
 
 # Uygulama: Yapay Zekâyı Sorgulayın
@@ -190,6 +221,8 @@ Bir yapay zekâ aracına, doğrulayabileceğiniz olgusal bir soru sorun (örneğ
 ## Adım 4 — Veri ilişkisini değerlendirin
 
 Kullandığınız bir yapay zekâ aracının gizlilik koşullarını okuyun: verileriniz nasıl kullanılıyor, model eğitiminde kullanılıyor mu?
+
+<!-- YER TUTUCU (ekran-yz-gizlilik.png): Bir yapay zekâ aracının gizlilik/veri kullanım koşullarını (ör. "verileriniz model eğitiminde kullanılır") gösteren ekran görüntüsü. Kullanıcı ekleyecek. -->
 
 ::: {.callout-tip}
 ## Teslim ve değerlendirme
@@ -224,5 +257,7 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâyı günlük hayatınız
 - **Avrupa Birliği DigComp çerçevesi** — dijital yeterlilikler içinde yapay zekâ. (joint-research-centre.ec.europa.eu)
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — yapay zekâ ve kişisel veriler. (kvkk.gov.tr)
 - **TÜBİTAK BİLGEM** — yapay zekâ ve bilişim güvenliği yayınları. (tubitak.gov.tr)
+
+**Görsel kaynakları:** Grafik işlemci (GPU) — *Grafica Nvidia B200*, Javils00, CC0 (Wikimedia Commons). Veri merkezi — *BalticServers data center*, BalticServers.com, CC BY-SA 3.0 (Wikimedia Commons). Akıllı hoparlör — *Google home Mini*, ChoIn2006, CC0 (Wikimedia Commons). İnsansı robot — *Ameca Generation 1*, Willy Jackson, CC BY-SA 4.0 (Wikimedia Commons). Bu haftanın şemaları (yapay zekânın sınırları, çay demleme algoritması, veri–model–eğitim akışı, geleneksel programlama ile makine öğrenmesi karşılaştırması, yapay zekâ–makine öğrenmesi–derin öğrenme katmanları, büyük verinin üç boyutu, veri–yapay zekâ döngüsü, yanılgı ve etik sorular) bu ders için hazırlanmıştır. Sesli asistan ve sohbet yanılgısı ekran görüntüleri ile gizlilik koşulları görüntüsü için yer tutucu bırakılmıştır; bu görselleri kullanıcı ekleyecektir.
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.

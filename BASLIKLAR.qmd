@@ -338,6 +338,7 @@ format:
 - Günlük Hayatta Yapay Zekâ
 - Yapay Zekâ Nasıl Öğrenir?
   - Algoritma: adım adım tanımlamak
+  - Kuralları yazmak yerine örneklerden öğrenmek
   - Derin öğrenme ve GPU bağlantısı
   - Büyük veri
 - Yapay Zekânın Sınırları

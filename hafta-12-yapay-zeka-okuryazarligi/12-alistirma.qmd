@@ -61,7 +61,7 @@ C) Çok sayıda sunucudan oluşan büyük veri merkezleri ve ağlar\
 D) Devlet kurumlarının ve bankaların elindeki kişisel kayıtlar\
 E) Yapay zekâ modellerinin ürettiği metinler, görseller ve sesler
 
-**5.** Yapay zekânın "halüsinasyon" (yanılgı) yapması ne demektir?\
+**5.** Yapay zekânın "yanılgı" (halüsinasyon) yapması ne demektir?\
 A) Sistemin çökmesi\
 B) Çok yavaş çalışması\
 C) İnternet'e bağlanamaması\

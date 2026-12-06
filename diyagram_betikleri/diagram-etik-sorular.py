@@ -1,0 +1,104 @@
+# 12. hafta: yapay zekâ ile ilgili etik sorular — altı kart.
+# Önyargı · Gizlilik · Sorumluluk · Şeffaflık · Emek ve telif · İş hayatı.
+#
+# Kullanım:
+#   python3 diyagram_betikleri/diagram-etik-sorular.py            # PNG üretir
+#   python3 diyagram_betikleri/diagram-etik-sorular.py --kontrol  # yazı taşması denetimi
+#
+# Çıktı: hafta-12-yapay-zeka-okuryazarligi/gorseller/diagram-etik-sorular.png
+#
+# Şemanın içine başlık yazılmaz (AGENTS.md §8). Ders notundaki uzun soru
+# cümlelerinin yerine, her başlığın altında konuyu tek satırda açan kısa bir
+# ifade durur; böylece şema metni birebir tekrarlamaz, konuların haritasını çizer.
+
+import sys
+from pathlib import Path
+
+import matplotlib
+
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib.patches import FancyBboxPatch
+
+KOK = Path(__file__).resolve().parent.parent
+HEDEF = KOK / "hafta-12-yapay-zeka-okuryazarligi" / "gorseller"
+
+LAC = "#1F3864"
+MAVI = "#2E74B5"
+ZEMIN = "#EDF2F9"
+GRI = "#595959"
+
+plt.rcParams["font.family"] = "DejaVu Sans"
+
+G, Y = 18.0, 6.5
+M, ARA_X, ARA_Y = 0.4, 0.5, 0.45
+KUTU_W = (G - 2 * M - 2 * ARA_X) / 3
+KUTU_H = (Y - 2 * M - ARA_Y) / 2
+
+BASLIK_FS, GOVDE_FS = 12.5, 9.5
+IC_PAY = 0.35
+
+KARTLAR = [
+    ("Önyargı", "verideki ayrımcılık"),
+    ("Gizlilik", "veriniz nasıl kullanılıyor?"),
+    ("Sorumluluk", "hata kimin?"),
+    ("Şeffaflık", "karar açıklanabiliyor mu?"),
+    ("Emek ve telif", "üretilen içerik kimin?"),
+    ("İş hayatı", "hangi beceriler öne çıkar?"),
+]
+
+
+def metin_olc(fig, ax, metin, fs, bold):
+    t = ax.text(0, 0, metin, fontsize=fs, fontweight="bold" if bold else "normal")
+    fig.canvas.draw()
+    bb = t.get_window_extent(renderer=fig.canvas.get_renderer())
+    inv = ax.transData.inverted()
+    (x1, _), (x2, _) = inv.transform([(bb.x0, bb.y0), (bb.x1, bb.y1)])
+    t.remove()
+    return x2 - x1
+
+
+def kur():
+    fig = plt.figure(figsize=(G / 2.54, Y / 2.54), dpi=200)
+    ax = fig.add_axes([0, 0, 1, 1])
+    ax.set_xlim(0, G)
+    ax.set_ylim(0, Y)
+    ax.axis("off")
+    y_ust = M + KUTU_H + ARA_Y
+    for i, (baslik, satir) in enumerate(KARTLAR):
+        col = i % 3
+        satir_no = i // 3
+        x = M + col * (KUTU_W + ARA_X)
+        y = y_ust if satir_no == 0 else M
+        ax.add_patch(FancyBboxPatch((x, y), KUTU_W, KUTU_H,
+                     boxstyle="round,pad=0.02,rounding_size=0.16",
+                     linewidth=1.6, edgecolor=LAC, facecolor=ZEMIN, zorder=2))
+        cx, cy = x + KUTU_W / 2, y + KUTU_H / 2
+        ax.text(cx, cy + 0.32, baslik, ha="center", va="center",
+                fontsize=BASLIK_FS, color=LAC, fontweight="bold", zorder=3)
+        ax.text(cx, cy - 0.42, satir, ha="center", va="center",
+                fontsize=GOVDE_FS, color=GRI, zorder=3)
+    return fig, ax
+
+
+def kontrol(fig, ax):
+    sorun = 0
+    sinir = KUTU_W - 2 * IC_PAY
+    for baslik, satir in KARTLAR:
+        for metin, fs, bold in ((baslik, BASLIK_FS, True), (satir, GOVDE_FS, False)):
+            g = metin_olc(fig, ax, metin, fs, bold)
+            if g > sinir:
+                print(f"TAŞIYOR: {g:.2f} > {sinir:.2f}  ({metin})")
+                sorun += 1
+    print("kontrol: " + ("TAŞMA VAR" if sorun else "temiz"))
+    return sorun
+
+
+fig, ax = kur()
+if "--kontrol" in sys.argv:
+    raise SystemExit(1 if kontrol(fig, ax) else 0)
+
+cikti = HEDEF / "diagram-etik-sorular.png"
+fig.savefig(cikti, dpi=200, facecolor="white")
+plt.close(fig)
+print(f"{cikti.relative_to(KOK)} üretildi")

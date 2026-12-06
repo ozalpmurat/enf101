@@ -11,7 +11,7 @@ format: beamer
 
 - Yapay zekânın ne olduğunu açıklar.
 - Günlük kullanım alanlarını örneklendirir.
-- Algoritma kavramını ve akış diyagramını açıklar.
+- Algoritmanın öğelerini (sıra, karar, tekrar) ve akış diyagramını açıklar.
 - Nasıl öğrendiğini kavramsal düzeyde açıklar.
 - Büyük veri ile ilişkisini açıklar.
 - Sınırlarını ve yanılgılarını tanır.
@@ -27,7 +27,7 @@ format: beamer
 
 ## Ne Yapabilir, Ne Yapamaz
 
-![](gorseller/diagram-yz-sinir.png){width=76%}
+![](gorseller/diagram-yz-sinir.png){width=86%}
 
 ## Doğru Zihinsel Model
 
@@ -52,6 +52,14 @@ Bu benzetme, ne zaman güveneceğinizi gösterir.
 | Sağlık | Görüntüden tarama |
 | Metin üretimi | Sohbet, özetleme |
 
+## Gerçekte Nasıl Görünür
+
+![](gorseller/foto-akilli-hoparlor.jpg){width=26%} ![](gorseller/foto-robot.jpg){width=32%}
+
+Sesli asistanlar ve insansı robotlar: yapay zekâyı somutlaştıran iki örnek
+
+<!-- YER TUTUCU (ekran-sesli-asistan.png): Bir sesli asistanın sesli komutu yazıya çevirdiği anı gösteren ekran görüntüsü. Kullanıcı ekleyecek. -->
+
 ## Siz de Kullanıyorsunuz
 
 Arama motorunuz, e-posta hesabınız, klavye önerileriniz — hepsi yapay zekâ içerir.
@@ -59,6 +67,12 @@ Arama motorunuz, e-posta hesabınız, klavye önerileriniz — hepsi yapay zekâ
 Bunu **fark etmek**, teknolojiyle ilişkinizi değiştirir.
 
 # Nasıl Öğrenir?
+
+## Yapay Zekâ, Makine Öğrenmesi, Derin Öğrenme
+
+![](gorseller/diagram-yz-ml-dl.png){width=62%}
+
+Her derin öğrenme bir makine öğrenmesidir; her makine öğrenmesi bir yapay zekâdır — **tersi doğru değildir**.
 
 ## Algoritma Nedir?
 
@@ -75,6 +89,12 @@ Bir işi bilgisayara yaptırmanın yolu, onu **adım adım** tanımlamaktır. Bu
 Bu kurallar **programlama dilleri**yle yazılır; yapay zekâda en yaygını **Python**'dur.
 
 **Bu ders kod yazmayı öğretmez** — algoritmayı, yapay zekânın neyi farklı yaptığını görmek için tanıyoruz.
+
+## Kural Yazmak mı, Örneklerden Öğrenmek mi?
+
+![](gorseller/diagram-geleneksel-vs-ml.png){width=88%}
+
+Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**.
 
 ## Kuralları Yazmak Yerine Örneklerden Öğrenmek
 
@@ -98,13 +118,23 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 - Binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde** yürütülür.
 - 2. haftadaki **süper bilgisayarlar** çoğu zaman tam bu iş için kurulur.
 
+## Eğitim Donanımı
+
+![](gorseller/foto-gpu.jpg){width=44%} ![](gorseller/foto-veri-merkezi.jpg){width=44%}
+
+Model eğitimi: bir grafik işlemci (GPU) ve binlerce sunucunun bulunduğu bir veri merkezi
+
 ## Büyük Veri
 
 Geleneksel yöntemlerle işlenemeyecek kadar **çok, hızlı ve çeşitli** veri kütlesi.
 
-**Döngü:**
-- Büyük veri → yapay zekâ *(eğitim için gerekli)*
-- Yapay zekâ → büyük veri *(kullanım yeni veri üretir)*
+![](gorseller/diagram-buyuk-veri-3v.png){width=82%}
+
+## Veri–Yapay Zekâ Döngüsü
+
+![](gorseller/diagram-yz-dongusu.png){width=82%}
+
+Büyük veri modeli **besler**; kullanım yeni veri **üretir** — döngü böyle sürer.
 
 ## Veriniz Modelin Parçası Olabilir
 
@@ -126,11 +156,11 @@ Olmayan bir kitap, makale veya olaydan söz edebilir.
 
 ## Neden Olur?
 
-Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder**.
+![](gorseller/diagram-halusinasyon.png){width=84%}
 
-Bu tahmin çoğu zaman isabetlidir — bazen de akla yatkın ama yanlıştır.
+Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — cevap akla yatkın ama yanlış olabilir.
 
-**Sonuç:** Her olgusal bilgi doğrulanmalıdır.
+<!-- YER TUTUCU (ekran-sohbet-yanilgi.png): Bir sohbet asistanının kendinden emin ama yanlış veya uydurma bir cevap verdiği kare. Kullanıcı ekleyecek. -->
 
 ## Diğer Sınırlar
 
@@ -168,11 +198,13 @@ Sizin için önemli olan: **bu soruların farkında olmak**.
 3. Bir etik soru seçip bir paragraf yazın: *Teşhis önerdiğinde sorumluluk kimde?*
 4. Bir aracın gizlilik koşullarını okuyun: veriniz model eğitiminde kullanılıyor mu?
 
+<!-- YER TUTUCU (ekran-yz-gizlilik.png): Bir yapay zekâ aracının gizlilik/veri kullanım koşullarını gösteren ekran görüntüsü. Kullanıcı ekleyecek. -->
+
 Notla değerlendirilmez.
 
 ## Özet
 
-- YZ **desen bulur**, anlamaz; bilinçli değildir
+- Yapay zekâ **desen bulur**, anlamaz; bilinçli değildir
 - Günlük hayatta **görünmez** biçimde her yerde
 - **Veri → model → eğitim**; GPU ve büyük veri temeli
 - **Yanılgı**: emin görünen yanlış bilgi → doğrulayın
