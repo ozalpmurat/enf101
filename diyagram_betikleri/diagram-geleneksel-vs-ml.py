@@ -1,6 +1,6 @@
 # 12. hafta: geleneksel programlama ile makine öğrenmesi farkı.
 # Sol panel: KURALLAR (insan yazar) + VERİ → CEVAP.
-# Sağ panel: VERİ + CEVAPLAR (etiketli örnekler) → MODEL.
+# Sağ panel: VERİ (örnekler + etiketler) → MODEL.
 #
 # Kullanım:
 #   python3 diyagram_betikleri/diagram-geleneksel-vs-ml.py            # PNG üretir
@@ -45,12 +45,15 @@ IC_PAY = 0.35
 IC_GIRIS_Y, IC_GIRIS_H = 4.15, 1.4
 CIKIS_Y, CIKIS_H = 1.05, 1.5
 
-# her panel: (başlık, [sol giriş (başlık, alt)], [sağ giriş], çıkış (başlık, alt))
+# her panel: (başlık, [girişler (başlık, alt), ...], çıkış (başlık, alt))
+# Geleneksel programlamada iki giriş vardır (kurallar + veri). Makine
+# öğrenmesinde ise giriş tek şeydir — "veri" — ama o veri örnekler ve
+# etiketler olmak üzere iki parçadan oluşur; bu yüzden tek kutu çizilir.
 SAG_SOL = ("GELENEKSEL PROGRAMLAMA",
-           ("KURALLAR", "insan yazar"), ("VERİ", "girdi"),
+           [("KURALLAR", "insan yazar"), ("VERİ", "girdi")],
            ("CEVAP", None))
 SAG_SAG = ("MAKİNE ÖĞRENMESİ",
-           ("VERİ", "örnekler"), ("CEVAPLAR", "etiketli örnekler"),
+           [("VERİ", "örnekler + etiketler")],
            ("MODEL", "kuralları örneklerden öğrenir"))
 
 
@@ -77,22 +80,26 @@ def kutu(ax, x, y, w, h, metin, alt=None, kenar=LAC, zemin=ZEMIN):
 
 
 def panel(ax, x, veri):
-    baslik, sol, sag, cikis = veri
+    baslik, girisler, cikis = veri
     ax.add_patch(FancyBboxPatch((x, PANEL_Y), PANEL_W, PANEL_H,
                  boxstyle="round,pad=0.02,rounding_size=0.18",
                  linewidth=1.9, edgecolor=LAC, facecolor="white", zorder=1))
     ax.text(x + PANEL_W / 2, PANEL_Y + PANEL_H - BANT_H / 2, baslik,
             ha="center", va="center", fontsize=BASLIK_FS, color=LAC,
             fontweight="bold", zorder=3)
-    # iki giriş kutusu
+    # giriş kutuları: tek girişte bir kutu, iki girişte aralarında "+"
     ic = PANEL_W - 2 * 0.45
-    kw = (ic - 0.5) / 2
-    x1 = x + 0.45
-    x2 = x1 + kw + 0.5
-    kutu(ax, x1, IC_GIRIS_Y, kw, IC_GIRIS_H, sol[0], sol[1])
-    kutu(ax, x2, IC_GIRIS_Y, kw, IC_GIRIS_H, sag[0], sag[1])
-    ax.text(x + PANEL_W / 2, IC_GIRIS_Y + IC_GIRIS_H / 2, "+", ha="center",
-            va="center", fontsize=ARTI_FS, color=MAVI, fontweight="bold", zorder=4)
+    if len(girisler) == 1:
+        kutu(ax, x + 0.45, IC_GIRIS_Y, ic, IC_GIRIS_H,
+             girisler[0][0], girisler[0][1])
+    else:
+        kw = (ic - 0.5) / 2
+        x1 = x + 0.45
+        x2 = x1 + kw + 0.5
+        kutu(ax, x1, IC_GIRIS_Y, kw, IC_GIRIS_H, girisler[0][0], girisler[0][1])
+        kutu(ax, x2, IC_GIRIS_Y, kw, IC_GIRIS_H, girisler[1][0], girisler[1][1])
+        ax.text(x + PANEL_W / 2, IC_GIRIS_Y + IC_GIRIS_H / 2, "+", ha="center",
+                va="center", fontsize=ARTI_FS, color=MAVI, fontweight="bold", zorder=4)
     # aşağı ok
     ax.add_patch(FancyArrowPatch((x + PANEL_W / 2, IC_GIRIS_Y),
                                  (x + PANEL_W / 2, CIKIS_Y + CIKIS_H),
@@ -121,20 +128,21 @@ def kontrol(fig, ax):
     kw = (ic - 0.5) / 2
     cw = PANEL_W - 2 * 1.05
     for veri in (SAG_SOL, SAG_SAG):
-        baslik, sol, sag, cikis = veri
+        baslik, girisler, cikis = veri
         g = metin_olc(fig, ax, baslik, BASLIK_FS, True)
         if g > PANEL_W - 2 * IC_PAY:
             print(f"TAŞIYOR  panel başlığı: {g:.2f} > {PANEL_W - 2 * IC_PAY:.2f}  ({baslik})")
             sorun += 1
-        for metin, alt in (sol, sag):
+        genislik = ic if len(girisler) == 1 else kw
+        for metin, alt in girisler:
             g = metin_olc(fig, ax, metin, KUTU_FS, True)
-            if g > kw - 2 * IC_PAY:
-                print(f"TAŞIYOR  giriş: {g:.2f} > {kw - 2 * IC_PAY:.2f}  ({metin})")
+            if g > genislik - 2 * IC_PAY:
+                print(f"TAŞIYOR  giriş: {g:.2f} > {genislik - 2 * IC_PAY:.2f}  ({metin})")
                 sorun += 1
             if alt:
                 g = metin_olc(fig, ax, alt, ALT_FS, False)
-                if g > kw - 2 * IC_PAY:
-                    print(f"TAŞIYOR  giriş alt: {g:.2f} > {kw - 2 * IC_PAY:.2f}  ({alt})")
+                if g > genislik - 2 * IC_PAY:
+                    print(f"TAŞIYOR  giriş alt: {g:.2f} > {genislik - 2 * IC_PAY:.2f}  ({alt})")
                     sorun += 1
         g = metin_olc(fig, ax, cikis[0], KUTU_FS, True)
         if g > cw - 2 * IC_PAY:

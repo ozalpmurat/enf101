@@ -64,13 +64,23 @@ Yapay zekâ çoğu zaman adı geçmeden karşımıza çıkar:
 | **Metin üretimi** | Sohbet asistanları, özetleme | Dil modelleri |
 :::
 
-::: {#fig-yz-gunluk layout-ncol=2}
-![Akıllı hoparlör: sesli asistan (örnek).](gorseller/foto-akilli-hoparlor.jpg){height=4.6cm}
+```{=latex}
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.46\linewidth}\centering
+\includegraphics[height=4.6cm,keepaspectratio,alt={Akıllı hoparlör: sesli asistan (örnek).}]{gorseller/foto-akilli-hoparlor.jpg}
 
-![İnsansı robot (örnek).](gorseller/foto-robot.jpg){height=4.6cm}
+\subcaption{\label{}Akıllı hoparlör: sesli asistan (örnek).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.46\linewidth}\centering
+\includegraphics[height=4.6cm,keepaspectratio,alt={İnsansı robot (örnek).}]{gorseller/foto-robot.jpg}
 
-Yapay zekânın somut iki yüzü: bir sesli asistan ve bir insansı robot
-:::
+\subcaption{\label{}İnsansı robot (örnek).}
+\end{minipage}
+
+\caption{\label{fig-yz-gunluk}Yapay zekânın somut iki yüzü: bir sesli asistan ve bir insansı robot}
+\end{figure}
+```
 
 <!-- YER TUTUCU (ekran-sesli-asistan.png): Bir sesli asistanın sesli komutu yazıya çevirdiği anı gösteren ekran görüntüsü; hangi sistem olduğu altyazıda belirtilecek. Kullanıcı ekleyecek. -->
 
@@ -140,13 +150,23 @@ Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabil
 
 Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur. GPU'nun yanında, yalnızca yapay zekâ için tasarlanmış **TPU** (tensor işlem birimi, Tensor Processing Unit) ve **NPU** (sinir ağı işlemcisi, Neural Processing Unit) gibi özel işlemciler de kullanılır.
 
-::: {#fig-yz-donanim layout-ncol=2}
-![Grafik işlemci (GPU, örnek).](gorseller/foto-gpu.jpg){width=88%}
+```{=latex}
+\begin{figure}[H]
+\centering
+\begin{minipage}[t]{0.47\linewidth}\centering
+\includegraphics[width=\linewidth,keepaspectratio,alt={Grafik işlemci (GPU, örnek).}]{gorseller/foto-gpu.jpg}
 
-![Veri merkezi (örnek).](gorseller/foto-veri-merkezi.jpg){width=88%}
+\subcaption{\label{}Grafik işlemci (GPU, örnek).}
+\end{minipage}\hfill
+\begin{minipage}[t]{0.47\linewidth}\centering
+\includegraphics[width=\linewidth,keepaspectratio,alt={Bir veri merkezinde teknisyen (örnek).}]{gorseller/foto-veri-merkezi.jpg}
 
-Model eğitiminin donanımı: bir grafik işlemci ve bir veri merkezi
-:::
+\subcaption{\label{}Bir veri merkezinde teknisyen (örnek).}
+\end{minipage}
+
+\caption{\label{fig-yz-donanim}Model eğitiminin donanımı: bir grafik işlemci ve bir veri merkezi}
+\end{figure}
+```
 
 ## Büyük veri
 
@@ -262,6 +282,6 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâyı günlük hayatınız
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — yapay zekâ ve kişisel veriler. (kvkk.gov.tr)
 - **TÜBİTAK BİLGEM** — yapay zekâ ve bilişim güvenliği yayınları. (tubitak.gov.tr)
 
-**Görsel kaynakları:** Grafik işlemci (GPU) — *Gigabyte GV-NX66T128VP*, Evan-Amos, kamu malı (Wikimedia Commons). Veri merkezi — *BalticServers data center*, BalticServers.com, CC BY-SA 3.0 (Wikimedia Commons). Akıllı hoparlör — *Harman Kardon Invoke Speaker*, Jdubman, CC BY-SA 4.0 (Wikimedia Commons). İnsansı robot — *Ameca Generation 1*, Willy Jackson, CC BY-SA 4.0 (Wikimedia Commons). Bu haftanın şemaları (yapay zekânın sınırları, çay demleme algoritması, veri–model–eğitim akışı, geleneksel programlama ile makine öğrenmesi karşılaştırması, yapay zekâ–makine öğrenmesi–derin öğrenme katmanları, büyük verinin üç boyutu, veri–yapay zekâ döngüsü, yanılgı ve etik sorular) bu ders için hazırlanmıştır. Sesli asistan ve sohbet yanılgısı ekran görüntüleri ile gizlilik koşulları görüntüsü için yer tutucu bırakılmıştır; bu görselleri kullanıcı ekleyecektir.
+**Görsel kaynakları:** Grafik işlemci (GPU) — *Gigabyte GV-NX66T128VP*, Evan-Amos, kamu malı (Wikimedia Commons). Veri merkezi — *Technician monitoring room at NERSC data center*, Derrick Coetzee, CC0 (Wikimedia Commons). Akıllı hoparlör — *Harman Kardon Invoke Speaker*, Jdubman, CC BY-SA 4.0 (Wikimedia Commons). İnsansı robot — *Ameca Generation 1*, Willy Jackson, CC BY-SA 4.0 (Wikimedia Commons). Bu haftanın şemaları (yapay zekânın sınırları, çay demleme algoritması, veri–model–eğitim akışı, geleneksel programlama ile makine öğrenmesi karşılaştırması, yapay zekâ–makine öğrenmesi–derin öğrenme katmanları, büyük verinin üç boyutu, veri–yapay zekâ döngüsü, yanılgı ve etik sorular) bu ders için hazırlanmıştır. Sesli asistan ve sohbet yanılgısı ekran görüntüleri ile gizlilik koşulları görüntüsü için yer tutucu bırakılmıştır; bu görselleri kullanıcı ekleyecektir.
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
