@@ -46,7 +46,11 @@ Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel
 
 ## Özel Nitelikli Veri
 
-![](gorseller/foto-biyometrik.jpg){width=66%}
+```{=latex}
+\begin{center}
+\includegraphics[width=0.66\linewidth,keepaspectratio]{gorseller/foto-biyometrik.jpg}
+\end{center}
+```
 
 Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir; daha sıkı korunur ve işlenmeleri özel şartlara bağlıdır.
 
