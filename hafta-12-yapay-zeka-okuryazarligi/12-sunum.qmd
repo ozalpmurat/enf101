@@ -31,7 +31,7 @@ Yapay zekâ **desen bulan** bir sistemdir; bu onu hem çok güçlü hem de **yan
 
 İnsanların yaptığı bazı işleri — tanıma, sınıflandırma, tahmin, üretme — bilgisayarların yapabilmesini sağlayan yöntemler bütünü.
 
-**Önemli:** Bilinçli değildir. Düşünmez, anlamaz, niyet taşımaz.
+**Önemli:** Bugünkü sistemler bilinçli değildir. Düşünmez, anlamaz, niyet taşımaz.
 
 ## Ne Yapabilir, Ne Yapamaz
 
@@ -70,7 +70,7 @@ Sesli asistanlar ve insansı robotlar: yapay zekâyı somutlaştıran iki örnek
 
 ## Siz de Kullanıyorsunuz
 
-Arama motorunuz, e-posta hesabınız, klavye önerileriniz — hepsi yapay zekâ içerir.
+Arama motorunuz, e-posta hesabınız, klavye önerileriniz — **büyük ölçüde** yapay zekâ içerir.
 
 Bunu **fark etmek**, teknolojiyle ilişkinizi iyileştirebilir.
 
@@ -130,7 +130,7 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
 İşte bu yüzden yapay zekâ **eğitiminde** kullanılan donanımın temelidir.
 
-- Eğitim tek bir makinede yapılmaz.
+- **Büyük modellerin** eğitimi tek bir makinede yapılmaz.
 - Binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde** yürütülür.
 - 2\. haftadaki **süper bilgisayarlar** çoğu zaman tam bu iş için kurulur.
 
@@ -171,7 +171,7 @@ Büyük veri modeli **besler**; kullanım yeni veri **üretir** — döngü böy
 
 ## Veriniz Modelin Parçası Olabilir
 
-Bir yapay zekâ aracına yazdığınız metin, yüklediğiniz belge — hizmet koşullarına bağlı olarak **model geliştirmede kullanılabilir**.
+Bir yapay zekâ aracına yazdığınız metin, yüklediğiniz belge — hizmet koşullarına, **hesap türüne ve gizlilik ayarlarına** bağlı olarak **model geliştirmede kullanılabilir**.
 
 Kişisel veri veya özel belge yüklemeyin.
 
@@ -189,7 +189,7 @@ Emin görünen üslup doğruluk göstergesi değildir. Önemli bilgiyi bağıms�
 
 ![](gorseller/diagram-halusinasyon.png){width=84%}
 
-Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — cevap akla yatkın ama yanlış olabilir.
+Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgının başlıca nedenlerinden biri budur; cevap akla yatkın ama yanlış olabilir.
 
 <!-- YER TUTUCU (ekran-sohbet-yanilgi.png): Bir sohbet asistanının kendinden emin ama yanlış veya uydurma bir cevap verdiği kare. Kullanıcı ekleyecek. -->
 
@@ -198,7 +198,7 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — cevap akla y
 | Sınır | Ne demek |
 |:---|:---|
 | Önyargı | Eğitildiği verideki önyargıları yansıtır |
-| Güncellik | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir) |
+| Güncellik | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir); internet/araç erişimi bu sınırı kısmen aşabilir |
 | Bağlam | Sizin durumunuzu, amacınızı bilmez |
 | Kaynak gösterme | Verdiği kaynaklar uydurma olabilir |
 | Matematik ve mantık | Uzun işlemlerde hata yapabilir |
@@ -235,12 +235,12 @@ Notla değerlendirilmez.
 
 ## Özet
 
-- Yapay zekâ **desen bulur**, anlamaz; bilinçli değildir
+- Yapay zekâ **desen bulur**, anlamaz; bugünkü sistemler bilinçli değildir
 - Günlük hayatta **görünmez** biçimde her yerde
 - **Veri → model → eğitim**; GPU ve büyük veri temeli
 - **Yanılgı**: emin görünen yanlış bilgi → doğrulayın
 - **Önyargı, gizlilik, sorumluluk, telif** etik soruları
-- Araca yüklediğiniz veri **modelde kullanılabilir**
+- Araca yüklediğiniz veri, koşullara bağlı olarak **modelde kullanılabilir**
 
 ## Gelecek Hafta
 

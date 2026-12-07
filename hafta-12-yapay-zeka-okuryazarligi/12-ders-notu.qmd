@@ -11,7 +11,7 @@ format:
 
 # Giriş
 
-Yapay zekâ, son yıllarda günlük hayatın görünmez bir parçası hâline geldi: telefonunuzdaki öneriler, harita uygulamasının trafik tahmini, e-postanızın spam filtresi, fotoğraf uygulamanızın yüz tanıması… Bunların hepsi yapay zekâ kullanır.
+Yapay zekâ, son yıllarda günlük hayatın görünmez bir parçası hâline geldi: telefonunuzdaki öneriler, harita uygulamasının trafik tahmini, e-postanızın spam filtresi, fotoğraf uygulamanızın yüz tanıması… Bunların çoğu yapay zekâ kullanır.
 
 Bu hafta yapay zekâyı **anlamaya** odaklanıyoruz — nasıl çalıştığını, neleri yapabildiğini ve neleri **yapamadığını**. Gelecek hafta ise bu bilgiyi kullanma pratiğine geçeceğiz.
 
@@ -35,7 +35,7 @@ Yapay zekâ, **desen bulan** bir sistemdir. Bu, onu çok güçlü ama aynı zama
 
 **Yapay zekâ**, insanların yaptığı bazı işleri — tanıma, sınıflandırma, tahmin, üretme — bilgisayarların yapabilmesini sağlayan yöntemlerin bütünüdür.
 
-Önemli bir ayrım: yapay zekâ **bilinçli değildir**. Düşünmez, anlamaz, niyet taşımaz. Yaptığı şey, elindeki **verilerdeki desenleri** bulup bu desenlere göre çıktı üretmektir.
+Önemli bir ayrım: **bugünkü yapay zekâ sistemleri bilinçli değildir**. Düşünmez, anlamaz, niyet taşımaz. Yaptığı şey, elindeki **verilerdeki desenleri** bulup bu desenlere göre çıktı üretmektir.
 
 ![Yapay zekâ: ne yapabilir, ne yapamaz](gorseller/diagram-yz-sinir.png){width=86%}
 
@@ -100,7 +100,7 @@ Yapay zekâ, makine öğrenmesi ve derin öğrenme iç içe alanlardır: her der
 
 - **Yapay zekâ (1956):** İnsan zekâsı gerektiren işleri bilgisayara yaptırma alanı; terim, ABD'deki Dartmouth Konferansı'nda ortaya atıldı.
 - **Makine öğrenmesi (1959):** Kuralları elle yazmak yerine örneklerden öğrenmeye dayanan dal; terimi Arthur Samuel, dama oynayan programıyla kullandı.
-- **Derin öğrenme (2006'dan itibaren):** Makine öğrenmesinin, çok katmanlı yapay sinir ağlarıyla görüntü, ses ve metin gibi karmaşık verileri işleyen alt alanı.
+- **Derin öğrenme (2006'dan itibaren):** Çok katmanlı yapay sinir ağlarının yeniden gündeme geldiği, görüntü, ses ve metin gibi karmaşık verileri işleyen alt alan. (2006 bir icat tarihi değil; bu yöntemlerin öne çıktığı dönemin başlangıcıdır.)
 
 Bu temelin üzerinde, son yıllarda **üretici yapay zekâ** dönemi başladı: **2022**'de yayımlanan ChatGPT, metin üretebilen bu modelleri geniş kitlelere taşıdı. Üretici yapay zekâyı bir sonraki hafta ayrıntılı ele alacağız.
 
@@ -150,7 +150,7 @@ Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabil
 
 ## Derin öğrenme ve GPU bağlantısı
 
-Çok sayıda katmandan oluşan **derin öğrenme** modelleri, örneklerden daha karmaşık desenleri çıkarır; eğitimleri ise çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU, Graphics Processing Unit)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı, GPU'nun aynı işi CPU'ya göre çok daha hızlı tamamlamasını sağlar. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur.
+Çok sayıda katmandan oluşan **derin öğrenme** modelleri, örneklerden daha karmaşık desenleri çıkarır; eğitimleri ise çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU, Graphics Processing Unit)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı sayesinde GPU, paralel işlenebilen hesaplarda CPU'ya göre çok daha hızlıdır. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur.
 
 ```{=latex}
 \begin{figure}[H]
@@ -182,7 +182,7 @@ Büyük veri günlük hayatın birçok kaynağından birikir: **sosyal medya** g
 
 Yapay zekâ ile ilişkisi döngüseldir:
 
-- **Büyük veri → Yapay zekâ:** Modeller, eğitilmek için büyük veriye ihtiyaç duyar.
+- **Büyük veri → Yapay zekâ:** Büyük modeller, eğitilmek için büyük veriye ihtiyaç duyar; ancak her model büyük veri gerektirmez.
 - **Yapay zekâ → Büyük veri:** Sistemler, kullanıldıkça yeni veri üretir; bu da modelleri besler.
 
 ![Büyük veri ile yapay zekâ birbirini besleyen bir döngü oluşturur.](gorseller/diagram-yz-dongusu.png){width=70%}
@@ -192,7 +192,7 @@ Bu döngü, yapay zekânın neden hızla geliştiğini açıklar — ama aynı z
 ::: {.callout-warning}
 ## Veriniz modelin parçası olabilir
 
-Bir yapay zekâ aracına yazdığınız metin, yüklediğiniz belge veya fotoğraf; hizmetin koşullarına bağlı olarak **modelin geliştirilmesinde kullanılabilir**.
+Bir yapay zekâ aracına yazdığınız metin, yüklediğiniz belge veya fotoğraf; hizmetin koşullarına, **hesap türüne ve gizlilik ayarlarına** bağlı olarak **modelin geliştirilmesinde kullanılabilir**.
 
 Bu yüzden kişisel veri, özel belge veya başkasına ait bilgi içeren içerikleri yapay zekâ araçlarına yüklememek gerekir. Gelecek hafta bu konuyu ayrıntılı ele alacağız.
 :::
@@ -206,7 +206,7 @@ Dil modelleri, **kendinden emin bir tonda yanlış bilgi** üretebilir. Buna "ya
 ::: {.callout-warning}
 ## Neden olur?
 
-Model, **doğruyu aramaz**; bir sonraki kelimeyi tahmin eder. Bu tahmin çoğu zaman doğru sonuç verir ama bazen akla yatkın ama yanlış bir cevap üretir.
+Model, **doğruyu aramaz**; bir sonraki kelimeyi tahmin eder. Yanılgının **başlıca nedenlerinden biri** budur: tahmin çoğu zaman doğru sonuç verir ama bazen akla yatkın ama yanlış bir cevap üretir.
 
 **Sonuç:** Yapay zekâdan aldığınız her olgusal bilgi — sayı, tarih, isim, kaynak — mutlaka bağımsız olarak doğrulanmalıdır.
 :::
@@ -221,7 +221,7 @@ Model, **doğruyu aramaz**; bir sonraki kelimeyi tahmin eder. Bu tahmin çoğu z
 | Sınır | Ne demek |
 |:---|:---|
 | **Önyargı** | Eğitildiği verideki önyargıları yansıtır |
-| **Güncellik** | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir) |
+| **Güncellik** | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir); internet/araç erişimi olan sistemler bu sınırı kısmen aşabilir |
 | **Bağlam** | Sizin durumunuzu, amacınızı bilmez |
 | **Kaynak gösterme** | Verdiği kaynaklar uydurma olabilir |
 | **Matematik ve mantık** | Uzun işlemlerde hata yapabilir |
@@ -262,17 +262,17 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâyı günlük hayatınız
 
 # Özet
 
-- **Yapay zekâ**, tanıma, sınıflandırma, tahmin ve üretme işlerini yapan yöntemler bütünüdür; **bilinçli değildir**.
+- **Yapay zekâ**, tanıma, sınıflandırma, tahmin ve üretme işlerini yapan yöntemler bütünüdür; **bugünkü sistemler bilinçli değildir**.
 - Günlük hayatta öneri sistemleri, sesli asistanlar, çeviri, navigasyon ve güvenlik gibi alanlarda görünmez biçimde kullanılır.
 - **Makine öğrenmesi**, kuralları yazmak yerine **örneklerden öğrenmek** demektir: veri → model → eğitim.
 - **GPU** ve **büyük veri**, yapay zekânın bugünkü gelişimini mümkün kılan iki temeldir.
 - **Yanılgı (halüsinasyon)**, modelin kendinden emin biçimde yanlış bilgi üretmesidir; bu yüzden her olgusal bilgi doğrulanmalıdır.
 - **Önyargı, gizlilik, sorumluluk, şeffaflık ve telif** yapay zekânın başlıca etik sorularıdır.
-- Araca yüklediğiniz içerik, hizmetin koşullarına bağlı olarak **model eğitiminde kullanılabilir**.
+- Araca yüklediğiniz içerik, hizmetin koşullarına ve gizlilik ayarlarına bağlı olarak **model eğitiminde kullanılabilir**.
 
 # Kendini Sınama Soruları
 
-1. Yapay zekânın "bilinçli olmadığı" ne demektir?
+1. Yapay zekâ sistemlerinin "bilinçli olmadığı" ne demektir?
 2. Günlük hayattan üç yapay zekâ örneği verin.
 3. Makine öğrenmesini "kural yazmak"tan ayıran nedir?
 4. GPU ile yapay zekâ arasındaki ilişkiyi açıklayın.
