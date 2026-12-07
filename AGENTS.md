@@ -238,7 +238,10 @@ daha önce "Carlito" ve "TeX Gyre Heros" denendi, ikisi de geliştiricinin makin
 için derleme kırıldı. Şu an TeX'in her kurulumda bulunan varsayılan fontu kullanılıyor.
 Font değiştirilecekse, seçilen fontun **her işletim sisteminde** var olduğundan emin olunmalıdır.
 
-**4. Slayt sayısı hedefi 38–40'tır.** 38'in altındaki sunu genişletilmeli, 40'ı geçen sunu sadeleştirilmelidir.
+**4. Slayt sayısı için hedef aralık 38–40'tır; bu kesin bir sınır değil, kılavuzdur.** İçerik
+gerektiriyorsa aralığın dışına çıkılabilir; kararı içerik sahibi verir. Aralığın belirgin biçimde
+altında kalan sunu gözden geçirilmeli, üstüne çıkan sunuda ise slaytların tıka basa dolmadığı
+denetlenmelidir.
 
 **5. Graphviz şemaları beamer'da slaytı taşar.** Beamer şablonu, Quarto'nun ürettiği Graphviz
 görselini slayt sınırına sığdırmaz; görseli sabit 25,4 × 17,8 cm olarak basar ve şema ekrandan taşar.
@@ -771,8 +774,9 @@ Kapatılan başlıklar ve kararları:
   `lightbg`; §8) geri eklendi — şablon yenilenirken düşmüşlerdi ve TikZ şeması içeren örnek sunumu
   "Undefined color `enfnavy`" hatasıyla derlenmez hâle getirmişlerdi.
 
-- **Sunu kalabalığı:** Hedef 38–40 slayttır; 40'ı geçmemelidir. Yeni bir konu eklenirse
-  başka bir yerden yer açmak gerekir.
+- **Sunu kalabalığı:** Slayt sayısı için hedef aralık 38–40'tır; ancak bu bir kılavuzdur, kesin
+  sınır değildir. İçerik eklenmesi sayıyı artırabilir; kararı içerik sahibi verir. Önemli olan
+  sayıdan çok, slaytların tıka basa dolmamasıdır.
 
 - **Uyarı kutuları:** iki haftada ikişer olan `callout-warning` kutuları tüm sunulara
   yaygınlaştırıldı; artık her sunuda en az bir kutu var.
