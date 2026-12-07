@@ -19,7 +19,7 @@ format: beamer
 
 # Kişisel Veri
 
-## Tanım
+## Kişisel Veri Nedir?
 
 Kimliği **belirli veya belirlenebilir** bir kişiye ilişkin her türlü bilgidir.
 
@@ -55,25 +55,32 @@ Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel
 
 Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir; daha sıkı korunur ve işlenmeleri özel şartlara bağlıdır.
 
-# KVKK
+# KVKK: Kişisel Verilerin Korunması
 
 ## Temel Kavramlar
 
-**KVKK** (6698 sayılı Kişisel Verilerin Korunması Kanunu) kişisel verilerin işlenmesine ilişkin kuralları belirler.
+**KVKK** (6698 sayılı Kişisel Verilerin Korunması Kanunu, 2016) kişisel verilerin işlenmesini düzenler; Avrupa Birliği'nde aynı işi **GDPR** yapar.
 
-| Kavram | Anlamı |
-|:---|:---|
-| Veri sorumlusu | Verilerin işlenme amacını ve biçimini belirleyen kurum |
-| İlgili kişi | Verisi işlenen — **siz** |
-| Veri işleme | Toplama, kaydetme, düzenleme, paylaşma, silme |
+```{=latex}
+\begin{center}
+{\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{3.1cm}>{\raggedright\arraybackslash}p{8.2cm}@{}}
+\textbf{Kavram} & \textbf{Anlamı}\\
+\midrule[0.3pt]
+Veri sorumlusu & Verilerin işlenme amacını ve biçimini belirleyen kurum\\
+İlgili kişi & Verisi işlenen — \textbf{siz}\\
+Veri işleme & Aşamaları aşağıdaki görselde verilmiştir\\
+\bottomrule[0.3pt]
+\end{tabular}}
+\end{center}
+```
 
-Türkiye'de kişisel verileri **KVKK** korur; Avrupa Birliği'nde aynı işi **GDPR** yapar.
-
-## Verinin İşlenmesi
-
-![](gorseller/diagram-kvkk-veri-isleme.png){width=94%}
-
-Toplama, kaydetme, düzenleme, paylaşma ve silme — hepsi "veri işleme" sayılır.
+```{=latex}
+\begin{center}
+\includegraphics[width=0.80\linewidth,keepaspectratio]{gorseller/diagram-kvkk-veri-isleme.png}\\[-1mm]
+{\scriptsize\emph{Veri işleme aşamaları}}
+\end{center}
+```
 
 ## İlkeler
 
@@ -81,7 +88,17 @@ Kişisel veriler işlenirken **beş temel ilkeye** uyulur:
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=0.58\linewidth,height=5.4cm,keepaspectratio]{gorseller/gorsel-kvkk-ilkeler.png}
+{\small
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.0cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
+\textbf{İlke} & \textbf{Ne demek?}\\
+\midrule[0.3pt]
+Hukuka ve dürüstlük kurallarına uygunluk & Veri, hukuka ve dürüstlük kurallarına uygun işlenir\\
+Belirli ve meşru amaç & Veri, belirli ve meşru bir amaç için toplanır\\
+Ölçülülük & Veri, amacıyla bağlantılı ve ölçülü olur\\
+Doğruluk ve güncellik & Veri doğrudur; gerektiğinde güncellenir\\
+Belirli süre saklama & Veri, amaç için gereken süre kadar saklanır\\
+\bottomrule[0.3pt]
+\end{tabular}}
 \end{center}
 ```
 
@@ -106,6 +123,30 @@ Kişisel veriler işlenirken **beş temel ilkeye** uyulur:
 
 Veri sorumlusuna **yazılı başvuru** ile. Yanıt gelmezse **Kişisel Verileri Koruma Kurulu**'na şikâyet edilebilir. Kurum sitelerinde "Aydınlatma Metni" ve "Başvuru Formu" bulunur.
 
+## VERBİS: Veri Sorumluları Sicili
+
+::: {.columns}
+::: {.column width="44%"}
+
+Veri sorumluları, Kurul'un belirlediği koşullarda **VERBİS**'e (Veri Sorumluları Sicili Bilgi Sistemi) kaydolmakla yükümlüdür.
+
+- Böylece kimlerin, hangi amaçla veri işlediği **kayıt altına alınır**.
+- İlgili kişiler bir kurumun VERBİS'e **kayıtlı olup olmadığını** sorgulayabilir.
+
+:::
+
+::: {.column width="52%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,keepaspectratio]{gorseller/ekran-verbis.png}\\[-1mm]
+{\scriptsize\emph{VERBİS'te bir kurumun işlediği veri kategorileri (örnek)}}
+\end{center}
+```
+
+:::
+:::
+
 # Dijital Ayak İzi
 
 ## Çevrimiçi Bıraktığınız İzler
@@ -114,18 +155,53 @@ Veri sorumlusuna **yazılı başvuru** ile. Yanıt gelmezse **Kişisel Verileri 
 
 ![](gorseller/diagram-ayakizi.png){width=92%}
 
+## İzleriniz Birleşince: Dijital İkiz
+
+Toplanan izler birleşerek sizi tanıyan bir **dijital ikiz** oluşturur; karşınıza çıkan **akışlar ve reklamlar** bu ize göre **size özel** düzenlenir.
+
+```{=latex}
+\begin{center}
+\includegraphics[width=0.72\linewidth,keepaspectratio]{gorseller/foto-dijital-ikiz.jpg}\\[-1mm]
+{\scriptsize\emph{The Social Dilemma (Sosyal İkilem, 2020) — "dijital ikiz" sahnesi (alıntı)}}
+\end{center}
+```
+
 ## Dijital Ayak İzinin Üç Özelliği
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=0.5\linewidth,keepaspectratio]{gorseller/ekran-arama-gecmisi.png}\\[-1mm]
+\includegraphics[width=0.46\linewidth,keepaspectratio]{gorseller/ekran-arama-gecmisi.png}\\[-1mm]
 {\scriptsize\emph{Tarayıcı etkinlik geçmişi (örnek)}}
 \end{center}
 ```
 
-- **Kalıcı:** Silinse de kopyalanmış olabilir
+- **Kalıcı:** Silinse de kopyalanmış olabilir; oturum açtıysanız **bulutta** da durur
 - **Aranabilir:** Yıllar sonra çıkabilir
-- **Birleştirilebilir:** Farklı kaynaklar birleştirilir
+- **Birleştirilebilir:** Farklı kaynaklar birleştirilir; bu izlerle eğitilen **yapay zekâ modellerinde** de kalır
+
+## Verilerim Nerede? Google Hesap Özeti
+
+::: {.columns}
+::: {.column width="50%"}
+
+Google gibi hizmetler, hesabınızla ilgili topladığı verileri tek bir **gösterge panelinde** toplar; buradan görüntüleyebilir, indirebilir ve silebilirsiniz (örnek).
+
+- **Görünürlük:** Hangi veri, ne zamandan beri tutuluyor?
+- **Kontrol:** Kayıtları indirebilir, otomatik silmeyi açabilirsiniz.
+
+:::
+
+::: {.column width="48%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,keepaspectratio]{gorseller/ekran-google-dashboard.png}\\[-1mm]
+{\scriptsize\emph{Google Hesap Özeti: hesabınızla ilgili toplanan veriler (örnek)}}
+\end{center}
+```
+
+:::
+:::
 
 ## İş Hayatında
 
@@ -195,7 +271,7 @@ Eseri okuyup ya da izleyip bilgi edinmek & Serbest\\
 Eserin bağlantısını paylaşmak & Serbest\\
 Eserden kısa ve amacına uygun alıntı yapmak & FSEK koşullarıyla mümkün\\
 Eserin tamamını başka bir sitede yayımlamak & Kural olarak izin gerekir\\
-Eseri kaynak göstererek kopyalamak & Tek başına yeterli değil\\
+Eseri kaynak göstererek kopyalamak & İzin yerine geçmez\\
 Eseri değiştirerek kendi eseri gibi yayımlamak & İzin gerekir\\
 \bottomrule[0.3pt]
 \end{tabular}}
@@ -230,13 +306,28 @@ Telif hakkı kural olarak **"tüm hakları saklı"** demektir; Creative Commons 
 
 ## Creative Commons Koşulları
 
+::: {.columns}
+::: {.column width="50%"}
+
 ```{=latex}
 \begin{center}
-\includegraphics[width=0.62\linewidth,keepaspectratio]{gorseller/gorsel-cc-kosullari.png}
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{gorseller/gorsel-cc-kosullari.png}
 \end{center}
 ```
 
-Bir CC lisansı **BY, SA, NC, ND** koşullarının birleşimidir. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla kullanma, paylaşma, uyarlama — türev eser üretme).
+:::
+
+::: {.column width="46%"}
+
+```{=latex}
+\begin{center}
+\includegraphics[width=\linewidth,height=5.2cm,keepaspectratio]{gorseller/ekran-ttk-cc-by-nc.png}\\[-1mm]
+{\scriptsize\emph{Örnek: lisansı CC BY-NC olarak belirtilen bir dergi sayfası}}
+\end{center}
+```
+
+:::
+:::
 
 ## Sık Yapılan Telif Hataları
 
@@ -248,6 +339,12 @@ Bir CC lisansı **BY, SA, NC, ND** koşullarının birleşimidir. En yaygını *
 ::: {.callout-warning}
 **Kaynak göstermek kullanım hakkı vermez.** Lisans ayrı, atıf ayrı bir konudur; ikisi de gerekir.
 :::
+
+## Görsel Ararken Lisansı Süzün
+
+Google Görseller'de **Araçlar → Kullanım hakları → "Creative Commons lisansları"** seçilerek yalnızca kullanımına izin verilen görseller listelenir (örnek).
+
+![](gorseller/ekran-google-gorsel-lisans.png){width=62%}
 
 # Dijital Etik
 
@@ -287,7 +384,7 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{5.4cm}>{\raggedright\arraybackslash}p{6.6cm}@{}}
 \textbf{Yanlış inanış} & \textbf{Gerçek}\\
 \midrule[0.3pt]
-"Ücretsiz uygulamalar karşılıksızdır" & Bedelini \textbf{verilerinizle} ödersiniz\\
+"Ücretsiz uygulamalar karşılıksızdır" & Bedelini \textbf{verilerinizle} ödeyebilirsiniz\\
 "Paylaşımı silmek izimi siler" & Kopyalanmış olabilir\\
 "Kaynak gösterirsem kullanabilirim" & Kaynak göstermek \textbf{kullanım hakkı vermez}\\
 "Altında telif yoksa serbesttir" & Koruma \textbf{kendiliğinden} doğar\\

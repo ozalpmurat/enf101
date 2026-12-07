@@ -63,14 +63,14 @@ Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **
 
 # KVKK: Kişisel Verilerin Korunması
 
-**KVKK (6698 sayılı Kişisel Verilerin Korunması Kanunu)**, kişisel verilerin işlenmesine ilişkin kuralları belirler. Temel kavramlar:
+**KVKK (6698 sayılı Kişisel Verilerin Korunması Kanunu, 2016)**, kişisel verilerin işlenmesine ilişkin kuralları belirler. Temel kavramlar:
 
 ::: {tbl-colwidths="[26,74]"}
 | Kavram | Anlamı |
 |:---|:---|
 | **Veri sorumlusu** | Verilerin işlenme amacını ve biçimini belirleyen kurum (ör. üniversiteniz) |
 | **İlgili kişi** | Verisi işlenen kişi — yani **siz** |
-| **Veri işleme** | Toplama, kaydetme, düzenleme, paylaşma, silme |
+| **Veri işleme** | Aşamaları aşağıdaki görselde verilmiştir |
 :::
 
 ![Kişisel verinin işlenmesi: toplamadan silmeye kadar bütün adımlar "veri işleme" sayılır.](gorseller/diagram-kvkk-veri-isleme.png){width=88%}
@@ -83,9 +83,13 @@ Türkiye'de kişisel verileri **KVKK** korur; Avrupa Birliği'nde aynı işi **G
 
 ## İlkeler
 
-Kişisel veriler işlenirken şu ilkelere uyulmalıdır: hukuka ve dürüstlük kurallarına uygunluk, belirli ve meşru amaç, ölçülülük, doğruluk ve güncellik, belirli süre saklama.
+Kişisel veriler işlenirken **beş temel ilkeye** uyulmalıdır:
 
-![Kişisel verilerin işlenmesinde uyulması gereken beş temel ilke.](gorseller/gorsel-kvkk-ilkeler.png){width=66%}
+- **Hukuka ve dürüstlük kurallarına uygunluk:** Veri, hukuka ve dürüstlük kurallarına uygun işlenir.
+- **Belirli ve meşru amaç:** Veri, belirli ve meşru bir amaç için toplanır.
+- **Ölçülülük:** Veri, amacıyla bağlantılı ve ölçülü olur.
+- **Doğruluk ve güncellik:** Veri doğrudur ve gerektiğinde güncellenir; yanlış ya da eskimiş bilgi düzeltilir.
+- **Belirli süre saklama:** Veri, amacı gerçekleştirmek için gereken süre kadar saklanır; süre dolunca silinir.
 
 ## İlgili kişinin hakları
 
@@ -107,11 +111,19 @@ Veri sorumlusuna (örneğin üniversitenize) yazılı başvurarak bu haklarını
 
 ![Bilecik Şeyh Edebali Üniversitesi'nin aydınlatma metni sayfası (örnek).](gorseller/ekran-kvkk-aydinlatma.png){width=72%}
 
+## Veri sorumluları sicili (VERBİS)
+
+Veri sorumluları, Kurul'un belirlediği koşullarda **VERBİS**'e (Veri Sorumluları Sicili Bilgi Sistemi) kaydolmakla yükümlüdür. Böylece kimlerin, hangi amaçla veri işlediği kayıt altına alınır; ilgili kişiler bir kurumun VERBİS'e kayıtlı olup olmadığını sorgulayabilir.
+
+![VERBİS'te bir kurumun işlediği veri kategorileri (örnek: Bilecik Şeyh Edebali Üniversitesi).](gorseller/ekran-verbis.png){width=54%}
+
 # Dijital Ayak İzi
 
-**Dijital ayak izi**, çevrimiçi ortamda yaptığınız her şeyin bıraktığı izdir. Bir arama, bir beğeni, bir konum kaydı ya da yıllar önceki bir paylaşım — hepsi bu izin bir parçasıdır. Bu izler zamanla birleşerek hakkınızda ayrıntılı bir tablo oluşturur.
+**Dijital ayak izi**, çevrimiçi ortamda yaptığınız her şeyin bıraktığı izdir. Bir arama, bir beğeni, bir konum kaydı ya da yıllar önceki bir paylaşım — hepsi bu izin bir parçasıdır. Bu izler zamanla birleşerek hakkınızda ayrıntılı bir tablo oluşturur; bu tablo, sizi tanıyan bir **dijital ikiz** gibidir ve sosyal medyada karşınıza çıkan akışlar ile reklamlar da bu ize göre size özel düzenlenir.
 
 ![Aktif ve pasif izlerin birleşimi dijital ayak izini oluşturur.](gorseller/diagram-ayakizi.png){width=76%}
+
+![The Social Dilemma (Sosyal İkilem, 2020) filmindeki "dijital ikiz" sahnesi: toplanan izlerden oluşturulan profil (eğitim amacıyla alıntı).](gorseller/foto-dijital-ikiz.jpg){width=54%}
 
 ::: {tbl-colwidths="[16,36,48]"}
 | Tür | Kapsam | Örnekler |
@@ -122,11 +134,17 @@ Veri sorumlusuna (örneğin üniversitenize) yazılı başvurarak bu haklarını
 
 Ayak izinin üç özelliği onu önemli kılar:
 
-- **Kalıcıdır:** Paylaştığınız şey silinse de kopyalanmış olabilir.
+- **Kalıcıdır:** Paylaştığınız şey silinse de kopyalanmış olabilir. Tarayıcıda oturum açtıysanız geçmiş, cihazın yanında **bulutta** da tutulur.
 - **Aranabilir:** Yıllar sonra bile bir arama sonucunda çıkabilir.
-- **Birleştirilebilir:** Farklı kaynaklardaki veriler birleştirilerek sizinle ilişkilendirilebilir.
+- **Birleştirilebilir:** Farklı kaynaklardaki veriler birleştirilerek sizinle ilişkilendirilebilir. Sildiğiniz verilerle eğitilmiş **yapay zekâ modellerinde** de izler kalabilir; yani veri silinse bile onunla eğitilen bir modelin davranışını hâlâ etkiliyor olabilir.
 
 ![Tarayıcı etkinlik geçmişi: ziyaret edilen sayfalar tarih ve saatleriyle listelenir (örnek).](gorseller/ekran-arama-gecmisi.png){width=62%}
+
+## Veriler nerede toplanıyor?
+
+Hizmet sağlayıcılar, hesabınızla ilgili topladıkları verileri bir **gösterge panelinde** toplar. Google'ın **Hesap Özeti** (Dashboard) hizmeti bunun bir örneğidir: hangi verinin ne zamandan beri tutulduğunu görüntüleyebilir, kayıtları indirebilir ve silebilirsiniz.
+
+![Google Hesap Özeti: hesabınızla ilgili toplanan verilerin görünümü (örnek).](gorseller/ekran-google-dashboard.png){width=60%}
 
 ::: {.callout-warning}
 ## Üniversite ve iş hayatında
@@ -175,7 +193,7 @@ Peki okuyucu ne yapabilir?
 | Eserin bağlantısını paylaşmak | Serbest |
 | Eserden kısa ve amacına uygun alıntı yapmak | FSEK koşullarıyla mümkün |
 | Eserin tamamını başka bir sitede yayımlamak | Kural olarak izin gerekir |
-| Eseri kaynak göstererek kopyalamak | Tek başına yeterli değil |
+| Eseri kaynak göstererek kopyalamak | İzin yerine geçmez |
 | Eseri değiştirerek kendi eseri gibi yayımlamak | İzin gerekir |
 :::
 
@@ -197,7 +215,9 @@ Peki okuyucu ne yapabilir?
 
 ![Creative Commons lisansını oluşturan BY, SA, NC ve ND koşulları.](gorseller/gorsel-cc-kosullari.png){width=84%}
 
-Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir, uyarlayabilir — yani türev eser üretebilirsiniz).
+Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluşur: **BY**, **SA**, **NC** ve **ND**. En yaygını **CC BY**'dir (kaynağı belirtmek koşuluyla eseri kullanabilir, paylaşabilir, uyarlayabilir — yani türev eser üretebilirsiniz). Koşullar birleşince farklı lisanslar doğar; örneğin **CC BY-NC**, kaynağı belirtmek ve ticari amaçla kullanmamak koşuluyla kullanım sağlar.
+
+![Bir derginin açık erişim sayfasında lisansın CC BY-NC olarak belirtilmesi (örnek: Türk Tarih Kurumu, *Belgeler* dergisi).](gorseller/ekran-ttk-cc-by-nc.png){width=46%}
 
 ::: {.callout-warning}
 ## Sık yapılan telif hataları
@@ -209,6 +229,12 @@ Bir CC lisansı, harflerle gösterilen birkaç **koşul**un birleşiminden oluş
 
 **Doğru yol:** lisansı uygun kaynakları tercih etmek ve her zaman kaynak göstermek.
 :::
+
+## Görsel ararken lisansı süzün
+
+İnternet'ten bir görsel bulduğunuzda lisansını gözetmek gerekir. Google Görseller'de **Araçlar → Kullanım hakları → "Creative Commons lisansları"** seçilerek yalnızca kullanımına izin verilen görseller listelenebilir.
+
+![Google Görseller'de lisans süzgeci: "Creative Commons lisansları" seçili (örnek).](gorseller/ekran-google-gorsel-lisans.png){width=70%}
 
 # Dijital Etik ve Sorumlu Davranış
 
@@ -272,6 +298,15 @@ Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik aya
 - **Creative Commons** — lisans türleri ve arama araçları. (creativecommons.org)
 - **BTK** — İnternet'in bilinçli ve güvenli kullanımına ilişkin yayınlar. (btk.gov.tr)
 - **W3C Erişilebilirlik Girişimi** — erişilebilirlik ilkeleri. (w3.org/WAI)
-- **Görsel kaynakları:** Güvenlik kamerası — *BlueSkyCCTV10*, Raysonho (Open Grid Scheduler), CC0 (Wikimedia Commons). Biyometrik görsel (parmak izi ve iris) yapay zekâ ile üretilmiştir. KVKK ilkeleri, telif basamakları ve Creative Commons koşulları görselleri Napkin (napkin.ai) ile üretilmiştir. Diğer şemalar (kişisel verinin birleşmesi, veri işleme adımları, dijital ayak izi, dijital etik, sosyal medya gizlilik ayarları) bu ders için hazırlanmıştır. Aydınlatma metni ekran görüntüsü Bilecik Şeyh Edebali Üniversitesi web sitesinden, etkinlik geçmişi ekran görüntüsü bir tarayıcıdan, uygulama izinleri ekran görüntüsü Android'den örnek olarak alınmıştır.
+
+**Görsel kaynakları**
+
+- **Güvenlik kamerası fotoğrafı** — *BlueSkyCCTV10*, Raysonho (Open Grid Scheduler), CC0 (Wikimedia Commons).
+- **Biyometrik görsel** (parmak izi ve iris) — yapay zekâ ile üretilmiştir.
+- **Telif basamakları ve Creative Commons koşulları görselleri** — Napkin (napkin.ai) ile üretilmiştir.
+- **Şemalar** (kişisel verinin birleşmesi, veri işleme adımları, dijital ayak izi, dijital etik, sosyal medya gizlilik ayarları) — bu ders için hazırlanmıştır.
+- **Ekran görüntüleri** (örnek olarak) — aydınlatma metni Bilecik Şeyh Edebali Üniversitesi web sitesinden; etkinlik geçmişi bir tarayıcıdan; uygulama izinleri Android'den; VERBİS kayıt sorgulama KVKK'nın VERBİS hizmetinden; Google Görseller lisans süzgeci bir Google aramasından; Google Hesap Özeti Google Hesabı'ndan alınmıştır.
+- **CC BY-NC örneği** — Türk Tarih Kurumu *Belgeler* dergisinin açık erişim sayfasından alınmıştır.
+- ***The Social Dilemma* (Sosyal İkilem, 2020) filmindeki "dijital ikiz" karesi** — eğitim amacıyla alıntılanmıştır (telif hakkı Netflix'e aittir).
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.

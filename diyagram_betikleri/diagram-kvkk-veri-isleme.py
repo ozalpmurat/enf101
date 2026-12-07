@@ -31,7 +31,7 @@ YESIL_Z = "#E3F2E6"
 
 plt.rcParams["font.family"] = "DejaVu Sans"
 
-G, Y = 18.0, 4.4
+G, Y = 18.0, 2.4
 M = 0.45
 KUTU_W, KUTU_H = 2.95, 1.8
 ARA = (G - 2 * M - 5 * KUTU_W) / 4
