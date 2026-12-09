@@ -18,7 +18,7 @@ Bu hafta yapay zekâyı **anlamaya** odaklanıyoruz — nasıl çalıştığın�
 ::: {.callout-note}
 ## Bu haftanın temel fikri
 
-Yapay zekâ, **desen bulan** bir sistemdir. Bu, onu çok güçlü ama aynı zamanda **yanılabilir** kılar. Doğru kullanım, sınırlarını bilmekle başlar.
+Yapay zekâ, **genellikle desen bulan** bir sistemdir. Bu, onu çok güçlü ama aynı zamanda **yanılabilir** kılar. Doğru kullanım, sınırlarını bilmekle başlar.
 :::
 
 # Bu Haftanın Öğrenme Çıktıları

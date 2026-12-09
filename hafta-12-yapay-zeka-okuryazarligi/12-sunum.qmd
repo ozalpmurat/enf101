@@ -19,7 +19,7 @@ format: beamer
 
 ## Bu Haftanın Temel Fikri
 
-Yapay zekâ **desen bulan** bir sistemdir; bu onu hem çok güçlü hem de **yanılabilir** kılar.
+Yapay zekâ **genellikle desen bulan** bir sistemdir; bu onu hem çok güçlü hem de **yanılabilir** kılar.
 
 - Bu hafta: yapay zekâyı **anlamak**
 - Gelecek hafta: bu bilgiyi **kullanmak**
@@ -235,7 +235,7 @@ Notla değerlendirilmez.
 
 ## Özet
 
-- Yapay zekâ **desen bulur**, anlamaz; bugünkü sistemler bilinçli değildir
+- Yapay zekâ **genellikle desen bulur**, anlamaz; bugünkü sistemler bilinçli değildir
 - Günlük hayatta **görünmez** biçimde her yerde
 - **Veri → model → eğitim**; GPU ve büyük veri temeli
 - **Yanılgı**: emin görünen yanlış bilgi → doğrulayın
