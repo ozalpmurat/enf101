@@ -49,11 +49,11 @@ Kamusal alandaki güvenlik kameralarının kaydettiği görüntüler de kişisel
 
 ```{=latex}
 \begin{center}
-\includegraphics[width=0.66\linewidth,keepaspectratio]{gorseller/gorsel-biyometrik.jpg}
+\includegraphics[width=0.52\linewidth,keepaspectratio]{gorseller/gorsel-biyometrik.jpg}
 \end{center}
 ```
 
-Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir; daha sıkı korunur ve işlenmeleri özel şartlara bağlıdır.
+Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir. Kanun bunların işlenmesini **kural olarak yasaklar**; ayrımcılık ve damgalanma riski yüzünden hukuka aykırı işlenmeleri **daha ağır** cezalandırılır.
 
 # KVKK: Kişisel Verilerin Korunması
 
@@ -159,9 +159,11 @@ Veri sorumluları, Kurul'un belirlediği koşullarda **VERBİS**'e (Veri Sorumlu
 
 Toplanan izler birleşerek sizi tanıyan bir **dijital ikiz** oluşturur; karşınıza çıkan **akışlar ve reklamlar** bu ize göre **size özel** düzenlenir.
 
+Örnek: 2016 ABD seçiminde **Cambridge Analytica**, Facebook verilerinden **kişilik profilleri** çıkarıp seçmene **hedefli reklam** hazırladı.
+
 ```{=latex}
 \begin{center}
-\includegraphics[width=0.72\linewidth,keepaspectratio]{gorseller/foto-dijital-ikiz.jpg}\\[-1mm]
+\includegraphics[width=0.50\linewidth,keepaspectratio]{gorseller/foto-dijital-ikiz.jpg}\\[-1mm]
 {\scriptsize\emph{The Social Dilemma (Sosyal İkilem, 2020) — "dijital ikiz" sahnesi (alıntı)}}
 \end{center}
 ```
@@ -253,11 +255,13 @@ Google gibi hizmetler, hesabınızla ilgili topladığı verileri tek bir **gös
 
 ## Telif Kendiliğinden Doğar
 
-Bir eser **meydana geldiği anda** telif koruması doğar. Türkiye'de **5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)** telif haklarını düzenler.
+::: {.callout-note}
+Bir eser **meydana geldiği anda** telif koruması doğar; bunun için hiçbir bildirim gerekmez.
+:::
 
-İnternet'te gördüğünüz bir yazının, fotoğrafın ya da videonun altında telif/lisans açıklaması **bulunmaması**, onun serbestçe kullanılabileceği anlamına gelmez.
+Türkiye'de telif hakları **1951 tarihli 5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)** ile düzenlenir.
 
-Bunun için **© işareti, telif bildirimi, lisans belirtme veya tescil zorunlu değildir.**
+İnternet'te gördüğünüz bir yazının, fotoğrafın ya da videonun altında telif/lisans açıklaması bulunmaması, onun serbestçe kullanılabileceği anlamına gelmez; **© işareti, telif bildirimi, lisans belirtme veya tescil zorunlu değildir.**
 
 ## Okuyucu Ne Yapabilir?
 

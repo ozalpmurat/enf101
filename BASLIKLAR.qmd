@@ -328,6 +328,7 @@ format:
 - Dijital Etik ve Sorumlu Davranış
   - Çevrimiçi nezaket (netiket)
   - Dijital etiğin ilkeleri
+- Doğru Bilinen Yanlışlar
 - Uygulama: Dijital Ayak İzinizi İnceleyin
 - Özet
 - Kendini Sınama Soruları

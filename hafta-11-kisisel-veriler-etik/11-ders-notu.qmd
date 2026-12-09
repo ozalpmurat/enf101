@@ -56,7 +56,7 @@ Bu hafta dört soruya cevap arıyoruz: **Bu veriler kimin?**, **Nasıl korunuyor
 ::: {.callout-warning}
 ## Özel nitelikli kişisel veri
 
-Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir ve daha sıkı korunur. Size veya başkasına ait olan bu tür bilgileri çevrimiçi ortamda paylaşırken çok daha dikkatli olmak gerekir.
+Sağlık, din, etnik köken, biyometrik veri, ceza mahkûmiyeti gibi bilgiler **özel nitelikli** kişisel veridir. Bu veriler niçin ayrı tutulur? Açıklanmaları kişinin **ayrımcılığa uğramasına ya da damgalanmasına** yol açabileceği için. Bu yüzden kanun, bu verilerin işlenmesini **kural olarak yasaklar**; yalnızca açık rıza veya kanunda öngörülen hâllerde izin verir ve hukuka aykırı işlenmelerini **olağan kişisel verilerden daha ağır** cezalandırır. Bu tür bilgileri — size ya da başkasına ait olsun — çevrimiçi ortamda paylaşırken çok daha dikkatli olmak gerekir.
 :::
 
 ![Biyometrik veriler (parmak izi, iris gibi) özel nitelikli kişisel veridir.](gorseller/gorsel-biyometrik.jpg){width=80%}
@@ -125,6 +125,8 @@ Veri sorumluları, Kurul'un belirlediği koşullarda **VERBİS**'e (Veri Sorumlu
 
 ![The Social Dilemma (Sosyal İkilem, 2020) filmindeki "dijital ikiz" sahnesi: toplanan izlerden oluşturulan profil (eğitim amacıyla alıntı).](gorseller/foto-dijital-ikiz.jpg){width=54%}
 
+Bu birleştirmenin gücünü, **2016 ABD başkanlık seçimi** çevresinde yaşananlar gösterdi: Trump kampanyasıyla çalışan **Cambridge Analytica** adlı şirket, on milyonlarca Facebook kullanıcısının verisini izinsiz toplayıp **kişilik profilleri** çıkardı ve seçmenlere yönelik **hedefli reklamlar** hazırladı. Olay 2018'de ortaya çıktı; kişisel verilerin siyasi amaçla kullanılmasının en çok konuşulan örneği oldu.
+
 ::: {tbl-colwidths="[16,36,48]"}
 | Tür | Kapsam | Örnekler |
 |:---|:---|:---|
@@ -178,7 +180,7 @@ Bir uygulama yüklediğinizde çeşitli izinler ister: konum, kamera, mikrofon, 
 
 # Telif Hakkı ve Lisanslar
 
-Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi koşullarla kullanabileceğini belirler. Türkiye'de telif hakları **5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)** ile korunur; FSEK, eser sahibinin **mali** ve **manevi** haklarını düzenler.
+Bir eser üretildiği anda **telif hakkı** doğar. Bu hak, eseri kimin hangi koşullarla kullanabileceğini belirler. Türkiye'de telif hakları **1951 tarihli 5846 sayılı Fikir ve Sanat Eserleri Kanunu (FSEK)** ile korunur; FSEK, eser sahibinin **mali** ve **manevi** haklarını düzenler.
 
 ## Telifin doğuşu ve kullanım sınırları
 
@@ -260,6 +262,18 @@ Teknolojiyi kullanmak bir **sorumluluk** getirir. Ekranın başında yalnız old
 
 ![Dijital ortamda yapılması ve yapılmaması gereken davranışlar.](gorseller/diagram-dijital-etik.png){width=92%}
 
+# Doğru Bilinen Yanlışlar
+
+Bu haftanın konularında sık karşılaşılan yanlış inanışlar ve gerçekleri:
+
+| Yanlış inanış | Gerçek |
+|:---|:---|
+| "Ücretsiz uygulamalar karşılıksızdır" | Bedelini **verilerinizle** ödeyebilirsiniz. |
+| "Paylaşımı silmek izimi siler" | Kopyalanmış olabilir. |
+| "Kaynak gösterirsem kullanabilirim" | Kaynak göstermek **kullanım hakkı vermez**. |
+| "Altında telif yoksa serbesttir" | Koruma **kendiliğinden** doğar. |
+| "Sıradan biriyim, verim önemsiz" | Veriler birleşince **sizi tanımlar**. |
+
 # Uygulama: Dijital Ayak İzinizi İnceleyin
 
 1. **Arama motorunda kendinizi arayın.** Kendi adınızı arama motorunda aratın; çıkan sonuçları inceleyin — hangi bilgiler görünüyor, beklediğiniz gibi mi?
@@ -297,6 +311,7 @@ Bu uygulama notla değerlendirilmez; amacı, dijital ayak iziniz ve gizlilik aya
 - **Telif Hakları Genel Müdürlüğü** — telif hakkı bilgilendirmesi ve mevzuat. (telifhaklari.ktb.gov.tr)
 - **Creative Commons** — lisans türleri ve arama araçları. (creativecommons.org)
 - **BTK** — İnternet'in bilinçli ve güvenli kullanımına ilişkin yayınlar. (btk.gov.tr)
+- **Birleşik Krallık Bilgi Komiserliği (ICO)** — Cambridge Analytica soruşturması; kişisel verilerin siyasi reklamcılıkta kullanımı. (ico.org.uk)
 - **W3C Erişilebilirlik Girişimi** — erişilebilirlik ilkeleri. (w3.org/WAI)
 
 **Görsel kaynakları**
