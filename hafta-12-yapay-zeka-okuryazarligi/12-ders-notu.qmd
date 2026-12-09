@@ -37,6 +37,12 @@ Yapay zekâ, **genellikle desen bulan** bir sistemdir. Bu, onu çok güçlü ama
 
 Önemli bir ayrım: **bugünkü yapay zekâ sistemleri bilinçli değildir**. Düşünmez, anlamaz, niyet taşımaz. Yaptığı şey, elindeki **verilerdeki desenleri** bulup bu desenlere göre çıktı üretmektir.
 
+::: {.callout-note}
+## Bilinç nedir?
+
+Kişinin kendi varlığının ve deneyimlerinin farkında olması. Bir program bilgiyi **işler**; onu **yaşamaz**.
+:::
+
 ![Yapay zekâ: ne yapabilir, ne yapamaz](gorseller/diagram-yz-sinir.png){width=86%}
 
 ::: {.callout-tip}

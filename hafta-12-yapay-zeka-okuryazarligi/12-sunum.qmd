@@ -33,6 +33,8 @@ Yapay zekâ **genellikle desen bulan** bir sistemdir; bu onu hem çok güçlü h
 
 **Önemli:** Bugünkü sistemler bilinçli değildir. Düşünmez, anlamaz, niyet taşımaz.
 
+**Bilinç nedir?** Kişinin kendi varlığının ve deneyimlerinin farkında olması. Bir program bilgiyi işler; onu yaşamaz.
+
 ## Ne Yapabilir, Ne Yapamaz
 
 ![](gorseller/diagram-yz-sinir.png){width=86%}
