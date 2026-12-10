@@ -88,7 +88,7 @@ Her derin öğrenme bir makine öğrenmesidir; her makine öğrenmesi bir yapay 
 
 ![](gorseller/diagram-yz-tarihce.png){width=96%}
 
-Üç alan farklı zamanlarda doğdu; üretici yapay zekâ (2022) bu temelin üzerinde yükselen yeni bir dönem.
+Üç alan farklı zamanlarda doğdu; üretici yapay zekâ bu temelin üzerinde yükselen yeni bir dönem.
 
 ## Algoritma Nedir?
 
