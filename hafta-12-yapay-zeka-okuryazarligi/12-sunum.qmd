@@ -126,7 +126,7 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
 ![](gorseller/diagram-yz-sinir-agi.png){width=86%}
 
-Derin öğrenmede model, **katmanlar** hâlinde düzenlenmiş bir yapay sinir ağıdır; girdi katmanlardan geçip bir okumaya dönüşür — örnekte *mavi-siyah* ya da *beyaz-sarı*.
+Derin öğrenmede model, **katmanlar** hâlinde düzenlenmiş bir yapay sinir ağıdır; girdi katmanlardan geçip bir çıkarıma dönüşür.
 
 ## GPU Bağlantısı
 
