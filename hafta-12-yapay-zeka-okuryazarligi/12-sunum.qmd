@@ -213,10 +213,10 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgını
 
 ## Tartışılan Konular
 
-- **Önyargı:** Ayrımcılığı öğrenip yansıtır mı?
+- **Önyargı:** Model, eğitildiği verideki ayrımcılığı öğrenip yansıtır mı?
 - **Gizlilik:** Kullanıcı verisi nasıl kullanılıyor?
 - **Sorumluluk:** Hata yaptığında sorumlu kim?
-- **Şeffaflık:** Karar açıklanabiliyor mu?
+- **Şeffaflık:** Çoğu model bir **"kara kutu"**dur. Kararın nasıl alındığı açıklanabiliyor mu?
 - **Emek ve telif:** Üretilen içerik kimin?
 - **İş hayatı:** Hangi beceriler değer kazanacak?
 

@@ -246,7 +246,7 @@ Yapay zekâ kullanımı bazı soruları gündeme getirir:
 - **Önyargı:** Model, eğitildiği verideki ayrımcılığı öğrenip yansıtır mı?
 - **Gizlilik:** Eğitim verisinde kişisel bilgiler var mı? Kullanıcı verisi nasıl kullanılıyor?
 - **Sorumluluk:** Yapay zekâ bir hata yaptığında sorumlu kim — kullanıcı mı, geliştirici mi?
-- **Şeffaflık:** Kararın nasıl alındığı açıklanabiliyor mu?
+- **Şeffaflık:** Çoğu model bir **"kara kutu"**dur. Kararın nasıl alındığı açıklanabiliyor mu?
 - **Emek ve telif:** Modeller, telifli eserlerle eğitildiyse üretilen içerik kimin?
 - **İş hayatı:** Hangi işler dönüşecek, hangi beceriler değer kazanacak?
 
