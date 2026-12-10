@@ -62,6 +62,8 @@ Bu benzetme, ne zaman güveneceğinizi gösterir.
 | Sağlık | Görüntüden tarama |
 | Metin üretimi | Sohbet, özetleme |
 
+Bunların çoğunu her gün farkında olmadan kullanıyorsunuz: arama motorunuz, e-posta hesabınız, klavye önerileriniz de **büyük ölçüde** yapay zekâ içerir. Bunu **fark etmek** ilişkinizi iyileştirir.
+
 ## Somut Yapay Zekâ Örnekleri
 
 ![](gorseller/foto-akilli-hoparlor.jpg){width=26%} ![](gorseller/foto-robot.jpg){width=32%}
@@ -69,12 +71,6 @@ Bu benzetme, ne zaman güveneceğinizi gösterir.
 Sesli asistanlar ve insansı robotlar: yapay zekâyı somutlaştıran iki örnek
 
 <!-- YER TUTUCU (ekran-sesli-asistan.png): Bir sesli asistanın sesli komutu yazıya çevirdiği anı gösteren ekran görüntüsü. Kullanıcı ekleyecek. -->
-
-## Siz de Kullanıyorsunuz
-
-Arama motorunuz, e-posta hesabınız, klavye önerileriniz — **büyük ölçüde** yapay zekâ içerir.
-
-Bunu **fark etmek**, teknolojiyle ilişkinizi iyileştirebilir.
 
 # Nasıl Öğrenir?
 

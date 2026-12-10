@@ -70,6 +70,12 @@ Yapay zekâ çoğu zaman adı geçmeden karşımıza çıkar:
 | **Metin üretimi** | Sohbet asistanları, özetleme | Dil modelleri |
 :::
 
+::: {.callout-note}
+## Görünmez ama her yerde
+
+Bu ders boyunca kullandığınız pek çok araç — arama motorunuz, e-posta hesabınız, klavye önerileriniz — yapay zekâ içerir. Bunu fark etmek, teknolojiyle ilişkinizi iyileştirebilir.
+:::
+
 ```{=latex}
 \begin{figure}[H]
 \centering
@@ -89,12 +95,6 @@ Yapay zekâ çoğu zaman adı geçmeden karşımıza çıkar:
 ```
 
 <!-- YER TUTUCU (ekran-sesli-asistan.png): Bir sesli asistanın sesli komutu yazıya çevirdiği anı gösteren ekran görüntüsü; hangi sistem olduğu altyazıda belirtilecek. Kullanıcı ekleyecek. -->
-
-::: {.callout-note}
-## Görünmez ama her yerde
-
-Bu ders boyunca kullandığınız pek çok araç — arama motorunuz, e-posta hesabınız, klavye önerileriniz — yapay zekâ içerir. Bunu fark etmek, teknolojiyle ilişkinizi iyileştirebilir.
-:::
 
 # Yapay Zekâ Nasıl Öğrenir?
 
