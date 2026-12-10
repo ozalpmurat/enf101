@@ -148,10 +148,10 @@ Model eğitimi donanımı: bir grafik işlemci (GPU) ve bir veri merkezi
 
 Yalnızca yapay zekâ için tasarlanmış **özel işlemciler** de kullanılır:
 
-- **TPU** — tensor işlem birimi (*Tensor Processing Unit*)
-- **NPU** — sinir ağı işlemcisi (*Neural Processing Unit*)
+- **TPU** — tensor işlem birimi (*Tensor Processing Unit*): **veri merkezlerinde**, büyük modeller için
+- **NPU** — sinir ağı işlemcisi (*Neural Processing Unit*): **cihazlarda** (telefon, dizüstü), yerel yapay zekâ için
 
-Bugün yine de eğitimin temeli **GPU**'dur.
+Neden? Aynı işi daha **hızlı** ve daha **az enerjiyle** yaparlar. Bugün yine de eğitimin temeli **GPU**'dur.
 
 ## Büyük Veri
 
