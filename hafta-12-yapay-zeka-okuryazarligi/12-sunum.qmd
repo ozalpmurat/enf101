@@ -10,9 +10,11 @@ format: beamer
 ## Öğrenme Çıktıları
 
 - Yapay zekânın ne olduğunu açıklar.
+- Dar ve genel yapay zekâyı ayırt eder.
 - Günlük kullanım alanlarını örneklendirir.
 - Algoritmanın öğelerini (sıra, karar, tekrar) ve akış diyagramını açıklar.
 - Nasıl öğrendiğini kavramsal düzeyde açıklar.
+- Denetimli, denetimsiz ve pekiştirmeli öğrenmeyi ayırt eder.
 - Büyük veri ile ilişkisini açıklar.
 - Sınırlarını ve yanılgılarını tanır.
 - Etik soruları tartışır.
@@ -46,6 +48,13 @@ Yapay zekâ **genellikle desen bulan** bir sistemdir; bu onu hem çok güçlü h
 **"Çok okuyup çok konuşan ama hiçbir şeyi gerçekten anlamayan asistan."**
 
 Bu benzetme, ne zaman güveneceğinizi gösterir.
+
+## Dar Yapay Zekâ ve Genel Yapay Zekâ
+
+- **Dar yapay zekâ:** tek bir işte iyi (çeviri, öneri, görüntü tanıma). **Bugün kullandığımız tüm sistemler böyledir.**
+- **Genel yapay zekâ (AGI):** insan gibi her konuda, genel amaçlı düşünebilen yapay zekâ — **henüz yoktur.**
+
+Bugünkü sistemler ne kadar etkileyici olursa olsun, hepsi **dar**dır.
 
 # Günlük Hayatta
 
@@ -122,6 +131,14 @@ Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**. 
 
 Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
+## Üç Öğrenme Yaklaşımı
+
+- **Denetimli öğrenme:** veriler **etiketli**dir (her örneğin doğru cevabı verilir)
+- **Denetimsiz öğrenme:** **etiketsiz** veride benzerlik ve gruplar bulunur
+- **Pekiştirmeli öğrenme:** deneme-yanılma; doğru davranış **ödülle** pekiştirilir
+
+Bu dersteki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmedir.
+
 ## Yapay Sinir Ağı: Katmanlar
 
 ![](gorseller/diagram-yz-sinir-agi.png){width=86%}
@@ -152,6 +169,15 @@ Yalnızca yapay zekâ için tasarlanmış **özel işlemciler** de kullanılır:
 - **NPU** — sinir ağı işlemcisi (*Neural Processing Unit*): **cihazlarda** (telefon, dizüstü), yerel yapay zekâ için
 
 Neden? Aynı işi daha **hızlı** ve daha **az enerjiyle** yaparlar. Bugün yine de eğitimin temeli **GPU**'dur.
+
+## Eğitim ve Çıkarım
+
+Yapay zekânın iki aşaması vardır:
+
+- **Eğitim:** model çok veriyle hazırlanır — **ağır**; genellikle **veri merkezlerinde** yapılır.
+- **Çıkarım:** eğitilmiş model yeni bir girdiye cevap verir — **hafif**; **cihazda** da çalışabilir.
+
+Bu yüzden büyük modeller veri merkezlerinde eğitilir; telefonunuzdaki model ise çıkarımı cihazda yapar.
 
 ## Büyük Veri
 

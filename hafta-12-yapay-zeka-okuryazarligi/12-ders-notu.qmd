@@ -24,9 +24,11 @@ Yapay zekâ, **genellikle desen bulan** bir sistemdir. Bu, onu çok güçlü ama
 # Bu Haftanın Öğrenme Çıktıları
 
 - Yapay zekânın ne olduğunu ve ne olmadığını açıklar.
+- Dar ve genel yapay zekâyı ayırt eder.
 - Günlük hayatta yapay zekânın hangi alanlarda kullanıldığını örneklendirir.
 - Algoritmanın üç temel öğesini (sıra, karar, tekrar) ve akış diyagramını açıklar.
 - Yapay zekânın veriyle nasıl öğrendiğini kavramsal düzeyde açıklar.
+- Denetimli, denetimsiz ve pekiştirmeli öğrenmeyi ayırt eder.
 - Büyük veri kavramının yapay zekâ ile ilişkisini açıklar.
 - Yapay zekânın sınırlarını ve yanılgılarını tanır.
 - Yapay zekâ ile ilgili etik soruları tartışır.
@@ -52,6 +54,10 @@ Yapay zekâyı "her şeyi bilen bir uzman" gibi değil, **çok okuyup çok konu�
 
 Bu benzetme, yapay zekâyı ne zaman kullanacağınızı ve ne zaman şüpheleneceğinizi gösterir.
 :::
+
+## Dar yapay zekâ ve genel yapay zekâ
+
+Bugün kullanılan bütün yapay zekâ sistemleri **dar yapay zekâ**dır: tek bir alanda (çeviri, öneri, görüntü tanıma) iyi çalışırlar. İnsan gibi her konuda, genel amaçlı düşünebilen **genel yapay zekâ (AGI, Artificial General Intelligence)** ise henüz yoktur; bir araştırma hedefidir. Bu ayrım, "yapay zekâ" derken neyi kastettiğimizi netleştirir.
 
 # Günlük Hayatta Yapay Zekâ
 
@@ -154,6 +160,16 @@ Süreç üç adımda özetlenebilir:
 
 Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabilir.
 
+## Makine öğrenmesi türleri
+
+Makine öğrenmesinin başlıca üç yaklaşımı vardır:
+
+- **Denetimli öğrenme:** Her örneğin doğru cevabı (etiketi) verilir; model bu örneklerden öğrenir.
+- **Denetimsiz öğrenme:** Etiket olmadan, verideki benzerlikler ve gruplar bulunur.
+- **Pekiştirmeli öğrenme:** Model, deneme-yanılma yoluyla ve aldığı ödüllere göre öğrenir.
+
+Yukarıdaki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmeyi anlatır; ancak her öğrenme etiketli örnek gerektirmez.
+
 ## Derin öğrenme ve GPU bağlantısı
 
 Çok sayıda katmandan oluşan **derin öğrenme** modelleri, örneklerden daha karmaşık desenleri çıkarır; eğitimleri ise çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU, Graphics Processing Unit)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı sayesinde GPU, paralel işlenebilen hesaplarda CPU'ya göre çok daha hızlıdır. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur.
@@ -177,6 +193,10 @@ Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabil
 ```
 
 Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur. GPU'nun yanında, yalnızca yapay zekâ için tasarlanmış **TPU** (tensor işlem birimi, Tensor Processing Unit) ve **NPU** (sinir ağı işlemcisi, Neural Processing Unit) gibi özel işlemciler de kullanılır. Bunlar, yapay zekâya özgü işleri daha hızlı ve daha az enerjiyle yapmak için tasarlanmıştır: TPU'lar genellikle **veri merkezlerinde** büyük modeller için, NPU'lar ise **cihazlarda** (telefon, dizüstü) yerel yapay zekâ için kullanılır.
+
+## Eğitim ve çıkarım
+
+Yapay zekânın iki aşaması vardır. **Eğitim**, modelin büyük veriyle hazırlandığı **ağır** aşamadır; genellikle veri merkezlerinde yapılır. **Çıkarım**, eğitilmiş modelin yeni bir girdiye cevap verdiği **hafif** aşamadır; cihaz üzerinde de çalışabilir. Bu yüzden büyük modeller veri merkezlerinde eğitilirken, telefonunuzdaki küçük modeller çıkarımı cihazda yapabilir.
 
 ## Büyük veri
 

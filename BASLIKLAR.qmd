@@ -339,11 +339,14 @@ format:
 - Giriş
 - Bu Haftanın Öğrenme Çıktıları
 - Yapay Zekâ Nedir?
+  - Dar yapay zekâ ve genel yapay zekâ
 - Günlük Hayatta Yapay Zekâ
 - Yapay Zekâ Nasıl Öğrenir?
   - Algoritma: adım adım tanımlamak
   - Kuralları yazmak yerine örneklerden öğrenmek
+  - Makine öğrenmesi türleri
   - Derin öğrenme ve GPU bağlantısı
+  - Eğitim ve çıkarım
   - Büyük veri
 - Yapay Zekânın Sınırları
   - Yanılgı (halüsinasyon)
