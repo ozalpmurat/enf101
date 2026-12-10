@@ -202,7 +202,7 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgını
 ::: {tbl-colwidths="[28,72]"}
 | Sınır | Ne demek |
 |:---|:---|
-| Önyargı | Eğitildiği verideki önyargıları yansıtır |
+| Önyargı | Eğitim verisindeki önyargıları öğrenip yansıtır |
 | Güncellik | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir); internet/araç erişimi bu sınırı kısmen aşabilir |
 | Bağlam | Sizin durumunuzu, amacınızı bilmez |
 | Kaynak gösterme | Verdiği kaynaklar uydurma olabilir |

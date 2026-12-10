@@ -226,11 +226,17 @@ Model, **doğruyu aramaz**; bir sonraki kelimeyi tahmin eder. Yanılgının **ba
 ::: {tbl-colwidths="[26,74]"}
 | Sınır | Ne demek |
 |:---|:---|
-| **Önyargı** | Eğitildiği verideki önyargıları yansıtır |
+| **Önyargı** | Eğitim verisindeki önyargıları öğrenip yansıtır |
 | **Güncellik** | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir); internet/araç erişimi olan sistemler bu sınırı kısmen aşabilir |
 | **Bağlam** | Sizin durumunuzu, amacınızı bilmez |
 | **Kaynak gösterme** | Verdiği kaynaklar uydurma olabilir |
 | **Matematik ve mantık** | Uzun işlemlerde hata yapabilir |
+:::
+
+::: {.callout-note}
+## Önyargı nereden gelir?
+
+Model önyargıyı kendi başına uydurmaz; **eğitim verisinden devralır**: veri taraflıysa, model de taraflı sonuç üretir. Örneğin, geçmişte belirli bir grubu kayıran işe alım kararlarıyla eğitilen bir model, o grubu kayırmayı öğrenir.
 :::
 
 ## Etik sorular
