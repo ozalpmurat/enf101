@@ -1,8 +1,9 @@
-# 12. hafta: yapay sinir ağı — girdi, gizli katmanlar, çıktı okuması.
+# 12. hafta: yapay sinir ağı — girdi katmanı, gizli katmanlar, çıktı okuması.
 # Basit katman şeması; ağırlık, geri yayılım, aktivasyon gibi iç ayrıntılara
-# girmez (AGENTS.md §9). Girdi bir görüntüdür ama etiket, girdinin görüntü,
-# metin, ses gibi farklı veri türleri olabileceğini belirtir. Çıktıda iki olası
-# okuma (mavi-siyah / beyaz-sarı) gösterilir — aynı verinin iki farklı okunuşu.
+# girmez (AGENTS.md §9). Girdi katmanına soldan bir görüntü beslenir; "Girdi"
+# etiketi, verinin görüntü, metin, ses gibi farklı türlerden olabileceğini
+# belirtir. Çıktıda iki olası okuma (mavi-siyah / beyaz-sarı) gösterilir — aynı
+# verinin iki farklı okunuşu.
 #
 # Kullanım:
 #   python3 diyagram_betikleri/diagram-yz-sinir-agi.py            # PNG üretir
@@ -39,11 +40,11 @@ R = 0.32
 YMERKEZ = 4.5
 ADIM = 0.95
 
-IMG_H = 3.6
-IMG_XMERKEZ = 3.1
+IMG_H = 3.4
+IMG_XMERKEZ = 2.5
 
-# (x, düğüm sayısı, renk)
-KATMANLAR = [(7.4, 4, LAC), (11.0, 4, LAC), (14.4, 2, MAVI)]
+# (x, düğüm sayısı, renk): girdi katmanı 3, iki gizli katman 4, çıktı 2
+KATMANLAR = [(5.2, 3, LAC), (8.0, 4, LAC), (11.2, 4, LAC), (14.4, 2, MAVI)]
 # çıktı düğümlerinin yanındaki okumalar (üstten alta)
 CIKTI_ETIKET = ["mavi-siyah", "beyaz-sarı"]
 # alt etiketler (çok satırlı olabilir)
@@ -88,19 +89,17 @@ def kur():
 
     konum = [dugumler(x, k) for x, k, _ in KATMANLAR]
 
-    # görsel (girdi) ile ilk gizli katman arasındaki bağlantılar
-    kaynak = [(ix1, YMERKEZ + 0.9), (ix1, YMERKEZ), (ix1, YMERKEZ - 0.9)]
-    for (xa, ya) in kaynak:
-        for (xb, yb) in konum[0]:
-            ax.plot([xa, xb], [ya, yb], color=BAG, lw=0.8, zorder=1)
+    # görüntüden girdi katmanındaki düğümlere besleme (yatay kısa çizgiler)
+    for (gbx, gby) in konum[0]:
+        ax.plot([ix1, gbx], [gby, gby], color=BAG, lw=0.8, zorder=1)
 
-    # gizli katmanlar arası ve çıktıya bağlantılar
+    # komşu katmanlar arası bağlantılar
     for a, b in zip(konum, konum[1:]):
         for (xa, ya) in a:
             for (xb, yb) in b:
                 ax.plot([xa, xb], [ya, yb], color=BAG, lw=0.8, zorder=1)
 
-    # görsel
+    # görsel (girdi)
     ax.imshow(img, extent=[ix0, ix1, iy0, iy1], aspect="auto", zorder=3)
     ax.add_patch(Rectangle((ix0, iy0), img_w, IMG_H, fill=False,
                            edgecolor=BAG, linewidth=1.2, zorder=4))
@@ -114,7 +113,7 @@ def kur():
     # alt etiketler
     ax.text(IMG_XMERKEZ, ALT_Y, GIRDI_ETIKET, ha="center", va="center",
             fontsize=ETIKET_FS, color=GRI, linespacing=1.35)
-    ax.text((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, ALT_Y, GIZLI_ETIKET,
+    ax.text((KATMANLAR[1][0] + KATMANLAR[2][0]) / 2, ALT_Y, GIZLI_ETIKET,
             ha="center", va="center", fontsize=ETIKET_FS, color=GRI)
 
     # çıktı düğümlerinin yanındaki okumalar
@@ -132,7 +131,7 @@ def kontrol(fig, ax, konum, ix0, ix1):
         sorun += 1
     # alt etiketler: taşma ve çakışma
     altlar = [(IMG_XMERKEZ, GIRDI_ETIKET),
-              ((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, GIZLI_ETIKET)]
+              ((KATMANLAR[1][0] + KATMANLAR[2][0]) / 2, GIZLI_ETIKET)]
     aralik = []
     for x, ad in altlar:
         g = genislik(fig, ax, ad, ETIKET_FS)
