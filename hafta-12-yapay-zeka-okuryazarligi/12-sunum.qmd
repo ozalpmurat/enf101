@@ -99,7 +99,7 @@ Bir işi bilgisayara yaptırmanın yolu, onu **adım adım** tanımlamaktır. Bu
 ## Algoritmanın Üç Öğesi
 
 - **Sıra:** adımlar bir düzeni izler
-- **Karar:** bir koşul akışı ikiye böler
+- **Karar:** koşula bağlı bir kavşak oluşturur
 - **Tekrar:** bir adım önceki bir adıma dönebilir
 
 Bu kurallar **programlama dilleri**yle yazılır; yapay zekâ alanında en yaygın kullanılan **programlama dili Python**'dur.
