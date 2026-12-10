@@ -199,6 +199,7 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgını
 
 ## Diğer Sınırlar
 
+::: {tbl-colwidths="[28,72]"}
 | Sınır | Ne demek |
 |:---|:---|
 | Önyargı | Eğitildiği verideki önyargıları yansıtır |
@@ -206,6 +207,7 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgını
 | Bağlam | Sizin durumunuzu, amacınızı bilmez |
 | Kaynak gösterme | Verdiği kaynaklar uydurma olabilir |
 | Matematik ve mantık | Uzun işlemlerde hata yapabilir |
+:::
 
 # Etik Sorular
 
