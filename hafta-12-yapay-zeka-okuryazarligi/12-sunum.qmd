@@ -122,6 +122,12 @@ Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**. 
 
 Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
+## Yapay Sinir Ağı: Katmanlar
+
+![](gorseller/diagram-yz-sinir-agi.png){width=86%}
+
+Derin öğrenmede model, **katmanlar** hâlinde düzenlenmiş bir yapay sinir ağıdır; veri, girdiden çıktıya doğru katmanlardan geçer.
+
 ## GPU Bağlantısı
 
 2\. haftada gördük: GPU "binlerce basit işi aynı anda yapar".
