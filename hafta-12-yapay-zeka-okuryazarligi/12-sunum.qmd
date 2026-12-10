@@ -62,7 +62,7 @@ Bu benzetme, ne zaman güveneceğinizi gösterir.
 | Sağlık | Görüntüden tarama |
 | Metin üretimi | Sohbet, özetleme |
 
-Bunların çoğunu her gün farkında olmadan kullanıyorsunuz: arama motorunuz, e-posta hesabınız, klavye önerileriniz de **büyük ölçüde** yapay zekâ içerir. Bunu **fark etmek** ilişkinizi iyileştirir.
+Bunların çoğunu her gün farkında olmadan kullanıyorsunuz: arama motorunuz, e-posta hesabınız, klavye önerileriniz de **büyük ölçüde** yapay zekâ içerir.
 
 ## Somut Yapay Zekâ Örnekleri
 
