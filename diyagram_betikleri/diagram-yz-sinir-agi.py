@@ -1,6 +1,7 @@
-# 12. hafta: yapay sinir ağı — görüntü girdisi, gizli katmanlar, çıktı okuması.
+# 12. hafta: yapay sinir ağı — girdi, gizli katmanlar, çıktı okuması.
 # Basit katman şeması; ağırlık, geri yayılım, aktivasyon gibi iç ayrıntılara
-# girmez (AGENTS.md §9). Girdiye bir görüntü (elbise) konur; çıktıda iki olası
+# girmez (AGENTS.md §9). Girdi bir görüntüdür ama etiket, girdinin görüntü,
+# metin, ses gibi farklı veri türleri olabileceğini belirtir. Çıktıda iki olası
 # okuma (mavi-siyah / beyaz-sarı) gösterilir — aynı verinin iki farklı okunuşu.
 #
 # Kullanım:
@@ -39,14 +40,18 @@ YMERKEZ = 4.5
 ADIM = 0.95
 
 IMG_H = 3.6
-IMG_XMERKEZ = 2.4
+IMG_XMERKEZ = 3.1
 
 # (x, düğüm sayısı, renk)
-KATMANLAR = [(6.9, 4, LAC), (10.6, 4, LAC), (14.1, 2, MAVI)]
+KATMANLAR = [(7.4, 4, LAC), (11.0, 4, LAC), (14.4, 2, MAVI)]
 # çıktı düğümlerinin yanındaki okumalar (üstten alta)
 CIKTI_ETIKET = ["mavi-siyah", "beyaz-sarı"]
+# alt etiketler (çok satırlı olabilir)
+GIRDI_ETIKET = "Girdi\n(görüntü, metin,\nses, vb.)"
+GIZLI_ETIKET = "Gizli katmanlar"
 ETIKET_FS = 12
 CIKTI_FS = 12
+ALT_Y = 1.15
 
 
 def dugumler(x, k):
@@ -61,6 +66,10 @@ def metin_olc(fig, ax, metin, fs, bold=False):
     (x1, _), (x2, _) = inv.transform([(bb.x0, bb.y0), (bb.x1, bb.y1)])
     t.remove()
     return x2 - x1
+
+
+def genislik(fig, ax, cok_satir, fs, bold=False):
+    return max(metin_olc(fig, ax, s, fs, bold) for s in cok_satir.split("\n"))
 
 
 def kur():
@@ -103,9 +112,9 @@ def kur():
                                  linewidth=1.2, zorder=3))
 
     # alt etiketler
-    ax.text(IMG_XMERKEZ, 1.5, "Girdi\n(görüntü)", ha="center", va="center",
-            fontsize=ETIKET_FS, color=GRI)
-    ax.text((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, 1.5, "Gizli katmanlar",
+    ax.text(IMG_XMERKEZ, ALT_Y, GIRDI_ETIKET, ha="center", va="center",
+            fontsize=ETIKET_FS, color=GRI, linespacing=1.35)
+    ax.text((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, ALT_Y, GIZLI_ETIKET,
             ha="center", va="center", fontsize=ETIKET_FS, color=GRI)
 
     # çıktı düğümlerinin yanındaki okumalar
@@ -113,41 +122,43 @@ def kur():
         ax.text(dx + 0.75, dy, ad, ha="left", va="center",
                 fontsize=CIKTI_FS, color=LAC, fontweight="bold", zorder=5)
 
-    return fig, ax, konum, ix0, ix1, iy0, iy1
+    return fig, ax, konum, ix0, ix1
 
 
-def kontrol(fig, ax, konum, ix0, ix1, iy0, iy1):
+def kontrol(fig, ax, konum, ix0, ix1):
     sorun = 0
-    # görsel kutu içinde mi
     if ix0 < 0.2 or ix1 > KATMANLAR[0][0] - 0.8:
         print(f"GÖRSEL TAŞIYOR: [{ix0:.2f},{ix1:.2f}]")
         sorun += 1
-    # alt etiketler
-    altlar = [(IMG_XMERKEZ, "Girdi (görüntü)"),
-              ((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, "Gizli katmanlar")]
+    # alt etiketler: taşma ve çakışma
+    altlar = [(IMG_XMERKEZ, GIRDI_ETIKET),
+              ((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, GIZLI_ETIKET)]
     aralik = []
     for x, ad in altlar:
-        g = metin_olc(fig, ax, ad, ETIKET_FS)
-        aralik.append((x, x - g / 2, x + g / 2, ad))
+        g = genislik(fig, ax, ad, ETIKET_FS)
+        sol, sag = x - g / 2, x + g / 2
+        if sol < 0.2 or sag > G - 0.2:
+            print(f"ALT ETİKET TAŞIYOR: {ad!r} [{sol:.2f},{sag:.2f}]")
+            sorun += 1
+        aralik.append((sol, sag, ad))
     aralik.sort()
-    for (x1, _, s1, a1), (x2, l2, _, a2) in zip(aralik, aralik[1:]):
+    for (_, s1, a1), (l2, _, a2) in zip(aralik, aralik[1:]):
         if l2 < s1 + 0.2:
-            print(f"ÇAKIŞIYOR: «{a1}» ile «{a2}»")
+            print(f"ÇAKIŞIYOR: {a1!r} ile {a2!r}")
             sorun += 1
     # çıktı okumaları sağ kenarı aşıyor mu
     for ad in CIKTI_ETIKET:
         g = metin_olc(fig, ax, ad, CIKTI_FS, True)
-        sag = konum[-1][0][0] + 0.75 + g
-        if sag > G - 0.2:
-            print(f"ÇIKTI ETİKETİ TAŞIYOR: «{ad}» sag={sag:.2f}")
+        if konum[-1][0][0] + 0.75 + g > G - 0.2:
+            print(f"ÇIKTI ETİKETİ TAŞIYOR: {ad!r}")
             sorun += 1
     print("kontrol: " + ("SORUN VAR" if sorun else "temiz"))
     return sorun
 
 
-fig, ax, konum, ix0, ix1, iy0, iy1 = kur()
+fig, ax, konum, ix0, ix1 = kur()
 if "--kontrol" in sys.argv:
-    raise SystemExit(1 if kontrol(fig, ax, konum, ix0, ix1, iy0, iy1) else 0)
+    raise SystemExit(1 if kontrol(fig, ax, konum, ix0, ix1) else 0)
 
 cikti = HEDEF / "diagram-yz-sinir-agi.png"
 fig.savefig(cikti, dpi=200, facecolor="white")
