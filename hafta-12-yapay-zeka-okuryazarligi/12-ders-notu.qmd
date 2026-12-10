@@ -176,7 +176,7 @@ Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabil
 \end{figure}
 ```
 
-Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur. GPU'nun yanında, yalnızca yapay zekâ için tasarlanmış **TPU** (tensor işlem birimi, Tensor Processing Unit) ve **NPU** (sinir ağı işlemcisi, Neural Processing Unit) gibi özel işlemciler de kullanılır.
+Büyük modellerin eğitimi tek bir bilgisayarda yapılmaz: binlerce GPU'nun bir arada çalıştığı **veri merkezlerinde**, haftalarca bazen aylarca süren bir işlemle gerçekleştirilir. 2. haftada gördüğümüz **süper bilgisayarların** çoğu da tam bu iş için kurulmuştur. GPU'nun yanında, yalnızca yapay zekâ için tasarlanmış **TPU** (tensor işlem birimi, Tensor Processing Unit) ve **NPU** (sinir ağı işlemcisi, Neural Processing Unit) gibi özel işlemciler de kullanılır. Bunlar, yapay zekâya özgü işleri daha hızlı ve daha az enerjiyle yapmak için tasarlanmıştır: TPU'lar genellikle **veri merkezlerinde** büyük modeller için, NPU'lar ise **cihazlarda** (telefon, dizüstü) yerel yapay zekâ için kullanılır.
 
 ## Büyük veri
 
