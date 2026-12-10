@@ -1,6 +1,7 @@
-# 12. hafta: yapay sinir ağı — girdi katmanı, gizli katmanlar, çıktı katmanı.
+# 12. hafta: yapay sinir ağı — görüntü girdisi, gizli katmanlar, çıktı okuması.
 # Basit katman şeması; ağırlık, geri yayılım, aktivasyon gibi iç ayrıntılara
-# girmez (AGENTS.md §9). Amaç, "çok katmanlı yapay sinir ağı" terimini görselleştirmek.
+# girmez (AGENTS.md §9). Girdiye bir görüntü (elbise) konur; çıktıda iki olası
+# okuma (mavi-siyah / beyaz-sarı) gösterilir — aynı verinin iki farklı okunuşu.
 #
 # Kullanım:
 #   python3 diyagram_betikleri/diagram-yz-sinir-agi.py            # PNG üretir
@@ -17,11 +18,13 @@ from pathlib import Path
 import matplotlib
 
 matplotlib.use("Agg")
+import matplotlib.image as mpimg
 import matplotlib.pyplot as plt
-from matplotlib.patches import Circle
+from matplotlib.patches import Circle, Rectangle
 
 KOK = Path(__file__).resolve().parent.parent
 HEDEF = KOK / "hafta-12-yapay-zeka-okuryazarligi" / "gorseller"
+GORSEL = HEDEF / "foto-elbise.png"
 
 LAC = "#1F3864"
 MAVI = "#2E74B5"
@@ -35,23 +38,23 @@ R = 0.32
 YMERKEZ = 4.5
 ADIM = 0.95
 
+IMG_H = 3.6
+IMG_XMERKEZ = 2.4
+
 # (x, düğüm sayısı, renk)
-KATMANLAR = [(2.6, 3, LAC), (6.9, 4, LAC), (11.2, 4, LAC), (15.5, 2, MAVI)]
-# (x, etiket, hizalama)
-ETIKETLER = [
-    (2.6, "Girdi\n(veri)", "center"),
-    (9.05, "Gizli katmanlar", "center"),
-    (15.5, "Çıktı\n(tahmin)", "center"),
-]
+KATMANLAR = [(6.9, 4, LAC), (10.6, 4, LAC), (14.1, 2, MAVI)]
+# çıktı düğümlerinin yanındaki okumalar (üstten alta)
+CIKTI_ETIKET = ["mavi-siyah", "beyaz-sarı"]
 ETIKET_FS = 12
+CIKTI_FS = 12
 
 
 def dugumler(x, k):
     return [(x, YMERKEZ + ADIM * (k - 1) / 2 - i * ADIM) for i in range(k)]
 
 
-def metin_olc(fig, ax, metin, fs):
-    t = ax.text(0, 0, metin, fontsize=fs)
+def metin_olc(fig, ax, metin, fs, bold=False):
+    t = ax.text(0, 0, metin, fontsize=fs, fontweight="bold" if bold else "normal")
     fig.canvas.draw()
     bb = t.get_window_extent(renderer=fig.canvas.get_renderer())
     inv = ax.transData.inverted()
@@ -67,13 +70,31 @@ def kur():
     ax.set_ylim(0, Y)
     ax.axis("off")
 
+    img = mpimg.imread(str(GORSEL))
+    img_w = IMG_H * img.shape[1] / img.shape[0]
+    ix0 = IMG_XMERKEZ - img_w / 2
+    ix1 = IMG_XMERKEZ + img_w / 2
+    iy0 = YMERKEZ - IMG_H / 2
+    iy1 = YMERKEZ + IMG_H / 2
+
     konum = [dugumler(x, k) for x, k, _ in KATMANLAR]
 
-    # bağlantı çizgileri (komşu katmanlar arası, ince ve açık)
+    # görsel (girdi) ile ilk gizli katman arasındaki bağlantılar
+    kaynak = [(ix1, YMERKEZ + 0.9), (ix1, YMERKEZ), (ix1, YMERKEZ - 0.9)]
+    for (xa, ya) in kaynak:
+        for (xb, yb) in konum[0]:
+            ax.plot([xa, xb], [ya, yb], color=BAG, lw=0.8, zorder=1)
+
+    # gizli katmanlar arası ve çıktıya bağlantılar
     for a, b in zip(konum, konum[1:]):
         for (xa, ya) in a:
             for (xb, yb) in b:
                 ax.plot([xa, xb], [ya, yb], color=BAG, lw=0.8, zorder=1)
+
+    # görsel
+    ax.imshow(img, extent=[ix0, ix1, iy0, iy1], aspect="auto", zorder=3)
+    ax.add_patch(Rectangle((ix0, iy0), img_w, IMG_H, fill=False,
+                           edgecolor=BAG, linewidth=1.2, zorder=4))
 
     # düğümler
     for (x, k, renk), dug in zip(KATMANLAR, konum):
@@ -81,36 +102,52 @@ def kur():
             ax.add_patch(Circle((dx, dy), R, facecolor=renk, edgecolor="white",
                                  linewidth=1.2, zorder=3))
 
-    # etiketler (düğümlerin altında)
-    for x, ad, ha in ETIKETLER:
-        ax.text(x, 1.5, ad, ha=ha, va="center", fontsize=ETIKET_FS, color=GRI)
-    return fig, ax, konum
+    # alt etiketler
+    ax.text(IMG_XMERKEZ, 1.5, "Girdi\n(görüntü)", ha="center", va="center",
+            fontsize=ETIKET_FS, color=GRI)
+    ax.text((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, 1.5, "Gizli katmanlar",
+            ha="center", va="center", fontsize=ETIKET_FS, color=GRI)
+
+    # çıktı düğümlerinin yanındaki okumalar
+    for (dx, dy), ad in zip(konum[-1], CIKTI_ETIKET):
+        ax.text(dx + 0.75, dy, ad, ha="left", va="center",
+                fontsize=CIKTI_FS, color=LAC, fontweight="bold", zorder=5)
+
+    return fig, ax, konum, ix0, ix1, iy0, iy1
 
 
-def kontrol(fig, ax, konum):
+def kontrol(fig, ax, konum, ix0, ix1, iy0, iy1):
     sorun = 0
-    # etiket genişlikleri ve taşma/çakışma denetimi
+    # görsel kutu içinde mi
+    if ix0 < 0.2 or ix1 > KATMANLAR[0][0] - 0.8:
+        print(f"GÖRSEL TAŞIYOR: [{ix0:.2f},{ix1:.2f}]")
+        sorun += 1
+    # alt etiketler
+    altlar = [(IMG_XMERKEZ, "Girdi (görüntü)"),
+              ((KATMANLAR[0][0] + KATMANLAR[1][0]) / 2, "Gizli katmanlar")]
     aralik = []
-    for x, ad, ha in ETIKETLER:
-        tek = ad.replace("\n", " ")
-        g = metin_olc(fig, ax, tek, ETIKET_FS)
-        sol, sag = x - g / 2, x + g / 2
-        aralik.append((x, sol, sag, tek))
-        if sol < 0.2 or sag > G - 0.2:
-            print(f"TAŞIYOR: {tek}  [{sol:.2f},{sag:.2f}]")
-            sorun += 1
+    for x, ad in altlar:
+        g = metin_olc(fig, ax, ad, ETIKET_FS)
+        aralik.append((x, x - g / 2, x + g / 2, ad))
     aralik.sort()
     for (x1, _, s1, a1), (x2, l2, _, a2) in zip(aralik, aralik[1:]):
         if l2 < s1 + 0.2:
             print(f"ÇAKIŞIYOR: «{a1}» ile «{a2}»")
             sorun += 1
+    # çıktı okumaları sağ kenarı aşıyor mu
+    for ad in CIKTI_ETIKET:
+        g = metin_olc(fig, ax, ad, CIKTI_FS, True)
+        sag = konum[-1][0][0] + 0.75 + g
+        if sag > G - 0.2:
+            print(f"ÇIKTI ETİKETİ TAŞIYOR: «{ad}» sag={sag:.2f}")
+            sorun += 1
     print("kontrol: " + ("SORUN VAR" if sorun else "temiz"))
     return sorun
 
 
-fig, ax, konum = kur()
+fig, ax, konum, ix0, ix1, iy0, iy1 = kur()
 if "--kontrol" in sys.argv:
-    raise SystemExit(1 if kontrol(fig, ax, konum) else 0)
+    raise SystemExit(1 if kontrol(fig, ax, konum, ix0, ix1, iy0, iy1) else 0)
 
 cikti = HEDEF / "diagram-yz-sinir-agi.png"
 fig.savefig(cikti, dpi=200, facecolor="white")
