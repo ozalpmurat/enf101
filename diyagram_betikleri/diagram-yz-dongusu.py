@@ -52,7 +52,7 @@ KUTULAR = [
     (SAG_X, "YAPAY ZEKÂ", "öğrenir ve üretir"),
 ]
 
-UST_ETIKET = "eğitim için gerekli"
+UST_ETIKET = "eğitim için kullanılır"
 ALT_ETIKET = "kullanım yeni veri üretir"
 
 
