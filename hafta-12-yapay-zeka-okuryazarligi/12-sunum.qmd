@@ -220,10 +220,6 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgını
 - **Emek ve telif:** Üretilen içerik kimin?
 - **İş hayatı:** Hangi beceriler değer kazanacak?
 
-## Etik Sorular — Şema
-
-![](gorseller/diagram-etik-sorular.png){width=100%}
-
 Bu soruların kesin cevabı yok; toplum olarak tartışılıyor. Sizin için önemli olan **bu soruların farkında olmak**.
 
 # Kapanış
