@@ -83,7 +83,7 @@ D) Yalnızca İngilizce belgeler kabul edildiği için\
 E) Belge Türkçe olmadığı için
 
 **8.** Aşağıdakilerden hangisi yapay zekâ ile ilgili bir etik sorudur?\
-A) Yapay zekâ ne kadar elektrik harcıyor?\
+A) Model kaç katmandan oluşur?\
 B) Model, eğitim verisindeki önyargıyı yansıtır mı?\
 C) Model kaç parametre içeriyor?\
 D) Model hangi programlama dilinde yazıldı?\
