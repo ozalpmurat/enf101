@@ -165,11 +165,9 @@ Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabil
 
 Makine öğrenmesinin başlıca üç yaklaşımı vardır:
 
-- **Denetimli öğrenme:** Her örneğin doğru cevabı (etiketi) verilir; model bu örneklerden öğrenir.
-- **Denetimsiz öğrenme:** Etiket olmadan, verideki benzerlikler ve gruplar bulunur.
-- **Pekiştirmeli öğrenme:** Model, deneme-yanılma yoluyla ve aldığı ödüllere göre öğrenir.
+![Makine öğrenmesinin üç yaklaşımı: denetimli, denetimsiz ve pekiştirmeli öğrenme.](gorseller/diagram-ogrenme-turleri.png){width=64%}
 
-Yukarıdaki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmeyi anlatır; ancak her öğrenme etiketli örnek gerektirmez.
+Az önceki şekildeki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmeyi anlatır; ancak her öğrenme etiketli örnek gerektirmez.
 
 ## Derin öğrenme ve GPU bağlantısı
 

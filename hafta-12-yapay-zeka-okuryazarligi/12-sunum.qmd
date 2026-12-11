@@ -134,7 +134,7 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
 ## Üç Öğrenme Yaklaşımı
 
-![](gorseller/diagram-ogrenme-turleri.png){width=58%}
+![](gorseller/diagram-ogrenme-turleri.png){width=66%}
 
 Bu dersteki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmedir.
 
