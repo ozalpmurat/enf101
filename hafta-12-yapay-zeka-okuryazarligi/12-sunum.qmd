@@ -134,9 +134,7 @@ Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
 
 ## Üç Öğrenme Yaklaşımı
 
-- **Denetimli öğrenme:** veriler **etiketli**dir (her örneğin doğru cevabı verilir)
-- **Denetimsiz öğrenme:** **etiketsiz** veride benzerlik ve gruplar bulunur
-- **Pekiştirmeli öğrenme:** deneme-yanılma; doğru davranış **ödülle** pekiştirilir
+![](gorseller/diagram-ogrenme-turleri.png){width=58%}
 
 Bu dersteki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmedir.
 
