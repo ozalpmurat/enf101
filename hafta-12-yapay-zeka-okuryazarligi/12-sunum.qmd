@@ -80,8 +80,6 @@ Bunların çoğunu her gün farkında olmadan kullanıyorsunuz: arama motorunuz,
 
 Sesli asistanlar ve insansı robotlar: yapay zekâyı somutlaştıran iki örnek
 
-<!-- YER TUTUCU (ekran-sesli-asistan.png): Bir sesli asistanın sesli komutu yazıya çevirdiği anı gösteren ekran görüntüsü. Kullanıcı ekleyecek. -->
-
 # Nasıl Öğrenir?
 
 ## Yapay Zekâ, Makine Öğrenmesi, Derin Öğrenme
@@ -220,8 +218,6 @@ Emin görünen üslup doğruluk göstergesi değildir. Önemli bilgiyi bağıms�
 
 Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgının başlıca nedenlerinden biri budur; cevap akla yatkın ama yanlış olabilir.
 
-<!-- YER TUTUCU (ekran-sohbet-yanilgi.png): Bir sohbet asistanının kendinden emin ama yanlış veya uydurma bir cevap verdiği kare. Kullanıcı ekleyecek. -->
-
 ## Diğer Sınırlar
 
 ::: {tbl-colwidths="[28,72]"}
@@ -265,8 +261,6 @@ Doğru soru: "Ne kadar işe yarıyor?" kadar **"ne kadar kaynak harcıyor, küre
 2. Bir yapay zekâ aracına **doğrulanabilir bir soru** sorun; cevabı güvenilir kaynaktan kontrol edin
 3. Bir etik soru seçip bir paragraf yazın: *Teşhis önerdiğinde sorumluluk kimde?*
 4. Bir aracın gizlilik koşullarını okuyun: veriniz model eğitiminde kullanılıyor mu?
-
-<!-- YER TUTUCU (ekran-yz-gizlilik.png): Bir yapay zekâ aracının gizlilik/veri kullanım koşullarını gösteren ekran görüntüsü. Kullanıcı ekleyecek. -->
 
 Notla değerlendirilmez.
 
