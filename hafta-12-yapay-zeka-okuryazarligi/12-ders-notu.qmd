@@ -32,6 +32,7 @@ Yapay zekâ, **genellikle desen bulan** bir sistemdir. Bu, onu çok güçlü ama
 - Büyük veri kavramının yapay zekâ ile ilişkisini açıklar.
 - Yapay zekânın sınırlarını ve yanılgılarını tanır.
 - Yapay zekâ ile ilgili etik soruları tartışır.
+- Yapay zekânın çevresel etkisini değerlendirir.
 
 # Yapay Zekâ Nedir?
 
@@ -273,6 +274,10 @@ Yapay zekâ kullanımı bazı soruları gündeme getirir:
 ![Yapay zekânın gündeme getirdiği altı etik soru.](gorseller/diagram-etik-sorular.png){width=90%}
 
 Bu soruların kesin cevapları yok; toplum olarak tartışılıyor. Sizin için önemli olan, **bu soruların farkında olmak**.
+
+## Yapay zekâ ve çevre
+
+Yapay zekâ "bulutta" görünür, ama arkasında **fiziksel** bir maliyet vardır: veri merkezleri **çok elektrik** harcar ve soğutma için **su** tüketir; kullanılan çipler ve sunucular hızla eskiyerek **e-atık** oluşturur. Öte yandan yapay zekâ çevre için de kullanılır: enerji şebekelerini dengelemek, iklim ve orman değişimini modellemek, atık yönetimini iyileştirmek gibi. Bu yüzden doğru soru yalnızca "ne kadar işe yarıyor?" değil, aynı zamanda **"ne kadar kaynak harcıyor?"**dur.
 
 # Uygulama: Yapay Zekâyı Sorgulayın
 

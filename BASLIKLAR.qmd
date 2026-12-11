@@ -352,6 +352,7 @@ format:
   - Yanılgı (halüsinasyon)
   - Diğer sınırlar
   - Etik sorular
+  - Yapay zekâ ve çevre
 - Uygulama: Yapay Zekâyı Sorgulayın
 - Özet
 - Kendini Sınama Soruları

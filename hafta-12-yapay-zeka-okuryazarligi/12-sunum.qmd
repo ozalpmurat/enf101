@@ -18,6 +18,7 @@ format: beamer
 - Büyük veri ile ilişkisini açıklar.
 - Sınırlarını ve yanılgılarını tanır.
 - Etik soruları tartışır.
+- Yapay zekânın çevresel etkisini değerlendirir.
 
 ## Bu Haftanın Temel Fikri
 
@@ -247,6 +248,16 @@ Model **doğruyu aramaz**; bir sonraki kelimeyi **tahmin eder** — yanılgını
 - **İş hayatı:** Hangi beceriler değer kazanacak?
 
 Bu soruların kesin cevabı yok; toplum olarak tartışılıyor. Sizin için önemli olan **bu soruların farkında olmak**.
+
+## Yapay Zekâ ve Çevre
+
+Yapay zekâ "bulutta" görünür; ama arkasında **fiziksel** bir maliyet var:
+
+![](gorseller/diagram-yz-cevre.png){width=86%}
+
+**Denge:** Yapay zekâ çevre için *de* kullanılıyor — enerji şebekeleri, iklim ve orman modellemesi, atık takibi.
+
+Doğru soru: "Ne kadar işe yarıyor?" kadar **"ne kadar kaynak harcıyor?"**.
 
 # Kapanış
 
