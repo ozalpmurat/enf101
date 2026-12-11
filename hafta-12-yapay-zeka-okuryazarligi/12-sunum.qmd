@@ -122,6 +122,12 @@ Bu kurallar **programlama dilleri**yle yazılır; yapay zekâ alanında en yayg�
 
 Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**. Modele giren tek şey **veri**dir: **örnekler** ve her örneğin doğru cevabı olan **etiketler**.
 
+## Üç Öğrenme Yaklaşımı
+
+![](gorseller/diagram-ogrenme-turleri.png){width=66%}
+
+Bu derste ayrıntılı ele alacağımız **denetimli** öğrenmedir; az sonra nasıl işlediğini göreceğiz.
+
 ## Veri, Model, Eğitim: Model Nasıl Öğrenir?
 
 ![](gorseller/diagram-yz-akis.png){width=72%}
@@ -131,12 +137,6 @@ Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**. 
 3. **Eğitim:** Yanlışlar düzeltilir, tekrarlanır
 
 Sonuçta model, **yeni** örnek görünce tahmin yapabilir.
-
-## Üç Öğrenme Yaklaşımı
-
-![](gorseller/diagram-ogrenme-turleri.png){width=66%}
-
-Bu dersteki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmedir.
 
 ## Yapay Sinir Ağı: Katmanlar
 

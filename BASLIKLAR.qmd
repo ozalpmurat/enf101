@@ -345,6 +345,7 @@ format:
   - Algoritma: adım adım tanımlamak
   - Kuralları yazmak yerine örneklerden öğrenmek
   - Makine öğrenmesi türleri
+  - Veri, model, eğitim: model nasıl öğrenir
   - Derin öğrenme ve GPU bağlantısı
   - Eğitim ve çıkarım
   - Büyük veri

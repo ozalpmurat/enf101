@@ -151,23 +151,25 @@ Algoritmayı burada, yapay zekânın neyi **farklı** yaptığını görebilmek 
 
 ![Geleneksel programlama ile makine öğrenmesi: kuralları insan yazar ya da model örneklerden çıkarır.](gorseller/diagram-geleneksel-vs-ml.png){width=90%}
 
-![Yapay zekâ nasıl 'öğrenir'](gorseller/diagram-yz-akis.png){width=80%}
-
-Süreç üç adımda özetlenebilir:
-
-1. **Veri:** Sisteme çok sayıda örnek verilir. Örneğin milyonlarca etiketlenmiş fotoğraf ("bu kedi", "bu köpek").
-2. **Model:** Sistem bu örneklerdeki ortak desenleri bulur ve bunları bir **model**de özetler.
-3. **Eğitim:** Model, yanlış yaptığında düzeltilir; bu süreç milyonlarca kez tekrarlanır.
-
-Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabilir.
-
 ## Makine öğrenmesi türleri
 
 Makine öğrenmesinin başlıca üç yaklaşımı vardır:
 
 ![Makine öğrenmesinin üç yaklaşımı: denetimli, denetimsiz ve pekiştirmeli öğrenme.](gorseller/diagram-ogrenme-turleri.png){width=64%}
 
-Az önceki şekildeki "veri → model → eğitim" akışı çoğunlukla **denetimli** öğrenmeyi anlatır; ancak her öğrenme etiketli örnek gerektirmez.
+Bu derste ayrıntılı ele alacağımız **denetimli** öğrenmedir; nasıl işlediğini hemen aşağıda göreceğiz.
+
+## Veri, model, eğitim: model nasıl öğrenir
+
+Denetimli öğrenmede süreç üç adımda işler:
+
+![Yapay zekâ nasıl 'öğrenir'](gorseller/diagram-yz-akis.png){width=80%}
+
+1. **Veri:** Sisteme çok sayıda örnek verilir. Örneğin milyonlarca etiketlenmiş fotoğraf ("bu kedi", "bu köpek").
+2. **Model:** Sistem bu örneklerdeki ortak desenleri bulur ve bunları bir **model**de özetler.
+3. **Eğitim:** Model, yanlış yaptığında düzeltilir; bu süreç milyonlarca kez tekrarlanır.
+
+Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabilir.
 
 ## Derin öğrenme ve GPU bağlantısı
 
