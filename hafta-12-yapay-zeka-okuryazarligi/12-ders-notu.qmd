@@ -254,7 +254,7 @@ Model, **doğruyu aramaz**; bir sonraki kelimeyi tahmin eder. Yanılgının **ba
 | Sınır | Ne demek |
 |:---|:---|
 | **Önyargı** | Eğitim verisindeki önyargıları öğrenip yansıtır |
-| **Güncellik** | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir); internet/araç erişimi olan sistemler bu sınırı kısmen aşabilir |
+| **Güncellik** | Eğitim tarihinden sonrasını bilemez (ya da yanlış bilir); İnternet/araç erişimi olan sistemler bu sınırı kısmen aşabilir |
 | **Bağlam** | Sizin durumunuzu, amacınızı bilmez |
 | **Kaynak gösterme** | Verdiği kaynaklar uydurma olabilir |
 | **Matematik ve mantık** | Uzun işlemlerde hata yapabilir |

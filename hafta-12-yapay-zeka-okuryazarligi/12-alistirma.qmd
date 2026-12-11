@@ -87,7 +87,7 @@ A) Model kaç katmandan oluşur?\
 B) Model, eğitim verisindeki önyargıyı yansıtır mı?\
 C) Model kaç parametre içeriyor?\
 D) Model hangi programlama dilinde yazıldı?\
-E) Modelin eğitim süresi
+E) Modelin eğitim süresi ne kadar?
 
 **9.** Yapay zekâ, eğitildiği verideki önyargıları yansıtabilir. *(Doğru / Yanlış)*\
 (   ) Doğru        (   ) Yanlış
