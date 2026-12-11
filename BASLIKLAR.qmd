@@ -346,6 +346,7 @@ format:
   - Kuralları yazmak yerine örneklerden öğrenmek
   - Makine öğrenmesi türleri
   - Veri, model, eğitim: model nasıl öğrenir
+  - Yapay sinir ağı: katmanlar
   - Derin öğrenme ve GPU bağlantısı
   - Eğitim ve çıkarım
   - Büyük veri

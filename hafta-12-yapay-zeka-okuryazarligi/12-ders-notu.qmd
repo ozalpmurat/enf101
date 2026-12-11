@@ -171,6 +171,12 @@ Denetimli öğrenmede süreç üç adımda işler:
 
 Sonuçta ortaya çıkan model, **yeni** bir örnek gördüğünde tahmin yapabilir.
 
+## Yapay sinir ağı: katmanlar
+
+Derin öğrenmede model, **katmanlar** hâlinde düzenlenmiş bir yapay sinir ağıdır: veri katmanlardan geçtikçe işlenir ve sonunda bir **çıkarıma** (tahmine) dönüşür.
+
+![Bir yapay sinir ağı: girdi, gizli katmanlar ve çıktı.](gorseller/diagram-yz-sinir-agi.png){width=86%}
+
 ## Derin öğrenme ve GPU bağlantısı
 
 Çok sayıda katmandan oluşan **derin öğrenme** modelleri, örneklerden daha karmaşık desenleri çıkarır; eğitimleri ise çok büyük hesaplama gücü gerektirir. 2. haftada gördüğümüz **grafik işlemci (GPU, Graphics Processing Unit)**, "binlerce basit işi aynı anda yapar" özelliği sayesinde tam bu iş için uygundur. Bu paralel yapı sayesinde GPU, paralel işlenebilen hesaplarda CPU'ya göre çok daha hızlıdır. Bugün yapay zekâ modellerinin eğitiminde kullanılan donanımın temelini GPU'lar oluşturur.
@@ -271,8 +277,6 @@ Yapay zekâ kullanımı bazı soruları gündeme getirir:
 - **Emek ve telif:** Modeller, telifli eserlerle eğitildiyse üretilen içerik kimin?
 - **İş hayatı:** Hangi işler dönüşecek, hangi beceriler değer kazanacak?
 
-![Yapay zekânın gündeme getirdiği altı etik soru.](gorseller/diagram-etik-sorular.png){width=90%}
-
 Bu soruların kesin cevapları yok; toplum olarak tartışılıyor. Sizin için önemli olan, **bu soruların farkında olmak**.
 
 ## Yapay zekâ ve çevre
@@ -326,6 +330,6 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâyı günlük hayatınız
 - **TÜBİTAK BİLGEM** — yapay zekâ ve bilişim güvenliği yayınları. (tubitak.gov.tr)
 - **Uluslararası Enerji Ajansı (IEA)** — veri merkezlerinin ve yapay zekânın enerji, su ve emisyon etkisi. (iea.org)
 
-**Görsel kaynakları:** Grafik işlemci (GPU) — *Gigabyte GV-NX66T128VP*, Evan-Amos, kamu malı (Wikimedia Commons). Veri merkezi ve teknisyen — *North Central Telephone Cooperative Rural Broadband keeps TN and KY High-Speed (20180927-RD-LSC-0995)*, USDA Photo by Lance Cheung, kamu malı (Wikimedia Commons). Akıllı hoparlör — *Harman Kardon Invoke Speaker*, Jdubman, CC BY-SA 4.0 (Wikimedia Commons). İnsansı robot — *Ameca Generation 1*, Willy Jackson, CC BY-SA 4.0 (Wikimedia Commons). Bu haftanın şemaları (yapay zekânın sınırları, çay demleme algoritması, veri–model–eğitim akışı, geleneksel programlama ile makine öğrenmesi karşılaştırması, yapay zekâ–makine öğrenmesi–derin öğrenme katmanları, büyük verinin üç boyutu, veri–yapay zekâ döngüsü, yanılgı ve etik sorular) bu ders için hazırlanmıştır. Sesli asistan ve sohbet yanılgısı ekran görüntüleri ile gizlilik koşulları görüntüsü için yer tutucu bırakılmıştır; bu görselleri kullanıcı ekleyecektir.
+**Görsel kaynakları:** Grafik işlemci (GPU) — *Gigabyte GV-NX66T128VP*, Evan-Amos, kamu malı (Wikimedia Commons). Veri merkezi ve teknisyen — *North Central Telephone Cooperative Rural Broadband keeps TN and KY High-Speed (20180927-RD-LSC-0995)*, USDA Photo by Lance Cheung, kamu malı (Wikimedia Commons). Akıllı hoparlör — *Harman Kardon Invoke Speaker*, Jdubman, CC BY-SA 4.0 (Wikimedia Commons). İnsansı robot — *Ameca Generation 1*, Willy Jackson, CC BY-SA 4.0 (Wikimedia Commons). Bu haftanın şemaları (yapay zekânın sınırları, çay demleme algoritması, veri–model–eğitim akışı, geleneksel programlama ile makine öğrenmesi karşılaştırması, yapay zekâ–makine öğrenmesi–derin öğrenme ilişkisi, yapay sinir ağı katmanları, büyük verinin üç boyutu, veri–yapay zekâ döngüsü ve yanılgı) bu ders için hazırlanmıştır. Sesli asistan ve sohbet yanılgısı ekran görüntüleri ile gizlilik koşulları görüntüsü için yer tutucu bırakılmıştır; bu görselleri kullanıcı ekleyecektir.
 
 Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
