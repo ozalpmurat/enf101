@@ -257,7 +257,7 @@ Yapay zekâ "bulutta" görünür; ama arkasında **fiziksel** bir maliyet var:
 
 **Denge:** Yapay zekâ çevre için *de* kullanılıyor — enerji şebekeleri, iklim ve orman modellemesi, atık takibi.
 
-Doğru soru: "Ne kadar işe yarıyor?" kadar **"ne kadar kaynak harcıyor?"**.
+Doğru soru: "Ne kadar işe yarıyor?" kadar **"ne kadar kaynak ve sera gazı harcıyor?"**.
 
 # Kapanış
 
