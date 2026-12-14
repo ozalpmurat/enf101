@@ -345,10 +345,11 @@ format:
   - Algoritma: adım adım tanımlamak
   - Kuralları yazmak yerine örneklerden öğrenmek
   - Makine öğrenmesi türleri
-  - Veri, model, eğitim: model nasıl öğrenir
+  - Gerçek nöronlardan esinlenme
   - Yapay sinir ağı: katmanlar
-  - Derin öğrenme ve GPU bağlantısı
   - Eğitim ve çıkarım
+  - Model nasıl öğrenir ve çalışır
+  - Derin öğrenme ve GPU bağlantısı
   - Büyük veri
 - Yapay Zekânın Sınırları
   - Yanılgı (halüsinasyon)

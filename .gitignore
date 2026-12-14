@@ -63,3 +63,8 @@ desktop.ini
 # TAKİP EDİLMEZ: klasör depoda durur, git'e eklenmez. Depoya yalnızca ders
 # materyali girer (haftalık belgeler, izlence, başlıklar).
 /sorular/
+
+# --- YZ-video: ders dışı sunu çalışması ---
+# Ders materyali sayılmaz; depoya girmez ve PDF paketine karışmaz
+# (AGENTS.md §3). Klasör depoda durur, git'e eklenmez.
+/YZ-video/

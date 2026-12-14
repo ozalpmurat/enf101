@@ -69,7 +69,7 @@ D) Kendinden emin bir tonda yanlış bilgi üretmesi\
 E) Aynı soruya her zaman aynı cevabı vermesi
 
 **6.** Bir algoritmanın üç temel öğesi aşağıdakilerden hangisidir?\
-A) Veri, model, eğitim\
+A) Veri, model, tahmin\
 B) Başlangıç, koşul, bitiş\
 C) Girdi, işlem, çıktı\
 D) Desen, tahmin, sınıflandırma\
