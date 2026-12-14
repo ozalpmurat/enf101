@@ -11,7 +11,7 @@ format:
 
 # Giriş
 
-Bu, dönemin son haftası. Başladığımız yere dönüp bakalım: 1. haftada bilgi toplumundan ve dijital okuryazarlıktan söz ettik; 3. haftada mobil işletim sistemlerini **işletim sistemi olarak** tanıdık. Şimdi mobil cihazları **cihaz ve veri olarak** ele alacağız — ve dönemi, teknolojinin toplum üzerindeki etkilerine bakarak kapatacağız.
+Bu, dönemin son haftası. Geçen hafta üretici yapay zekâ araçlarını, çıktıları doğrulamayı ve akademik dürüstlüğün sınırlarını konuştuk. Şimdi başladığımız yere dönüp bakalım: 1. haftada bilgi toplumundan ve dijital okuryazarlıktan söz ettik; 3. haftada mobil işletim sistemlerini **işletim sistemi olarak** tanıdık. Bu hafta mobil cihazları **cihaz ve veri olarak** ele alacağız — ve dönemi, teknolojinin toplum üzerindeki etkilerine bakarak kapatacağız.
 
 Cebimizdeki telefon, saatimizdeki sensör, evimizdeki akıllı cihaz… Hepsi veri topluyor. Bu haftanın sorusu şu: **Bu veriler nereye gidiyor ve bu bizim için ne anlama geliyor?**
 
@@ -38,13 +38,13 @@ Mobil cihazlar hayatımızı kolaylaştırır ama sürekli **veri toplar**. Bili
 
 3\. haftada mobil **işletim sistemlerini** tanımıştık: Android ve iOS. Burada ise **ekosisteme** bakıyoruz.
 
-**Uygulama ekosistemi**, bir mobil işletim sistemi etrafında oluşan uygulama mağazası, geliştirici topluluğu ve hizmetler bütünüdür.
+**Uygulama ekosistemi**, bir mobil işletim sistemi etrafında oluşan uygulama mağazası, geliştirici topluluğu ve hizmetler bütünüdür. Android birden çok üreticinin cihazında, iOS ise tek üreticinin cihazında çalışır; bu yüzden iki ekosistem açıklık ve denetim bakımından farklıdır.
 
 | Kavram | Anlamı |
 |:---|:---|
 | Uygulama mağazası | Uygulamaların indirildiği resmî kanal |
 | Mağaza dışı kurulum | Güvenlik riski taşır; önerilmez |
-| Ekosistem | Aynı sistemdeki cihazların birlikte çalışması |
+| Ekosistem | Uygulama mağazası, geliştiriciler ve hizmetlerin oluşturduğu bütün |
 | Senkronizasyon | Cihazlar arasında verinin eşitlenmesi |
 
 ::: {.callout-warning}
@@ -57,9 +57,9 @@ Resmî mağazalar da kusursuz değildir; ama en azından bir denetimden geçer v
 
 # Uygulama İzinleri
 
-Her uygulama kurulurken izin ister: konum, kamera, mikrofon, kişiler, dosyalar, bildirimler.
+Her uygulama kurulurken ya da ilk kullanımda izin ister: konum, kamera, mikrofon, kişiler, dosyalar, bildirimler.
 
-![Uygulama izinleri](gorseller/diagram-izinler.png){width=78%}
+![Uygulama izinlerinde sorulacak üç soru](gorseller/diagram-izinler.png){width=75%}
 
 Her izin için 11. haftada gördüğümüz üç soruyu sorun: **gerekli mi, orantılı mı, ne zaman** erişecek?
 
@@ -92,6 +92,8 @@ Bulut depolamanın ne olduğunu ve temel olanaklarını 4. haftada gördük; bur
 - **Yedek yanlış hesapla eşitlenirse** veri karışır.
 - **Bulut sağlayıcısı** verinin bir kopyasını tutar.
 
+![Senkronizasyon ile yedekleme arasındaki fark](gorseller/diagram-senkronizasyon.png){width=75%}
+
 ::: {.callout-warning}
 ## Senkronizasyon yedek değildir
 
@@ -99,6 +101,8 @@ Senkronizasyon "aynı veriyi her yerde gösterme", yedekleme ise "verinin ayrı 
 
 Bir dosyayı yanlışlıkla silip senkronizasyonun onu bütün cihazlardan silmesi, yedeğin neden ayrı bir şey olduğunu gösterir. **4. haftanın 3-2-1 kuralını hatırlayın.**
 :::
+
+![Senkronizasyon ayarları (yer tutucu)](gorseller/ekran-senkronizasyon-ayari.png){width=55%}
 
 # Mobil Cihaz Güvenliği
 
@@ -113,28 +117,18 @@ Bir dosyayı yanlışlıkla silip senkronizasyonun onu bütün cihazlardan silme
 - **Kayıtlı kablosuz ağları temizleyin:** tanımadığınız ağları silin.
 
 ::: {.callout-tip}
-## Telefonunuzda da iki adımlı doğrulama
+## Telefonunuz kurtarma yolunuzdur
 
 Telefon numaranız, çoğu hesabınızın **kurtarma yolu**dur. Telefonunuz ele geçirilirse birçok hesabınıza erişilebilir.
 
-Bu yüzden telefonunuzda **ekran kilidi** ve **SIM kart PIN'i** açık olmalıdır.
+Bu yüzden telefonunuzda **ekran kilidi** ve **SIM kart PIN'i** açık olmalıdır. Hesaplarınızda iki adımlı doğrulamayı da (10. hafta) açık tutun; doğrulama kodu telefona gelse bile telefonun kendisi kilitli olmalıdır.
 :::
 
 # Giyilebilir Teknolojiler
 
 **Giyilebilir teknoloji**, vücutta taşınan ve genellikle sensörlerle veri toplayan cihazlardır: akıllı saat, bileklik, akıllı kulaklık, akıllı gözlük.
 
-![Giyilebilir ve bağlı cihazlar](gorseller/diagram-giyilebilir.png){width=80%}
-
-::: {#fig-giyilebilir layout-ncol=3}
-![Akıllı saat](gorseller/foto-akilli-saat.jpg){width=90%}
-
-![Bileklik](gorseller/foto-bileklik.jpg){width=90%}
-
-![Kablosuz (akıllı) kulaklık](gorseller/foto-kablosuz-kulaklik.jpg){width=90%}
-
-Giyilebilir cihazlar: akıllı saat, bileklik ve akıllı kulaklık.
-:::
+![Giyilebilir cihazlarda sensör verisinin izlediği yol](gorseller/diagram-giyilebilir.png){width=75%}
 
 ## Hangi veriler toplanır?
 
@@ -148,6 +142,16 @@ Giyilebilir cihazlar: akıllı saat, bileklik ve akıllı kulaklık.
 | Cilt sıcaklığı | Sıcaklık değişimleri |
 
 Bu veriler, tek başına önemsiz görünse de bir araya geldiklerinde **çok ayrıntılı bir sağlık ve davranış profili** oluşturur.
+
+::: {#fig-giyilebilir layout-ncol=3}
+![Akıllı saat](gorseller/foto-akilli-saat.jpg){width=90%}
+
+![Bileklik](gorseller/foto-bileklik.jpg){width=90%}
+
+![Kablosuz (akıllı) kulaklık](gorseller/foto-kablosuz-kulaklik.jpg){width=90%}
+
+Giyilebilir cihazlar: akıllı saat, bileklik ve akıllı kulaklık.
+:::
 
 ## Sağlık verisi ve gizlilik
 
@@ -166,7 +170,7 @@ Sorulacak sorular:
 
 Bir sağlık uygulaması kurarken, verilerinizin nasıl kullanılacağını belirten gizlilik politikasını okuyun. Okumadan kabul etmek, verinizin nereye gittiğini bilmemek demektir.
 
-**Özellikle dikkat:** ücretsiz sağlık uygulamalarında ödenen bedel genellikle **veridir**.
+**Özellikle dikkat:** ücretsiz sağlık uygulamalarında ödenen bedel genellikle **veridir**. Uygulama yalnızca ölçüm için gereken izni istemeli; cihazdaki veriyle yetinebiliyorsa buluta aktarımı kapatabilirsiniz.
 :::
 
 # Nesnelerin İnterneti (IoT)
@@ -188,13 +192,15 @@ IoT cihazları İnternet'e bağlanır ve sürekli veri toplar.
 - Konfor ve kolaylık
 - Sağlık takibi
 
+![Nesnelerin İnterneti veri akışı ve her adımdaki risk](gorseller/diagram-iot-akis.png){width=75%}
+
 ## Riskleri
 
 | Risk | Ne demek |
 |:---|:---|
 | **Zayıf güvenlik** | Bu cihazlar genellikle varsayılan parolayla gelir ve güncellenmez |
 | **Sürekli veri** | Kullandığınız her cihaz veri toplar |
-| **Ses kaydı** | Sesli asistanlar sürekli dinleme modundadır |
+| **Ses kaydı** | Sesli asistanlar bir uyandırma sözcüğünü bekler; kayıtlar buluta gidebilir |
 | **Kamera riski** | Güvenlik kameraları yanlış yapılandırılırsa dışarıdan izlenebilir |
 | **Ağa giriş kapısı** | Güvensiz bir cihaz, ev ağınıza giriş kapısı olabilir |
 
@@ -212,10 +218,12 @@ Bu dönem boyunca teknolojiyi **kullanmayı** öğrendik. Son olarak **onunla na
 
 - **Ekran süresi:** Ne kadar zaman geçirdiğinizi bilin. Çoğu cihaz bunu ölçer.
 - **Bildirim yönetimi:** Her bildirim dikkatinizi böler. Gereksiz bildirimleri kapatın.
-- **Sürekli kontrol etme alışkanlığı:** Telefonu elinize almadığınız aralar koyun.
+- **Kontrol aralıkları:** Telefonu sürekli değil, belirli aralıklarla kontrol edin.
 - **Uyku:** Ekran ışığı ve gece kullanımı uyku kalitesini etkiler.
-- **Karşılaştırma tuzağı:** Sosyal medyada insanlar hayatlarının en iyi hâlini paylaşır; bu, kendi hayatınızı haksız biçimde karşılaştırmanıza yol açar.
+- **Karşılaştırma tuzağı:** Sosyal medyada insanlar hayatlarının en iyi hâlini paylaşır; kendinizi başkalarının seçilmiş kareleriyle değil, kendi hedeflerinizle karşılaştırın.
 - **Çevrimdışı zaman:** Teknoloji dışında kalan zaman da planlanmalıdır.
+
+![Ekran süresi raporu (yer tutucu)](gorseller/ekran-sure-raporu.png){width=55%}
 
 ::: {.callout-note}
 ## Teknoloji ne iyidir ne kötüdür
@@ -228,6 +236,8 @@ Bu dersin amacı da buydu: teknolojiyi **bilinçli** kullanmanızı sağlayacak 
 # Teknolojinin Toplumsal Etkileri
 
 ## Dijital uçurum
+
+![Dijital uçurumun üç katmanı: erişim, cihaz ve beceri](gorseller/diagram-dijital-ucurum.png){width=75%}
 
 1\. haftada söz ettiğimiz **dijital uçurum** burada tekrar karşımıza çıkar: İnternet erişimi, cihaz sahipliği ve dijital beceri bakımından bireyler ve bölgeler arasındaki fark. Bu fark, eğitime ve işe erişimi doğrudan etkiler.
 
@@ -262,6 +272,8 @@ Bir mobil uygulamanın izinlerini inceleyin. Orantısız bulduğunuz bir izni ka
 
 Bir paragraf yazın: *Bu dönemde öğrendiklerinizden hangisi günlük teknoloji kullanımınızı en çok değiştirdi? Neden?*
 
+Değerlendirmenizi bir hafta sonra yeniden okuyun; hangi alışkanlığınızın gerçekten değiştiğini görün.
+
 ::: {.callout-tip}
 ## Teslim ve değerlendirme
 
@@ -290,6 +302,11 @@ Bu uygulama notla değerlendirilmez. Amacı, dönem boyunca öğrendiklerinizi k
 7. Akıllı ev cihazları için üç güvenlik kuralı yazın.
 8. Teknolojinin toplumsal etkilerine üç örnek verin (birer olumlu/olumsuz yönüyle).
 
+```{=latex}
+% Kaynaklar başlığı sayfa sonunda tek başına kalmasın (AGENTS §6 düzen kuralı).
+\needspace{14\baselineskip}
+```
+
 # Kaynaklar
 
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — özel nitelikli veriler ve sağlık verisi. (kvkk.gov.tr)
@@ -297,13 +314,15 @@ Bu uygulama notla değerlendirilmez. Amacı, dönem boyunca öğrendiklerinizi k
 - **BTK** — İnternet'in bilinçli kullanımı ve dijital denge. (btk.gov.tr)
 - **Avrupa Birliği DigComp çerçevesi** — dijital iyi olma hali ve güvenlik alanı. (joint-research-centre.ec.europa.eu)
 
-**Görsel kaynakları.** Bu haftanın notlarındaki fotoğraflar Wikimedia Commons'tan alınmıştır. Aşağıdaki beş fotoğrafın künyesi:
+**Görsel kaynakları.** Bu haftanın beş şeması bu ders için hazırlanmıştır: uygulama izinleri (`diagram-izinler`), giyilebilir cihazlarda veri yolu (`diagram-giyilebilir`), senkronizasyon ile yedekleme farkı (`diagram-senkronizasyon`), IoT veri akışı (`diagram-iot-akis`) ve dijital uçurumun katmanları (`diagram-dijital-ucurum`). İki ekran görüntüsü için yer tutucu bırakılmıştır — ekran süresi raporu (`ekran-sure-raporu.png`) ve senkronizasyon ayarı (`ekran-senkronizasyon-ayari.png`); görüntüleri kullanıcı aynı adla ekleyecektir.
+
+Notlardaki fotoğraflar Wikimedia Commons'tan alınmıştır. Aşağıdaki beş fotoğrafın künyesi:
 
 - Akıllı saat — *Grey Smart Watch*, Srini297, CC BY-SA 4.0.
 - Bileklik — *Huawei Smartwatch (Band 4)*, TheArchivistMan, CC0.
-- Kablosuz kulaklık — *Nothing ear (1) earphone*, Premeditated, CC BY-SA 4.0.
+- Kablosuz kulaklık — *Nothing ear (1) earphone (black)*, Premeditated, CC BY-SA 4.0.
 - Güvenlik kamerası — *IP camera Ethernet power*, Olli Niemitalo, CC0.
-- Akıllı hoparlör — *Alexa Amazon Echo Dot 3rd Gen Smart Speaker*, Smart Home Perfected, CC BY 2.0.
+- Akıllı hoparlör — *Alexa Amazon Echo Dot 3rd Gen Smart Speaker - Sandstone Fabric (Creative Commons)*, Smart Home Perfected, CC BY 2.0.
 
 Akıllı saat, kablosuz kulaklık ve akıllı hoparlör fotoğrafları için kaynak gösterme zorunludur; bileklik ve güvenlik kamerası kareleri CC0 olduğu için zorunlu değildir.
 

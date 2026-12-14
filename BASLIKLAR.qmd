@@ -365,6 +365,7 @@ format:
 - Giriş
 - Bu Haftanın Öğrenme Çıktıları
 - Üretici Yapay Zekâ Nedir?
+  - Araç türleri
 - İstem (Prompt) Yazımı
   - İyi bir istemin bileşenleri
   - Zayıf ve güçlü istem
@@ -374,6 +375,7 @@ format:
   - Sınır nerede?
   - Dürüst kullanım
 - Gizlilik: Araca Ne Verilmez
+  - Yer tutucu ve anonimleştirme
 - Yapay Zekâyı Araç Olarak Kullanmak
 - Uygulama: Bir İstemi İyileştirin
   - Adım 1 — Zayıf bir istem yazın

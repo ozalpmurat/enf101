@@ -20,9 +20,9 @@ format: beamer
 
 # Mobil Ekosistem
 
-## 3. Haftadan Farkı
+## Nereden Geliyoruz?
 
-3\. haftada mobil **işletim sistemlerini** tanıdık.
+3\. haftada mobil **işletim sistemlerini** tanıdık. Geçen hafta üretici yapay zekâ araçlarını, çıktıları doğrulamayı ve dürüstlüğü konuştuk.
 
 Bu hafta mobil cihazları **cihaz ve veri olarak** ele alıyoruz.
 
@@ -32,7 +32,7 @@ Bu hafta mobil cihazları **cihaz ve veri olarak** ele alıyoruz.
 |:---|:---|
 | Uygulama mağazası | Resmî indirme kanalı |
 | Mağaza dışı kurulum | **Güvenlik riski** |
-| Ekosistem | Cihazların birlikte çalışması |
+| Ekosistem | Uygulama mağazası, geliştiriciler ve hizmetlerin bütünü |
 | Senkronizasyon | Verinin eşitlenmesi |
 
 ## Uygulamaları Resmî Mağazadan Yükleyin
@@ -47,9 +47,7 @@ Mağaza dışı uygulamalar (kırılmış, "ücretsiz premium") en yaygın **zar
 
 ## Her İzin Bir Sorudur
 
-![](gorseller/diagram-izinler.png){width=76%}
-
-## Üç Soru
+![](gorseller/diagram-izinler.png){width=92%}
 
 11\. haftadan hatırlayın: **gerekli mi, orantılı mı, ne zaman** erişecek?
 
@@ -59,6 +57,7 @@ Mağaza dışı uygulamalar (kırılmış, "ücretsiz premium") en yaygın **zar
 |:---|:---|:---|
 | Fener | Konum | **Orantısız** |
 | Not alma | Kişiler | **Orantısız** |
+| Fotoğraf düzenleme | Kamera | Gerekli |
 | Harita | Konum | Gerekli |
 | Oyun | Mikrofon | Genellikle gereksiz |
 
@@ -76,6 +75,12 @@ Mağaza dışı uygulamalar (kırılmış, "ücretsiz premium") en yaygın **zar
 - Yanlışlıkla silinen dosya **her yerden** silinir
 - Yanlış hesapla eşitlenirse veri karışır
 
+## Senkronizasyon ve Yedek
+
+![](gorseller/diagram-senkronizasyon.png){width=92%}
+
+Senkronizasyon eşitler; yedek ayrı bir kopya saklar.
+
 ## Senkronizasyon Yedek Değildir
 
 **Senkronizasyon:** aynı veriyi her yerde gösterme
@@ -85,6 +90,12 @@ Mağaza dışı uygulamalar (kırılmış, "ücretsiz premium") en yaygın **zar
 Bir dosyayı yanlışlıkla silip bütün cihazlardan silinmesi, aradaki farkı gösterir.
 
 **4. haftanın 3-2-1 kuralını hatırlayın.**
+
+## Senkronizasyon Ayarı
+
+![](gorseller/ekran-senkronizasyon-ayari.png){width=55%}
+
+Hangi verilerin eşitlendiğini ayarlardan görün; gereksiz eşitlemeyi kapatın.
 
 # Mobil Güvenlik
 
@@ -104,13 +115,13 @@ Telefon numaranız çoğu hesabınızın **kurtarma yolu**dur.
 
 Telefon ele geçirilirse birçok hesaba erişilebilir.
 
-Bu yüzden **ekran kilidi** ve **SIM PIN'i** açık olmalıdır.
+Bu yüzden **ekran kilidi** ve **SIM PIN'i** açık olmalıdır. Hesaplarınızda **iki adımlı doğrulamayı** da açık tutun (10. hafta).
 
 # Giyilebilir Teknolojiler
 
 ## Vücutta Taşınan Sensörler
 
-![](gorseller/diagram-giyilebilir.png){width=78%}
+![](gorseller/diagram-giyilebilir.png){width=92%}
 
 ## Hangi Veriler?
 
@@ -154,9 +165,15 @@ Okumadan kabul etmek, verinizin nereye gittiğini bilmemektir.
 
 Akıllı televizyon, priz, kamera, sesli asistan, termostat.
 
+![](gorseller/foto-guvenlik-kamerasi.jpg){width=26%} ![](gorseller/foto-hoparlor.jpg){width=30%}
+
 **Faydaları:** uzaktan kontrol, otomasyon, enerji tasarrufu, konfor.
 
-![](gorseller/foto-guvenlik-kamerasi.jpg){width=26%} ![](gorseller/foto-hoparlor.jpg){width=30%}
+## IoT Veri Akışı
+
+![](gorseller/diagram-iot-akis.png){width=92%}
+
+Cihazdan uygulamaya giden her adımda bir risk var.
 
 ## Riskler
 
@@ -164,7 +181,7 @@ Akıllı televizyon, priz, kamera, sesli asistan, termostat.
 |:---|:---|
 | Zayıf güvenlik | Varsayılan parola, güncellenmeyen yazılım |
 | Sürekli veri | Her cihaz veri toplar |
-| Ses kaydı | Asistanlar sürekli dinleme modunda |
+| Ses kaydı | Uyandırma sözcüğünü bekler; kayıt buluta gidebilir |
 | Kamera riski | Yanlış yapılandırma → dışarıdan izlenebilir |
 | Ağa giriş kapısı | Güvensiz cihaz ev ağına kapı olabilir |
 
@@ -180,10 +197,16 @@ Akıllı televizyon, priz, kamera, sesli asistan, termostat.
 
 - **Ekran süresi:** ne kadar zaman geçirdiğinizi bilin
 - **Bildirim yönetimi:** gereksizleri kapatın
-- **Kontrol araları:** telefonu elinize almadığınız zamanlar koyun
+- **Kontrol aralıkları:** belirli aralıklarla kontrol edin
 - **Uyku:** gece ekran kullanımı uykuyu etkiler
-- **Karşılaştırma tuzağı:** herkes en iyi hâlini paylaşır
+- **Karşılaştırma tuzağı:** herkes en iyi hâlini paylaşır; kendinizle karşılaştırın
 - **Çevrimdışı zaman** da planlanmalı
+
+## Ekran Süresi Raporu
+
+![](gorseller/ekran-sure-raporu.png){width=55%}
+
+Günlük ortalama sürenizi ve en çok kullandığınız uygulamaları görün.
 
 ## Teknoloji Ne İyi Ne Kötü
 
@@ -194,6 +217,8 @@ Aynı araç bir kişi için öğrenme, bir başkası için zaman kaybı olabilir
 # Toplumsal Etkiler
 
 ## Dijital Uçurum
+
+![](gorseller/diagram-dijital-ucurum.png){width=92%}
 
 1\. haftada söz ettiğimiz kavram: erişim, cihaz ve beceri bakımından eşitsizlik.
 
