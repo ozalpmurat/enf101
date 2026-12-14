@@ -174,10 +174,9 @@ jobs:
           HEDEF="$RUNNER_TEMP/paket/$VERSIYON"
           mkdir -p "$HEDEF"
 
-          # ornekler/ (Quarto başvuru belgeleri), KILAVUZ_*.pdf (hocalar için
-          # kurulum kılavuzu) ve YZ-video/ (ders dışı sunu çalışması) ders
-          # içeriği sayılmadığı için ZIP'e alınmaz
-          find . \( -path ./.git -o -path ./ornekler -o -path ./YZ-video \) -prune -o \
+          # ornekler/ (Quarto başvuru belgeleri) ve KILAVUZ_*.pdf (hocalar için
+          # kurulum kılavuzu) ders içeriği sayılmadığı için ZIP'e alınmaz
+          find . \( -path ./.git -o -path ./ornekler \) -prune -o \
             -name '*.pdf' ! -name 'KILAVUZ_*.pdf' -print \
             | sed 's|^\./||' | sort > /tmp/liste.txt
           echo "Toplanan PDF sayısı: $(wc -l < /tmp/liste.txt)"
