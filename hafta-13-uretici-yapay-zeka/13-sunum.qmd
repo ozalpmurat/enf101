@@ -22,13 +22,15 @@ format: beamer
 
 Yeni içerik üreten modellerdir: **metin, görsel, ses, video, kod**.
 
-| Tür | Ne üretir |
-|:---|:---|
-| Metin | Yazı, özet, liste |
-| Görsel | Fotoğraf, çizim |
-| Ses | Konuşma, müzik |
-| Video | Kısa video |
-| Kod | Program kodu |
+| Tür | Ne üretir | Örnek araç |
+|:---|:---|:---|
+| Metin | Yazı, özet, liste | ChatGPT, Llama |
+| Görsel | Fotoğraf, çizim | DALL-E, Stable Diffusion |
+| Ses | Konuşma, müzik | ElevenLabs, Piper |
+| Video | Kısa video | Sora, Runway |
+| Kod | Kısa program parçası | GitHub Copilot, Code Llama |
+
+Çoğu araç **sohbet arayüzüyle** çalışır: istemi yazarsınız, cevap aynı pencerede gelir. Açık kaynak seçenek (GPT4All, Ollama) kendi bilgisayarınızda çalışır; veri dışarı çıkmaz, ama cevaplar daha zayıftır.
 
 ## "Üretir" Demek, "Doğrudur" Demek Değildir
 
@@ -36,13 +38,13 @@ Akıcı ve düzgün bir metin, **doğru** olduğu anlamına gelmez.
 
 Bu modeller **inandırıcı** çıktı üretmek üzere eğitilmiştir; doğruluk ikinci plandadır.
 
-Geçen haftanın **yanılgı** konusu burada kritik hâle gelir.
+Model doğruyu aramaz; **bir sonraki kelimeyi tahmin eder**. Geçen haftanın **yanılgı** konusu burada kritik hâle gelir.
 
 # İstem Yazımı
 
 ## İstemin Kalitesi Sonucu Belirler
 
-![](gorseller/diagram-istem.png){width=78%}
+![](gorseller/diagram-istem.png){width=85%}
 
 ## İyi İstemin Bileşenleri
 
@@ -54,11 +56,23 @@ Geçen haftanın **yanılgı** konusu burada kritik hâle gelir.
 | **Uzunluk** | "En fazla 200 kelime" |
 | **Örnek** | "Şu tonda yaz: …" |
 
+## İstem Parçaları
+
+Tek cümle, beş bileşen.
+
+![](gorseller/diagram-istem-parcalari.png){width=80%}
+
+## Sohbet Penceresinde İstem
+
+Aynı istem, sohbet arayüzünde.
+
+![](gorseller/ekran-sohbet-istem.png){width=55%}
+
 ## Zayıf ve Güçlü İstem
 
-**Zayıf:** *"Bana ödev yaz."*
+**Zayıf:** *"Bana ödev yaz."* — bağlam, biçim, uzunluk ve örnek yok.
 
-**Güçlü:** *"Lise son sınıf öğrencisine bilgi güvenliğini anlatan bir metin için üç ana başlık öner. Her başlık tek cümle, madde madde."*
+**Güçlü:** *"Bilgi güvenliğini anlatan üç ana başlık öner. Hedef kitle, teknik bilgisi olmayan birinci sınıf öğrencileri. Madde madde yaz; her başlık en fazla 12 kelime olsun. Şu tonda yaz: 'Konuyu gündelik bir örnekle anlat.'"*
 
 ## Altı Kural
 
@@ -73,7 +87,7 @@ Geçen haftanın **yanılgı** konusu burada kritik hâle gelir.
 
 ## Zorunlu Bir Adım
 
-![](gorseller/diagram-dogrulama.png){width=78%}
+![](gorseller/diagram-dogrulama.png){width=90%}
 
 ## Dört Adım
 
@@ -91,6 +105,12 @@ Geçen haftanın **yanılgı** konusu burada kritik hâle gelir.
 
 Bunları **doğrulamadan kullanmayın.**
 
+## Kaynak Künyesini Doğrula
+
+Verdiği künyeyi aramada bulamıyorsanız kullanmayın.
+
+![](gorseller/ekran-kaynak-dogrulama.png){width=55%}
+
 # Akademik Dürüstlük
 
 ## Sınır Nerede?
@@ -102,6 +122,12 @@ Bunları **doğrulamadan kullanmayın.**
 | Kendi metnini düzeltmek | Uygun |
 | Ödevi baştan sona yazdırmak | Uygun değil |
 | Üretileni kendi çalışmanız gibi sunmak | **İntihal** |
+
+## Dürüstlük Sınırı
+
+Üç bölge: uygun, uygun değil, intihal.
+
+![](gorseller/diagram-durustluk-siniri.png){width=85%}
 
 ## En Önemli Uyarı
 
@@ -127,7 +153,7 @@ Bölümünüzün politikası olabilir; **kurallarınızı bilin**.
 - **Ödev/tez metninizin tamamı**
 
 ::: {.callout-warning}
-**Kişisel ve gizli veriyi araca yazmayın.** Kimlik numarası, sağlık bilgisi, müşteri verisi veya yayımlanmamış belge sohbete girmemelidir.
+**Kişisel ve gizli veriyi araca yazmayın.** Kimlik numarası, sağlık bilgisi, müşteri verisi veya yayımlanmamış belge sohbete girmemelidir; 11. haftadaki KVKK tanımı gereği bunlar kişisel veridir.
 :::
 
 ## Sorulacak Soru
@@ -136,7 +162,13 @@ Bir bilgiyi araca yazmadan önce:
 
 **"Bunun İnternet'e açık olması sorun yaratır mı?"**
 
-Yanıt "evet" ise yazmayın.
+Yanıt "evet" ise yazmayın. Örnek gerekiyorsa yer tutucu kullanın: **Ahmet Yılmaz → A. Y.**, şehir → **X**.
+
+## Araca Yazmadan Önce
+
+Dört sorudan birine "evet" ise yazmayın.
+
+![](gorseller/diagram-veri-karari.png){width=90%}
 
 # Yapay Zekâyı Kullanmak
 
@@ -150,7 +182,7 @@ Yanıt "evet" ise yazmayın.
 | Dil düzeltme | Kendi metninizi düzeltme |
 | Alıştırma | Soru üretip kendinizi sınama |
 | Yabancı dil | Metni basitleştirme |
-| Dağınık veriyi düzenleme | CSV'yi sütunlara ayırma, tutarsızlık bulma |
+| Dağınık veriyi düzenleme | CSV'yi sütunlara ayırma (8. haftadaki tablo verisi gibi) |
 
 ## Veri Verirken İki Kural
 
@@ -167,11 +199,17 @@ Kaydetmeden önce satır sayısını ve toplamları özgün dosyayla karşılaş
 
 **Pratik kural:** Önce kendiniz düşünün, sonra sorun.
 
+## Öğrenme Döngüsü
+
+Dört adım, sonra baştan.
+
+![](gorseller/diagram-ogrenme-dongusu.png){width=70%}
+
 # Kapanış
 
 ## Uygulama: Bir İstemi İyileştirin
 
-1. **Zayıf bir istem** yazın
+1. Bir konu seçin (ör. yapay zekâ ve gizlilik), **zayıf bir istem** yazın
 2. Aynı isteği **görev, bağlam, biçim, uzunluk, örnek** ekleyerek yeniden yazın
 3. İki cevabı **karşılaştırın**
 4. Bir olgusal bilgiyi **bağımsız kaynaktan doğrulayın**

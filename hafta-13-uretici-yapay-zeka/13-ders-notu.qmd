@@ -40,21 +40,27 @@ Yapay zekâyı iyi kullanmak, **iyi soru sormak** ve **çıktıyı doğrulamak**
 | **Görsel** | Fotoğraf, çizim | Sunu görseli, tasarım fikri |
 | **Ses** | Konuşma, müzik | Seslendirme |
 | **Video** | Kısa video, animasyon | Tanıtım materyali |
-| **Kod** | Program kodu | Öğrenme, hata ayıklama |
+| **Kod** | Kısa program parçası | Bir örneği adım adım anlamak |
 
 ::: {.callout-warning}
 ## "Üretir" Demek, "Doğrudur" Demek Değildir
 
 Bir metnin akıcı ve düzgün olması, doğru olduğu anlamına gelmez. Üretici modeller **inandırıcı görünen** çıktı üretmek üzere eğitilmiştir; doğruluk ikinci plandadır.
 
-Geçen hafta gördüğümüz **yanılgı** sorunu burada en kritik hâline gelir.
+12\. haftada gördüğümüz gibi model **doğruyu aramaz; bir sonraki kelimeyi tahmin eder**. Akıcı görünen cümle, bu tahminin sonucudur. Geçen hafta gördüğümüz **yanılgı** sorunu burada en kritik hâline gelir.
 :::
+
+## Araç türleri
+
+Üretici araçlar çoğunlukla **sohbet arayüzü** üzerinden kullanılır: bir kutuya isteminizi yazarsınız, cevap aynı pencerede gelir; metin, özet ve çeviri işleri bu yolla yapılır. Görsel üretmek için ayrı araçlar, uzun belgeleri özetlemek için belge yükleyip özet çıkaran araçlar vardır.
+
+Ortam seçimi size kalır: çevrimiçi ücretsiz bir hizmet (ör. ChatGPT, Gemini, Copilot) kurulum istemez; açık kaynak bir sohbet uygulaması (ör. GPT4All, Ollama) kendi bilgisayarınızda çalışır ve veri dışarı çıkmaz — ama küçük modeller oldukları için cevapları daha zayıftır. Bu fark, ilerideki gizlilik bölümünün de temelidir.
 
 # İstem (Prompt) Yazımı
 
 **İstem**, yapay zekâya verdiğiniz talimattır. Kalitesi, sonucun kalitesini belirler.
 
-![İstem yazımı](gorseller/diagram-istem.png){width=80%}
+![Zayıf ve güçlü istem](gorseller/diagram-istem.png){width=76%}
 
 ## İyi bir istemin bileşenleri
 
@@ -66,11 +72,15 @@ Geçen hafta gördüğümüz **yanılgı** sorunu burada en kritik hâline gelir
 | **Uzunluk** | Ne kadar ayrıntı | "En fazla 200 kelime" |
 | **Örnek** | Beklentiyi gösterir | "Şu tonda yaz: …" |
 
+![Beş bileşenin tek bir istemdeki karşılığı](gorseller/diagram-istem-parcalari.png){width=75%}
+
+![Sohbet penceresinde güçlü istem ve cevabı](gorseller/ekran-sohbet-istem.png){width=55%}
+
 ## Zayıf ve güçlü istem
 
-**Zayıf:** *"Bana ödev yaz."* — Görev belirsiz, bağlam yok, biçim yok.
+**Zayıf:** *"Bana ödev yaz."* — Görev belirsiz; bağlam, biçim, uzunluk ve örnek yok.
 
-**Güçlü:** *"Lise son sınıf öğrencisine bilgi güvenliğini anlatan bir metin için üç ana başlık öner. Her başlık tek cümle olsun, madde madde yaz."*
+**Güçlü:** *"Bilgi güvenliğini anlatan üç ana başlık öner. Hedef kitle, teknik bilgisi olmayan birinci sınıf öğrencileri. Madde madde yaz; her başlık en fazla 12 kelime olsun. Şu tonda yaz: 'Konuyu gündelik bir örnekle anlat.'"*
 
 ::: {.callout-tip}
 ## İstem yazımının altı kuralı
@@ -83,11 +93,13 @@ Geçen hafta gördüğümüz **yanılgı** sorunu burada en kritik hâline gelir
 6. **Yineleyin.** İlk cevap iyi değilse düzeltme isteyin: "daha kısa", "daha resmî" gibi.
 :::
 
+
+
 # Çıktıyı Doğrulama
 
 Yapay zekâ çıktısını kullanmadan önce doğrulamak **zorunludur**. Bu, güvensizlik değil, doğru kullanımdır.
 
-![Yapay zekâ çıktısını doğrulama](gorseller/diagram-dogrulama.png){width=80%}
+![Yapay zekâ çıktısını doğrulamanın dört adımı](gorseller/diagram-dogrulama.png){width=76%}
 
 ## Dört adım
 
@@ -109,6 +121,8 @@ Yapay zekâ çıktısını kullanmadan önce doğrulamak **zorunludur**. Bu, gü
 Bu bilgileri **hiçbir zaman** doğrulamadan kullanmayın.
 :::
 
+![Modelin verdiği künye ile aramada bulunamayan künye](gorseller/ekran-kaynak-dogrulama.png){width=55%}
+
 # Akademik Dürüstlük
 
 Bu bölüm, bu haftanın en önemli kısmıdır.
@@ -125,10 +139,12 @@ Bu bölüm, bu haftanın en önemli kısmıdır.
 | Üretilen metni kendi çalışmanız gibi teslim etmek | **İntihal** |
 | Kaynak göstermeden çeviri yaptırmak | Uygun değil |
 
+![Dürüstlük sınırı: uygun, uygun değil, intihal](gorseller/diagram-durustluk-siniri.png){width=78%}
+
 ::: {.callout-warning}
 ## Yapay zekâ metnini kendi çalışmanız gibi sunmak intihaldir
 
-Bir metni yapay zekâya yazdırıp kendi adınıza teslim etmek, 7. haftada gördüğümüz **intihal** tanımına girer — üstelik kaynak da gösterilemez.
+Bir metni yapay zekâya yazdırıp kendi adınıza teslim etmek, 7\. haftada gördüğümüz **intihal** tanımına girer — üstelik kaynak da gösterilemez.
 
 **Kurallarınızı bilin.** Bölümünüzün veya dersinizin yapay zekâ kullanımına ilişkin politikası olabilir. Kullanım izinliyse bile **nasıl kullandığınızı belirtmeniz** gerekebilir.
 :::
@@ -156,6 +172,12 @@ Yapay zekâ araçlarına yazdığınız her şey, hizmetin koşullarına bağlı
 **Kural:** Bir belgeyi ya da bilgiyi yapay zekâ aracına yazmadan önce şu soruyu sorun — *"Bunun İnternet'e açık olması sorun yaratır mı?"*
 :::
 
+## Yer tutucu ve anonimleştirme
+
+Örnek gerekiyorsa **gerçek bilgiyi yazmayın**; yer tutucu kullanın: "Ahmet Yılmaz" → "A. Y.", şehir → "X". 11\. haftadaki **KVKK** tanımı gereği, bir bilgi sizi ya da başkasını tanınabilir kılıyorsa kişisel veridir ve araca yazılmamalıdır.
+
+![Araca bilgi yazmadan önce dört soru](gorseller/diagram-veri-karari.png){width=76%}
+
 # Yapay Zekâyı Araç Olarak Kullanmak
 
 Doğru kullanıldığında yapay zekâ, öğrenmeyi hızlandıran bir araçtır:
@@ -168,7 +190,7 @@ Doğru kullanıldığında yapay zekâ, öğrenmeyi hızlandıran bir araçtır:
 | **Dil düzeltme** | Kendi yazdığınız metni düzeltmek |
 | **Alıştırma** | Soru üretmesini isteyip kendinizi sınamak |
 | **Yabancı dil** | Metni okuma düzeyinize göre basitleştirmek |
-| **Dağınık veriyi düzenleme** | CSV gibi metin tabanlı veriyi sütunlara ayırmak, tutarsızlıkları bulmak |
+| **Dağınık veriyi düzenleme** | 8\. haftadaki hesap tablosu verisi gibi CSV metnini sütunlara ayırmak, tutarsızlıkları bulmak |
 
 ::: {.callout-warning}
 ## Yapay zekâya veri verirken iki kural
@@ -188,11 +210,13 @@ Doğru kullanıldığında yapay zekâ, öğrenmeyi hızlandıran bir araçtır:
 **Pratik kural:** Yapay zekâyı **cevap makinesi** gibi değil, **çalışma arkadaşı** gibi kullanın. Önce kendiniz düşünün, sonra sorun.
 :::
 
+![Öğrenme döngüsü: düşün, yaz, doğrula, kendi cümlelerinle yaz](gorseller/diagram-ogrenme-dongusu.png){width=58%}
+
 # Uygulama: Bir İstemi İyileştirin
 
 ## Adım 1 — Zayıf bir istem yazın
 
-Bir konuda çok kısa ve belirsiz bir istem yazın (örneğin "bana X konusunu anlat").
+Bir konu seçin (örneğin "yapay zekâ ve gizlilik") ve çok kısa, belirsiz bir istem yazın: "Bana bu konuyu anlat."
 
 ## Adım 2 — İstemi güçlendirin
 
@@ -219,11 +243,12 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâ araçlarını bilinçli
 # Özet
 
 - **Üretici yapay zekâ** yeni içerik üretir: metin, görsel, ses, video, kod.
+- **Araç türleri:** sohbet arayüzü metni; görsel ve belge özeti için ayrı araçlar.
 - **İstem** kalitesi sonucu belirler: görev, bağlam, biçim, uzunluk ve örnek bileşenleri.
-- **Doğrulama zorunludur:** kaynak isteyin, bağımsız kaynakla karşılaştırın, sayı ve tarihleri kontrol edin, kendi cümlelerinizle yazın.
-- **Akademik dürüstlük:** öğrenmek için kullanmak uygundur; ödevi yazdırıp kendi çalışmanız gibi sunmak **intihaldir**.
-- **Gizlilik:** kişisel veri, başkasının bilgisi, kurumsal belge ve parola yapay zekâ araçlarına verilmemelidir.
-- Yapay zekâyı **cevap makinesi** değil, **çalışma arkadaşı** olarak kullanın: önce kendiniz düşünün.
+- **Doğrulama:** kaynak iste, bağımsız kaynakla karşılaştır, sayı–tarihi kontrol et, kendin yaz.
+- **Akademik dürüstlük:** öğrenmek için kullanmak uygun; ödevi yazdırıp kendi işiniz gibi sunmak **intihaldir**.
+- **Gizlilik:** kişisel veri, başkasının bilgisi, kurumsal belge ve parola araca verilmemelidir.
+- **Cevap makinesi değil, çalışma arkadaşı:** önce kendiniz düşünün.
 
 # Kendini Sınama Soruları
 
@@ -243,4 +268,4 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâ araçlarını bilinçli
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — kişisel verilerin korunması. (kvkk.gov.tr)
 - **Kullandığınız yapay zekâ aracının gizlilik koşulları** — verilerinizin nasıl kullanıldığı.
 
-Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
+**Görsel kaynakları:** Bu haftanın şemaları bu ders için hazırlanmıştır; iki ekran görüntüsü için yer tutucu bırakılmıştır, görüntüleri kullanıcı ekleyecektir. Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
