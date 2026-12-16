@@ -122,7 +122,7 @@ Solda kuralları insan yazar; sağda kuralı **örneklerden model çıkarır**. 
 
 Bu derste ayrıntılı ele alacağımız **denetimli** öğrenmedir; az sonra nasıl işlediğini göreceğiz.
 
-## Gerçek Nöronlardan Esinlenme
+## Yapay Sinir Ağının İlhamı: Beyin Sinir Ağı
 
 ::: {.columns}
 ::: {.column width="48%"}
@@ -132,12 +132,27 @@ Bu derste ayrıntılı ele alacağımız **denetimli** öğrenmedir; az sonra na
 :::
 ::: {.column width="52%"}
 
-Beyindeki nöronlar birbirine bağlı bir **ağ** kurar. Yapay sinir ağları bu fikirden esinlenir; **birebir kopyası değildir**.
+Beyindeki nöronlar birbirine bağlı bir **ağ** kurar. Yapay sinir ağları bu **gerçek beyin sinir ağından esinlenir**; birebir kopyası değildir.
 
 ```{=latex}
-{\tiny Görsel: Easy-Peasy.ai, CC BY 4.0}
+\vspace{0.15cm}
+{\small
+\begin{tabular}{@{}lr@{}}
+\hline
+Tür & Nöron sayısı (yaklaşık) \\
+\hline
+İnsan & 86 milyar \\
+Şempanze & 28 milyar \\
+Fare & 71 milyon \\
+\hline
+\end{tabular}}
 ```
 
+```{=latex}
+\vspace{0.15cm}
+{\tiny Kaynak: Herculano-Houzel (2009; 2012); Herculano-Houzel ve ark. (2006). Şempanze değeri tahmindir.}\\[-0.15cm]
+{\tiny Görsel: Easy-Peasy.ai, CC BY 4.0}
+```
 :::
 :::
 
@@ -161,7 +176,7 @@ Bu yüzden büyük modeller veri merkezlerinde eğitilir; telefonunuzdaki model 
 ![](gorseller/diagram-yz-akis.png){width=80%}
 
 - **Eğitim:** Etiketli veri, model ve tahmin adımlarından oluşan, hata azaltma döngüsüyle tekrarlanan süreç.
-- **Çıkarım:** Eğitilmiş model, yeni bir örneği sınıflandırır.
+- **Çıkarım:** Eğitilmiş model, yeni bir örneğe çıktı üretir — sınıflandırır ya da tahmin eder.
 
 # Donanım ve Veri
 
