@@ -66,9 +66,9 @@ E) Kaynakların hepsi 2020 sonrası olduğu için
 
 **6.** Aşağıdaki kullanımlardan hangisi akademik dürüstlük açısından uygundur?\
 A) Anlamadığınız bir konuyu yapay zekâya sorup öğrenmek\
-B) Ödevi baştan sona yapay zekâya yazdırıp teslim etmek\
+B) Ödevi baştan sona yapay zekâya hazırlatıp teslim etmek\
 C) Üretilen metni kendi çalışmanız gibi sunmak\
-D) Kaynak göstermeden çeviri yaptırmak\
+D) Çeviri becerisini ölçen bir ödevi yapay zekâya yaptırmak\
 E) Yapay zekâdan aldığınız metni doğrudan sunuya koymak
 
 **7.** Aşağıdakilerden hangisi yapay zekâ aracına yazılmamalıdır?\
@@ -85,7 +85,7 @@ C) Yalnızca İngilizce bilerek\
 D) Uzun metinler üreterek\
 E) Cevabı düşünmeden alındığında öğrenmeyi engelleyerek
 
-**9.** Yapay zekâ ile üretilmiş bir metni kendi çalışmanız gibi teslim etmek intihal sayılır. *(Doğru / Yanlış)*\
+**9.** Yapay zekâ ile üretilmiş bir metni kendi çalışmanız gibi teslim etmek akademik dürüstlük ihlali sayılır. *(Doğru / Yanlış)*\
 (   ) Doğru        (   ) Yanlış
 
 **10.** Yapay zekâdan alınan cevabın akıcı ve düzgün olması, doğru olduğunu gösterir. *(Doğru / Yanlış)*\
@@ -102,10 +102,10 @@ E) Cevabı düşünmeden alındığında öğrenmeyi engelleyerek
 | 3 | D | İyi bir istemde görev, bağlam, biçim, uzunluk ve örnek bulunur; aracın markası istemin bileşeni değildir. |
 | 4 | E | Dört adımın ilki E seçeneğindedir: çıktının kaynağını sormak. Kaynağı bağımsız bir kaynakla karşılaştırmak ikinci adımdır; verilen kaynağın da uydurma olabileceği unutulmamalıdır. |
 | 5 | B | Model, olmayan bir kitap veya makaleyi gerçekmiş gibi sunabilir; bu yüzden kaynak künyesi mutlaka doğrulanmalıdır. |
-| 6 | A | Yapay zekâyı öğrenme amacıyla kullanmak uygundur. Diğer dört seçenek intihal kapsamına girer. |
+| 6 | A | Yapay zekâyı öğrenme amacıyla kullanmak uygundur. B, C ve E kendi emeği olmayanı kendi işi gibi sunmak olduğundan akademik dürüstlük ihlalidir; D ise ödevi yapay zekâya yaptırmak uygun olmadığından yanlıştır. |
 | 7 | C | Başkasına ait kişisel veriler gizlilik ihlali oluşturur; araca yazılmamalıdır. |
 | 8 | E | Doğru gerekçe E seçeneğindedir: cevabı düşünmeden olduğu gibi almak, öğrenmeyi kolaylaştırmak yerine engeller. |
-| 9 | Doğru | Başkasının (bu durumda bir aracın) ürettiği metni kendi çalışması gibi sunmak intihaldir. |
+| 9 | Doğru | Kendi emeği olmayan metni kendi çalışmanız gibi sunmak akademik dürüstlüğe aykırıdır; kurallara göre intihal veya başka bir akademik ihlal olarak değerlendirilir. |
 | 10 | Yanlış | Modeller inandırıcı çıktı üretmek üzere eğitilir; akıcılık doğruluk anlamına gelmez. |
 
 ::: {.callout-tip}

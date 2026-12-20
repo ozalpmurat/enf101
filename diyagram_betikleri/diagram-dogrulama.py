@@ -20,16 +20,16 @@ ZEMIN = "#EDF2F9"
 GRI = "#595959"
 
 plt.rcParams["font.family"] = "DejaVu Sans"
-G, Y = 12.2, 4.3
-KUTU_W, KUTU_H = 2.75, 2.05
-BOSLUK = 0.30
-SOL_X = 0.15
+G, Y = 12.2, 3.05
+KUTU_W, KUTU_H = 2.55, 2.05
+BOSLUK = 0.55
+SOL_X = 0.20
 KUTU_Y = 0.30
 OK_Y = KUTU_Y + KUTU_H / 2
 
 ADIMLAR = [
     ("Kaynak\niste", "verdiği kaynak da\nuydurma olabilir"),
-    ("Bağımsız\nkaynakla\nkarşılaştır", "kitap, kurum sitesi,\nveri tabanı"),
+    ("Bağımsız\nkaynakla\nkarşılaştır", "kitap, kurum,\nveri tabanı"),
     ("Sayı ve\ntarihleri\nkontrol et", "rakam, tarih, isim"),
     ("Kendi\ncümlelerinle\nyeniden yaz", "hem öğrenir hem\nsahiplenir"),
 ]
@@ -73,8 +73,8 @@ for i, (baslik, alt) in enumerate(ADIMLAR):
     if i < len(ADIMLAR) - 1:
         ax.add_patch(FancyArrowPatch((x + KUTU_W + 0.05, OK_Y),
                      (x + KUTU_W + BOSLUK - 0.05, OK_Y),
-                     arrowstyle="-|>", mutation_scale=12,
-                     linewidth=1.3, color=MAVI, zorder=1))
+                     arrowstyle="-|>", mutation_scale=14,
+                     linewidth=1.5, color=MAVI, zorder=1))
 
 if "--kontrol" in sys.argv:
     sorun = 0

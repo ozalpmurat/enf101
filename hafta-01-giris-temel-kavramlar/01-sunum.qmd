@@ -10,7 +10,7 @@ format: beamer
 - **Değerlendirme ölçütleri** ve ağırlıkları **ÖBS** üzerinden görülebilir.
 - **Yoklama** alınır; **devamsızlık** takibi ÖBS'den izlenir.
 - Her hafta **üç PDF** paylaşılır: **ders notu**, **sunu**, **alıştırma**. Sınavlar için bunların dışında kaynak gerekmez.
-- **Sınava hazırlık:** Ders notlarını ücretsiz **Google NotebookLM**'e yükleyerek çalışabilirsiniz — sesli podcast, çalışma soruları, çalışma kartları.
+- **Sınava hazırlık:** Ders notlarını ücretsiz **Google Gemini Notebook**'a yükleyerek çalışabilirsiniz — sesli podcast, çalışma soruları, çalışma kartları.
 - **Canlı dersler** sonradan **kayıttan** izlenebilir.
 - **Başarı notu:** ara sınav (vize), **kısa sınav** ve **dönem sonu sınavı (final)** notlarının **ortalaması**; haftalık **alıştırmalar** notla değerlendirilmez.
 

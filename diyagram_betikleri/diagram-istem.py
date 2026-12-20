@@ -31,8 +31,7 @@ ZAYIF_SOZ = '"Bana ödev yaz."'
 ZAYIF_ALT = ["Görev belirsiz", "Bağlam yok", "Biçim, uzunluk, örnek yok"]
 GUCLU = ("Bilgi güvenliğini anlatan üç ana başlık öner. Hedef kitle, teknik "
          "bilgisi olmayan birinci sınıf öğrencileri. Madde madde yaz; her "
-         "başlık en fazla 12 kelime olsun. Şu tonda yaz: 'Konuyu gündelik bir "
-         "örnekle anlat.'")
+         "başlık en fazla 12 kelime olsun. Şu tonda yaz: 'sıcak ve öğretici'.")
 
 
 def olc(fig, ax, metin, fs, bold=False):

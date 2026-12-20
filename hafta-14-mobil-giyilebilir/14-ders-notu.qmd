@@ -40,12 +40,14 @@ Mobil cihazlar hayatımızı kolaylaştırır ama sürekli **veri toplar**. Bili
 
 **Uygulama ekosistemi**, bir mobil işletim sistemi etrafında oluşan uygulama mağazası, geliştirici topluluğu ve hizmetler bütünüdür. Android birden çok üreticinin cihazında, iOS ise tek üreticinin cihazında çalışır; bu yüzden iki ekosistem açıklık ve denetim bakımından farklıdır.
 
+::: {tbl-colwidths="[24,76]"}
 | Kavram | Anlamı |
 |:---|:---|
 | Uygulama mağazası | Uygulamaların indirildiği resmî kanal |
 | Mağaza dışı kurulum | Güvenlik riski taşır; önerilmez |
 | Ekosistem | Uygulama mağazası, geliştiriciler ve hizmetlerin oluşturduğu bütün |
 | Senkronizasyon | Cihazlar arasında verinin eşitlenmesi |
+:::
 
 ::: {.callout-warning}
 ## Uygulamaları resmî mağazadan yükleyin
@@ -132,6 +134,7 @@ Bu yüzden telefonunuzda **ekran kilidi** ve **SIM kart PIN'i** açık olmalıd�
 
 ## Hangi veriler toplanır?
 
+::: {tbl-colwidths="[28,72]"}
 | Sensör | Topladığı veri |
 |:---|:---|
 | Hareket (ivmeölçer) | Adım sayısı, aktivite, uyku |
@@ -140,6 +143,7 @@ Bu yüzden telefonunuzda **ekran kilidi** ve **SIM kart PIN'i** açık olmalıd�
 | Konum (GPS) | Rota, hız, gidilen yerler |
 | Mikrofon | Ses, ortam bilgisi |
 | Cilt sıcaklığı | Sıcaklık değişimleri |
+:::
 
 Bu veriler, tek başına önemsiz görünse de bir araya geldiklerinde **çok ayrıntılı bir sağlık ve davranış profili** oluşturur.
 
@@ -196,6 +200,7 @@ IoT cihazları İnternet'e bağlanır ve sürekli veri toplar.
 
 ## Riskleri
 
+::: {tbl-colwidths="[23,77]"}
 | Risk | Ne demek |
 |:---|:---|
 | **Zayıf güvenlik** | Bu cihazlar genellikle varsayılan parolayla gelir ve güncellenmez |
@@ -203,6 +208,7 @@ IoT cihazları İnternet'e bağlanır ve sürekli veri toplar.
 | **Ses kaydı** | Sesli asistanlar bir uyandırma sözcüğünü bekler; kayıtlar buluta gidebilir |
 | **Kamera riski** | Güvenlik kameraları yanlış yapılandırılırsa dışarıdan izlenebilir |
 | **Ağa giriş kapısı** | Güvensiz bir cihaz, ev ağınıza giriş kapısı olabilir |
+:::
 
 ::: {.callout-tip}
 ## Akıllı cihazlar için üç kural
@@ -243,6 +249,7 @@ Bu dersin amacı da buydu: teknolojiyi **bilinçli** kullanmanızı sağlayacak 
 
 ## Diğer alanlar
 
+::: {tbl-colwidths="[21.5,78.5]"}
 | Alan | Etki |
 |:---|:---|
 | **Çalışma hayatı** | Uzaktan çalışma yaygınlaştı; bazı işler dönüştü, bazı beceriler değer kazandı |
@@ -251,6 +258,7 @@ Bu dersin amacı da buydu: teknolojiyi **bilinçli** kullanmanızı sağlayacak 
 | **İletişim** | Hızlı ama yüzeysel iletişim; bilgi kirliliği ve yankı odaları |
 | **Toplumsal katılım** | Erişimi olanlar katılıyor; olmayanlar geride kalıyor |
 | **Otomasyon** | Rutin işler makineye geçiyor; yeni beceriler gerekiyor |
+:::
 
 Bu etkilerin hepsi aynı anda hem olumlu hem olumsuz yön içerir. Bu dersin amacı size kesin cevaplar vermek değil; **bu soruları sorabilecek** bir bakış kazandırmaktı.
 

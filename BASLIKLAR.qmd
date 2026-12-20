@@ -366,24 +366,20 @@ format:
 - Giriş
 - Bu Haftanın Öğrenme Çıktıları
 - Üretici Yapay Zekâ Nedir?
-  - Araç türleri
+  - Sınıflandırmaz, Üretir
+  - Üretici Yapay Zekânın çıktı türleri
+  - Üretici Yapay Zekâ araç türleri
+  - Belgeye dayalı çalışma: Gemini Notebook
 - İstem (Prompt) Yazımı
-  - İyi bir istemin bileşenleri
-  - Zayıf ve güçlü istem
 - Çıktıyı Doğrulama
-  - Dört adım
 - Akademik Dürüstlük
   - Sınır nerede?
   - Dürüst kullanım
 - Gizlilik: Araca Ne Verilmez
-  - Yer tutucu ve anonimleştirme
-- Yapay Zekâyı Araç Olarak Kullanmak
+- Yapay Zekâya İş Yaptırmak
+  - Araç kullanan yapay zekâ: ajan
+  - Öğrenmeyi kolaylaştırır mı, zorlaştırır mı?
 - Uygulama: Bir İstemi İyileştirin
-  - Adım 1 — Zayıf bir istem yazın
-  - Adım 2 — İstemi güçlendirin
-  - Adım 3 — İki cevabı karşılaştırın
-  - Adım 4 — Bir çıktıyı doğrulayın
-  - Adım 5 — Dürüstlük sınırını yazın
 - Özet
 - Kendini Sınama Soruları
 - Kaynaklar
