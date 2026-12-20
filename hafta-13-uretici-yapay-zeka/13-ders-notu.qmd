@@ -6,19 +6,20 @@ format:
     toc: true
     toc-depth: 2
     number-sections: true
-    include-in-header: ../tema/notlar-hafta.tex
+    include-in-header:
+      - ../tema/notlar-hafta.tex
+      - ../tema/tablo-renk.tex
 ---
 
 # Giriş
 
 Geçen hafta yapay zekânın ne olduğunu ve sınırlarını öğrendik. Bu hafta **kullanma** pratiğine geçiyoruz: bu araçlardan nasıl verim alınır, çıktıları nasıl doğrulanır ve akademik hayatta nasıl **dürüstçe** kullanılır.
-
 Temel yaklaşım şu: yapay zekâ, sizin yerinize düşünen bir varlık değil, **yanınızda çalışan bir araçtır**. Onu nasıl kullandığınız, sonucun kalitesini belirler.
 
 ::: {.callout-note}
 ## Bu haftanın temel fikri
 
-Yapay zekâyı iyi kullanmak, **iyi soru sormak** ve **çıktıyı doğrulamak** demektir. İkisi birlikte yapılmadığında araç zarar verir.
+Yapay zekâyı iyi kullanmak; **iyi soru sormak** ve **çıktıyı doğrulamak** demektir. İyi sorulmamış bir isteme genel bir cevap gelir; doğrulanmamış bir cevaptaki yanlış bilgi ya da uydurma kaynak, çalışmanıza zarar verebilir.
 :::
 
 # Bu Haftanın Öğrenme Çıktıları
@@ -32,76 +33,116 @@ Yapay zekâyı iyi kullanmak, **iyi soru sormak** ve **çıktıyı doğrulamak**
 
 # Üretici Yapay Zekâ Nedir?
 
-**Üretici yapay zekâ**, yeni içerik üreten modellerdir: metin, görsel, ses, video, kod. Diğer yapay zekâ uygulamalarından farkı, **sınıflandırmak veya tahmin etmek yerine üretmesidir**.
+## Sınıflandırmaz, Üretir
 
-| Tür | Ne üretir | Kullanım örneği |
-|:---|:---|:---|
-| **Metin** | Yazı, özet, liste | Taslak yazma, özetleme |
-| **Görsel** | Fotoğraf, çizim | Sunu görseli, tasarım fikri |
-| **Ses** | Konuşma, müzik | Seslendirme |
-| **Video** | Kısa video, animasyon | Tanıtım materyali |
-| **Kod** | Kısa program parçası | Bir örneği adım adım anlamak |
+**Üretici yapay zekâ** (generative artificial intelligence), yeni içerik üreten modellerdir: metin, görsel, ses, video, kod, sunu. Diğer yapay zekâ uygulamalarından farkı, **sınıflandırmak veya tahmin etmek yerine üretmesidir**. 12\. haftada gördüğümüz gibi model, veriden öğrenilen desenleri kullanarak çıktı üretir.
+
+```{=latex}
+\needspace{8\baselineskip}
+```
+
+::: {tbl-colwidths="[38,62]"}
+| Uygulama | Ne yapar |
+|:---|:---|
+| **Spam filtresi** | Sınıflandırır: e-postayı "spam" ya da "değil" diye ayırır |
+| **Navigasyon ve öneri sistemi** | Tahmin eder: trafik süresini ya da sıradaki videoyu |
+| **Üretici yapay zekâ** | Üretir: yeni bir metin, görsel ya da ses taslağı oluşturur |
+:::
+
+Aynı istem her seferinde aynı cevabı vermeyebilir; bu modeller **olasılıkla** üretir.
 
 ::: {.callout-warning}
 ## "Üretir" Demek, "Doğrudur" Demek Değildir
 
-Bir metnin akıcı ve düzgün olması, doğru olduğu anlamına gelmez. Üretici modeller **inandırıcı görünen** çıktı üretmek üzere eğitilmiştir; doğruluk ikinci plandadır.
+Bir metnin akıcı ve düzgün olması, doğru olduğu anlamına gelmez. Üretici modeller **inandırıcı görünen** çıktı üretmek üzere eğitilmiştir; doğruluğu ise garanti edilmez.
 
-12\. haftada gördüğümüz gibi model **doğruyu aramaz; bir sonraki kelimeyi tahmin eder**. Akıcı görünen cümle, bu tahminin sonucudur. Geçen hafta gördüğümüz **yanılgı** sorunu burada en kritik hâline gelir.
+12\. haftada gördüğümüz gibi model **doğruyu aramaz; bir sonraki kelimeyi tahmin eder**. Bu yüzden **yanılgı** sorunu, bu araçlarla içerik üretirken daha da önemlidir: inandırıcı görünen metin, yanlış bilgiyi fark etmeyi zorlaştırır.
 :::
 
-## Araç türleri
+## Üretici Yapay Zekânın çıktı türleri
 
-Üretici araçlar çoğunlukla **sohbet arayüzü** üzerinden kullanılır: bir kutuya isteminizi yazarsınız, cevap aynı pencerede gelir; metin, özet ve çeviri işleri bu yolla yapılır. Görsel üretmek için ayrı araçlar, uzun belgeleri özetlemek için belge yükleyip özet çıkaran araçlar vardır.
+```{=latex}
+\needspace{10\baselineskip}
+```
 
-Ortam seçimi size kalır: çevrimiçi ücretsiz bir hizmet (ör. ChatGPT, Gemini, Copilot) kurulum istemez; açık kaynak bir sohbet uygulaması (ör. GPT4All, Ollama) kendi bilgisayarınızda çalışır ve veri dışarı çıkmaz — ama küçük modeller oldukları için cevapları daha zayıftır. Bu fark, ilerideki gizlilik bölümünün de temelidir.
+```{=latex}
+\begin{center}
+\small
+\renewcommand{\arraystretch}{1.15}%
+\setlength{\tabcolsep}{4pt}%
+\begin{tabular}{@{}>{\raggedright\arraybackslash}m{0.15\linewidth}>{\raggedright\arraybackslash}m{0.35\linewidth}>{\raggedright\arraybackslash}m{0.45\linewidth}@{}}
+\hline
+\textbf{Tür} & \textbf{Ne üretir} & \textbf{Örnek araç} \\
+\hline
+\rowcolor{lightbg} \textbf{Metin ve kod} & Yazı, özet, liste; kısa program parçası, diyagram & ChatGPT, Gemini, DeepSeek, Gemini Notebook, GitHub Copilot \\
+\hline
+\textbf{Görsel} & Fotoğraf, çizim & DALL-E, Stable Diffusion, Napkin \\
+\hline
+\rowcolor{lightbg} \textbf{Ses} & Konuşma, müzik, şarkı & ElevenLabs, Suno, Piper \\
+\hline
+\textbf{Video} & Kısa video, animasyon & Sora, Runway \\
+\hline
+\rowcolor{lightbg} \textbf{Sunu} & Slayt, taslak & Gamma \\
+\hline
+\end{tabular}
+\end{center}
+```
+
+Aynı araç birden çok türde üretebilir; her türün istemini yine siz yazarsınız: görsel için "bir ders afişi tasarla", ses için "şu metni seslendir", video için "kısa bir tanıtım videosu", diyagram için "şu süreci adım adım şemalaştır" gibi.
+
+## Üretici Yapay Zekâ araç türleri
+
+Üretici araçlar çoğunlukla **sohbet arayüzü** üzerinden kullanılır: bir kutuya isteminizi yazarsınız, cevap aynı pencerede gelir. Metin yazma, özetleme ve çeviri gibi işler bu yolla yapılır. Görsel, ses, video ve sunu üretmek için ayrı araçlar; uzun bir belgeye dayalı soru sormak için de belgeyi yükleyip kaynağıyla cevap veren araçlar vardır.
+
+Ortam seçimi size kalır: çevrimiçi ücretsiz hizmetler kurulum istemez, çünkü iyi modeller genellikle çok büyük olduğundan sunucularda çalıştırılır. Açık kaynak modeller kendi bilgisayarınızda da çalıştırılabilir; böylece veri dışarı çıkmaz. Ancak bilgisayarınıza sığacak kadar küçük modeller genellikle büyük modellerin başarısına ulaşamaz. Bu fark, gizlilik bölümünün de temelidir. Hangi işe hangi seçenek uygun:
+
+```{=latex}
+\needspace{4\baselineskip}
+```
+
+- **Deneme ve öğrenme** → ücretsiz çevrimiçi araç
+- **Zor iş** → güçlü model
+- **Gizli veri** → yerel ya da kurumsal ortam
+
+## Belgeye dayalı çalışma: Gemini Notebook
+
+Gemini Notebook (eski adı NotebookLM), Google'ın çevrimiçi bir aracıdır; ücretsiz sürümü vardır (ücretli planlarda limitler daha yüksektir). Genel bir sohbet botu eğitildiği verilerden cevap verir. Gemini Notebook gibi belgeye dayalı araçlara önce kendi kaynaklarınızı (ders notu, PDF, makale) yüklersiniz; araç yalnızca bu kaynaklardan cevap verir ve cevabın hangi kaynaktan geldiğini gösterir.
+
+Sınav hazırlığında ders notlarınızı yükleyip "bu belgede anlatılan X nedir?" diye sorabilirsiniz. Yüklenen kaynaklardan yalnızca soru-cevap değil; **çalışma rehberi**, **bilgi kartları**, **pratik sınav soruları** (cevap anahtarı ve kaynak gösterimiyle), **zihin haritası**, **sunu/slayt taslağı** ve **sesli özet** de üretebilirsiniz.
+
+![Gemini Notebook: yüklenen kaynaklardan özet ve sorular üretirken; sağda Studio seçenekleri.](gorseller/ekran-gemini-notebook.png){width=85%}
+
+Sınırı: cevap, yüklediğiniz kaynağın doğruluğu ve tamlığı kadar iyidir; kaynağı yanlış yorumlayabilir ya da önemli bir bölümü atlayabilir — kaynağı gösteren cevabı yine de kontrol edin. Kişisel ya da gizli belgeleri yüklemeyin.
 
 # İstem (Prompt) Yazımı
 
-**İstem**, yapay zekâya verdiğiniz talimattır. Kalitesi, sonucun kalitesini belirler.
+**İstem**, yapay zekâya verdiğiniz talimattır. İstemin kalitesi, sonucun kalitesini belirler. Belirsiz talimat, belirsiz sonuç verir.
 
-![Zayıf ve güçlü istem](gorseller/diagram-istem.png){width=76%}
+![Zayıf ve güçlü istem. Şemadaki iki istemi karşılaştırın: güçlü istem hangi bileşenleri ekledi?](gorseller/diagram-istem.png){width=80%}
 
-## İyi bir istemin bileşenleri
+Güçlü istemin beş bileşeni vardır:
 
+::: {tbl-colwidths="[15,31,54]"}
 | Bileşen | Ne yapar | Örnek |
 |:---|:---|:---|
 | **Görev** | Ne istediğinizi söyler | "Özetle", "Açıkla", "Karşılaştır" |
-| **Bağlam** | Kim için, hangi amaçla | "Birinci sınıf öğrencisi için" |
-| **Biçim** | Çıktının şekli | "Madde madde", "tablo hâlinde" |
-| **Uzunluk** | Ne kadar ayrıntı | "En fazla 200 kelime" |
-| **Örnek** | Beklentiyi gösterir | "Şu tonda yaz: …" |
-
-![Beş bileşenin tek bir istemdeki karşılığı](gorseller/diagram-istem-parcalari.png){width=75%}
-
-![Sohbet penceresinde güçlü istem ve cevabı](gorseller/ekran-sohbet-istem.png){width=55%}
-
-## Zayıf ve güçlü istem
-
-**Zayıf:** *"Bana ödev yaz."* — Görev belirsiz; bağlam, biçim, uzunluk ve örnek yok.
-
-**Güçlü:** *"Bilgi güvenliğini anlatan üç ana başlık öner. Hedef kitle, teknik bilgisi olmayan birinci sınıf öğrencileri. Madde madde yaz; her başlık en fazla 12 kelime olsun. Şu tonda yaz: 'Konuyu gündelik bir örnekle anlat.'"*
-
-::: {.callout-tip}
-## İstem yazımının altı kuralı
-
-1. **Net olun.** Belirsiz talimat, belirsiz sonuç verir.
-2. **Bağlam verin.** Kim için, hangi amaçla, hangi düzeyde.
-3. **Biçimi belirtin.** Liste mi, tablo mu, paragraf mı?
-4. **Tek adımda tek iş.** Karmaşık istekleri parçalara bölün.
-5. **Örnek verin.** İstediğiniz üslubu bir cümleyle gösterin.
-6. **Yineleyin.** İlk cevap iyi değilse düzeltme isteyin: "daha kısa", "daha resmî" gibi.
+| **Bağlam** | Kim için, hangi amaçla, hangi düzeyde | "Birinci sınıf, teknik bilgisi olmayan" |
+| **Biçim** | Çıktının şekli | "Madde madde yaz", "tablo ya da paragraf" |
+| **Uzunluk** | Ne kadar ayrıntı | "Her başlık en fazla 12 kelime" |
+| **Örnek** | Beklentiyi gösterir | "Şu tonda yaz: 'sıcak ve öğretici'" |
 :::
 
+![Sohbet penceresinde güçlü istem ve cevabı](gorseller/ekran-sohbet-istem.png){width=68%}
 
+Aynı bileşenler metin dışındaki istemlerde de işe yarar: "Bir kapak resmi çiz." zayıftır; "Birinci sınıf öğrencilerine yönelik bir ders sunusunun kapağı için yatay bir görsel oluştur: açık renk zemin, ortada bir dizüstü bilgisayar ve yanında bir yapay zekâ simgesi olsun; yazı olmasın, sade bir çizim olsun." güçlüdür.
+
+Karmaşık bir isteği tek seferde değil, adım adım isteyin. İlk cevap iyi değilse düzeltme isteyin: "daha kısa", "daha resmî" gibi.
 
 # Çıktıyı Doğrulama
 
 Yapay zekâ çıktısını kullanmadan önce doğrulamak **zorunludur**. Bu, güvensizlik değil, doğru kullanımdır.
 
-![Yapay zekâ çıktısını doğrulamanın dört adımı](gorseller/diagram-dogrulama.png){width=76%}
-
-## Dört adım
+![Yapay zekâ çıktısını doğrulamanın dört adımı](gorseller/diagram-dogrulama.png){width=90%}
 
 1. **Kaynak isteyin.** "Bu bilgiyi hangi kaynaktan aldın?" diye sorun. Ama uyarı: **verdiği kaynak da uydurma olabilir.**
 2. **Bağımsız kaynakla karşılaştırın.** Aynı bilgiyi güvenilir bir kaynaktan (kitap, kurumsal site, veri tabanı) kontrol edin.
@@ -111,40 +152,39 @@ Yapay zekâ çıktısını kullanmadan önce doğrulamak **zorunludur**. Bu, gü
 ::: {.callout-warning}
 ## Özellikle doğrulanması gerekenler
 
-Şu tür bilgiler yapay zekâda en sık yanlış çıkar:
+Şu tür bilgiler yapay zekâ çıktılarında sıklıkla yanlış aktarılır:
 
 - **Kaynak künyeleri:** Yazar adı, kitap/makale adı, yayın yılı, sayfa numarası
 - **Sayısal veriler:** İstatistikler, tarihler, oranlar
 - **Atıflar:** "X şöyle demiştir" biçimindeki ifadeler
 - **Hukuki ve tıbbi bilgiler**
-
-Bu bilgileri **hiçbir zaman** doğrulamadan kullanmayın.
+- **Görsel, ses ve video:** hiç yaşanmamış bir olayın görüntüsü, yanlış bir seslendirme ya da gerçekte söylenmemiş bir söz gibi **inandırıcı ama gerçekte olmayan** içerikler
 :::
 
-![Modelin verdiği künye ile aramada bulunamayan künye](gorseller/ekran-kaynak-dogrulama.png){width=55%}
+![Temsilî örnek: modelin verdiği künye aramada bulunamıyor](gorseller/diagram-kaynak-dogrulama.png){width=82%}
 
 # Akademik Dürüstlük
 
-Bu bölüm, bu haftanın en önemli kısmıdır.
+Akademik dürüstlük, bir ödevi ya da sınavı hazırlarken kendi emeğinizi ortaya koymanız; başkalarının fikrini, cümlesini veya eserini kullandığınızda kaynağını göstermeniz demektir. Bu ilke gözetilmezse değerlendirme gerçek bilginizi ölçmez: kendi çalışmanız yerine başkasından aldığınız ya da bir araca hazırlattığınız metin teslim edilir. Bunun sonucu, öğrenmenin gerçekleşmemesi ve intihal gibi akademik ihlallerdir.
 
 ## Sınır nerede?
 
+::: {tbl-colwidths="[60,40]"}
 | Kullanım | Değerlendirme |
 |:---|:---|
 | Konuyu anlamak için soru sormak | Uygun |
 | Kavramı farklı biçimde açıklamasını istemek | Uygun |
-| Yazdığınız metni dil bilgisi açısından düzeltmek | Uygun (kurum politikasına bağlı) |
+| Yazdığınız metni dil bilgisi açısından düzelttirmek | Uygun (kurum politikasına bağlı) |
 | Fikir üretmek için beyin fırtınası yapmak | Uygun |
-| Ödevi baştan sona yazdırmak | Uygun değil |
-| Üretilen metni kendi çalışmanız gibi teslim etmek | **İntihal** |
-| Kaynak göstermeden çeviri yaptırmak | Uygun değil |
-
-![Dürüstlük sınırı: uygun, uygun değil, intihal](gorseller/diagram-durustluk-siniri.png){width=78%}
+| Çeviri becerisini ölçen bir ödevi yapay zekâya yaptırmak | Uygun değil |
+| Sınavda yapay zekâdan yardım almak | Uygun değil |
+| Ödevi baştan sona yapay zekâya hazırlatıp kendi çalışmanız gibi teslim etmek | **Akademik dürüstlük ihlali** |
+:::
 
 ::: {.callout-warning}
-## Yapay zekâ metnini kendi çalışmanız gibi sunmak intihaldir
+## Yapay zekâ çıktısını kendi çalışmanız gibi teslim etmeyin
 
-Bir metni yapay zekâya yazdırıp kendi adınıza teslim etmek, 7\. haftada gördüğümüz **intihal** tanımına girer — üstelik kaynak da gösterilemez.
+Dersin ve kurumun kurallarına göre bu davranış intihal veya başka bir akademik ihlal olarak değerlendirilebilir.
 
 **Kurallarınızı bilin.** Bölümünüzün veya dersinizin yapay zekâ kullanımına ilişkin politikası olabilir. Kullanım izinliyse bile **nasıl kullandığınızı belirtmeniz** gerekebilir.
 :::
@@ -153,12 +193,23 @@ Bir metni yapay zekâya yazdırıp kendi adınıza teslim etmek, 7\. haftada gö
 
 - **Aracı öğrenme için kullanın:** anlamadığınız konuyu sormak, farklı açıklama istemek.
 - **Metni kendiniz yazın.** Yapay zekâdan taslak, başlık önerisi veya dil düzeltmesi alabilirsiniz; son sözü siz yazın.
-- **Kullandıysanız belirtin.** Öğretim elemanınızın istediği biçimde.
-- **Yapay zekâ çıktısını kaynak olarak göstermeyin.** O bir kaynak değil, bir araçtır.
+- **Kullandıysanız belirtin.** Öğretim elemanınızın istediği biçimde; belirtmek, çıktıyı kendi üretiminiz gibi sunma hakkı vermez.
+
+::: {.callout-tip}
+## Yapay zekâ bir araçtır; güvenilir kaynağın yerine geçmez
+
+Bilgiye ulaşmanın yoludur; bilginin kanıtı değildir.
+:::
 
 # Gizlilik: Araca Ne Verilmez
 
-Yapay zekâ araçlarına yazdığınız her şey, hizmetin koşullarına bağlı olarak **kaydedilebilir ve model geliştirmede kullanılabilir**.
+12\. haftada gördüğümüz gibi, yapay zekâ araçlarına yazdığınız her şey hizmetin koşullarına, **hesap türüne ve gizlilik ayarlarına** bağlı olarak **kaydedilebilir ve model geliştirmede kullanılabilir**. Bazı araçlarda bu kullanımı **kapatma ayarı** bulunur; varsayılanın ne olduğunu yine de kontrol edin.
+
+![ChatGPT yardım sayfası (örnek): bireysel kullanıcılarda eğitim verisi kullanımı.](gorseller/ekran-veri-kullanimi.png){width=70%}
+
+```{=latex}
+\needspace{10\baselineskip}
+```
 
 ::: {.callout-warning}
 ## Bu bilgileri yapay zekâ araçlarına yazmayın
@@ -168,20 +219,36 @@ Yapay zekâ araçlarına yazdığınız her şey, hizmetin koşullarına bağlı
 - **Kurumsal gizli belgeler:** Sınav soruları, iç yazışmalar, sözleşmeler
 - **Parola ve erişim bilgileri:** Hiçbir koşulda
 - **Ödev/tez metninizin tamamı:** Başkasının erişimine açık hâle gelir
-
-**Kural:** Bir belgeyi ya da bilgiyi yapay zekâ aracına yazmadan önce şu soruyu sorun — *"Bunun İnternet'e açık olması sorun yaratır mı?"*
 :::
 
-## Yer tutucu ve anonimleştirme
+Örnek vermek yeterliyse **gerçek bilgiyi yazmayın**; yer tutucu kullanın:
 
-Örnek gerekiyorsa **gerçek bilgiyi yazmayın**; yer tutucu kullanın: "Ahmet Yılmaz" → "A. Y.", şehir → "X". 11\. haftadaki **KVKK** tanımı gereği, bir bilgi sizi ya da başkasını tanınabilir kılıyorsa kişisel veridir ve araca yazılmamalıdır.
+```{=latex}
+\begin{center}
+\small
+\setlength{\tabcolsep}{6pt}%
+\begin{tabular}{@{}ll@{}}
+\toprule
+Örnek veri & Anonimleştirilmiş hâli \\
+\midrule
+Ahmet Yılmaz & A. Y. \\
+ahmet.yilmaz@ornek.edu.tr & a.y.***@ornek.edu.tr \\
+0505 123 45 67 & 05** *** ** 67 \\
+202312345 & 2023*** \\
+Kadıköy, İstanbul & Kadıköy, X \\
+12.03.2004 & **.**.2004 \\
+\bottomrule
+\end{tabular}
+\end{center}
+```
 
-![Araca bilgi yazmadan önce dört soru](gorseller/diagram-veri-karari.png){width=76%}
+11\. haftadaki **KVKK** tanımı gereği, bir bilgi sizi ya da başkasını tanınabilir kılıyorsa kişisel veridir ve araca yazılmamalıdır.
 
-# Yapay Zekâyı Araç Olarak Kullanmak
+# Yapay Zekâya İş Yaptırmak
 
 Doğru kullanıldığında yapay zekâ, öğrenmeyi hızlandıran bir araçtır:
 
+::: {tbl-colwidths="[32,68]"}
 | İş | Nasıl yardımcı olur |
 |:---|:---|
 | **Anlamadığınız konu** | Farklı biçimde açıklamasını istemek |
@@ -191,16 +258,54 @@ Doğru kullanıldığında yapay zekâ, öğrenmeyi hızlandıran bir araçtır:
 | **Alıştırma** | Soru üretmesini isteyip kendinizi sınamak |
 | **Yabancı dil** | Metni okuma düzeyinize göre basitleştirmek |
 | **Dağınık veriyi düzenleme** | 8\. haftadaki hesap tablosu verisi gibi CSV metnini sütunlara ayırmak, tutarsızlıkları bulmak |
-
-::: {.callout-warning}
-## Yapay zekâya veri verirken iki kural
-
-**1. Kişisel ve gizli veriyi yüklemeyin.** Tabloda isim, kimlik numarası, sağlık bilgisi veya müşteri verisi varsa o dosyayı araca yüklemeyin.
-
-**2. Çıktıyı doğrulayın.** Yapay zekâ düzenleme sırasında bir değeri sessizce değiştirebilir, satır atlayabilir veya uydurabilir. Kaydetmeden önce satır sayısını ve toplamları özgün dosyayla karşılaştırın.
 :::
 
-::: {.callout-tip}
+Bunlar tek adımlık istekler. **Ajan** ise araçlarla çok adımlı bir işi baştan sona yürütür:
+
+- Bir klasördeki ders notlarını tarayıp sınav özeti çıkarmak,
+- PDF'lerden verileri toplayıp hesap tablosuna dökmek,
+- Bir belgeyi düzeltip sunu taslağı hazırlamak,
+- Bir program geliştirmek.
+
+## Araç kullanan yapay zekâ: ajan
+
+Yapay zekâya yalnızca soru sorulmaz; **dosya, tarayıcı** gibi araçlar verilerek çok adımlı bir iş baştan sona yaptırılabilir (bir belgeyi düzenlemek, bir hesap tablosunu toparlamak). Böyle araç kullanan yapay zekâya **ajan** denir. Bir ajan, yapay zekâ modelini araçlar ve izinlerle birlikte çalıştıran uygulamadır. Model metni üretir; ajan uygulaması bu metni dosya ve klasörlerinizde, tarayıcıda ya da diğer uygulamalarda işe dönüştürür. Siz yalnızca yapılacak işi söyler, ajanın adımlarını izin verdikçe yürütürsünüz.
+
+![Ajan uygulaması kullanıcıyı, modeli ve dosya/klasörlerinizi birbirine bağlar; ajanın adımlarını izin verdikçe yürütürsünüz.](gorseller/diagram-ajan.png){width=11cm}
+
+Ajan ortamlarına örnek: **OpenAI Codex**, **Claude Desktop**, **OpenCode** (açık kaynak). Adlar örnektir.
+
+İşi adım adım yaparken her adımı kontrol edin; silme/yayımlama gibi geri alınması zor işleri onayınız olmadan yaptırmayın.
+
+```{=latex}
+\needspace{7\baselineskip}
+```
+
+**Ajanın çalıştığı şeyler:**
+
+- klasördeki dosyaları okur;
+- PDF ve hesap tablosunu anlamlandırır;
+- tarayıcıda sayfa açar ve gezinebilir;
+- diyagram ve sunu üretir;
+- program yazar; hatta büyük yazılım projelerinde kodu okuyup düzenleme ve geliştirme yapabilir.
+
+```{=latex}
+\needspace{15\baselineskip}
+```
+
+Bu araç bağlantıları için arka planda standartlar kullanılır; örneğin **MCP (Model Context Protocol / Model Bağlam Protokolü)**, yapay zekânın farklı uygulamalarla (dosya, tarayıcı, program) konuşmasını sağlayan bir bağlantı standardıdır. MCP köprüleriyle ajan; video ve grafik düzenleme (Shotcut, Inkscape), 3 boyutlu tasarım (FreeCAD, Blender), oyun geliştirme (Unity) gibi programlarla; Notion gibi not ve belge uygulamaları, Miro ve Trello gibi pano ve ekip çalışması araçları, GitHub gibi kod ve sürüm kontrolü hizmetleriyle de çalışabilir.
+
+![Kullanıcının istemi ajan uygulamasından MCP köprüsüne, oradan diğer uygulamaya ulaşır.](gorseller/diagram-ajan-mcp.png){width=12cm}
+
+Dosya düzenletirken önce kişisel verileri temizleyin (bkz. 7. bölüm: Gizlilik). Yapay zekâ bir dosyayı düzenlerken bir değeri değiştirebilir ya da atlayabilir; önemli dosyalarda değişiklikleri gözden geçirin.
+
+**Örnek ajan istemleri:**
+
+- **Dosya düzenleme:** *"Belgelerimdeki son 1 yılda değişen hesap tablosu dosyalarını bul; içinde 'xxx' geçenleri listele. Değiştirmeden önce onayımı bekle; yedek alıp hücrelerde 'xxx' → 'yyy' değiştir ve ne yaptığını raporla."*
+- **MCP ile başka uygulamalar:** *"Bu haftanın ders notlarını klasörden okuyup özetle; üç ana başlığı Notion'a taslak sayfa, Trello'ya üç çalışma maddesi olarak ekle. Yazmadan önce taslağı bana göster."*
+
+**Kapsamı (hangi klasör), değişikliği (hangi hücre) ve onay adımını belirtin;** e-posta gönderme gibi geri alınamaz işleri açıkça onaya bağlayın.
+
 ## Öğrenmeyi kolaylaştırır mı, zorlaştırır mı?
 
 **Kolaylaştırır:** Anlamadığınız yeri hemen sorabilir, örnek isteyebilirsiniz.
@@ -208,31 +313,16 @@ Doğru kullanıldığında yapay zekâ, öğrenmeyi hızlandıran bir araçtır:
 **Zorlaştırır:** Cevabı düşünmeden alırsanız öğrenmezsiniz. Sınavda yalnız olacaksınız.
 
 **Pratik kural:** Yapay zekâyı **cevap makinesi** gibi değil, **çalışma arkadaşı** gibi kullanın. Önce kendiniz düşünün, sonra sorun.
-:::
 
-![Öğrenme döngüsü: düşün, yaz, doğrula, kendi cümlelerinle yaz](gorseller/diagram-ogrenme-dongusu.png){width=58%}
+![Öğrenme döngüsü: düşün, yaz, doğrula, kendi cümlelerinle yaz](gorseller/diagram-ogrenme-dongusu.png){width=70%}
 
 # Uygulama: Bir İstemi İyileştirin
 
-## Adım 1 — Zayıf bir istem yazın
-
-Bir konu seçin (örneğin "yapay zekâ ve gizlilik") ve çok kısa, belirsiz bir istem yazın: "Bana bu konuyu anlat."
-
-## Adım 2 — İstemi güçlendirin
-
-Aynı isteği; görev, bağlam, biçim, uzunluk ve örnek bileşenlerini ekleyerek yeniden yazın.
-
-## Adım 3 — İki cevabı karşılaştırın
-
-İki isteme alınan cevapları karşılaştırın. Güçlü istemin sonucu ne bakımdan daha iyi?
-
-## Adım 4 — Bir çıktıyı doğrulayın
-
-Güçlü istemden aldığınız cevaptaki bir olgusal bilgiyi (sayı, tarih, kaynak) bağımsız bir kaynaktan doğrulayın. Doğru muydu?
-
-## Adım 5 — Dürüstlük sınırını yazın
-
-Bir paragraf yazın: *Bu araçları ödevlerimde hangi sınırlar içinde kullanacağım? Nerede duracağım?*
+1. **Zayıf bir istem yazın.** Bir konu seçin (örneğin "yapay zekâ ve gizlilik"): "Bana bu konuyu anlat." gibi çok kısa, belirsiz bir istem olsun.
+2. **İstemi güçlendirin.** Aynı isteği; görev, bağlam, biçim, uzunluk ve örnek bileşenlerini ekleyerek yeniden yazın.
+3. **İki cevabı karşılaştırın.** Güçlü istemin sonucu ne bakımdan daha iyi?
+4. **Bir çıktıyı doğrulayın.** Güçlü istemden aldığınız cevaptaki bir olgusal bilgiyi (sayı, tarih, kaynak) bağımsız bir kaynaktan kontrol edin.
+5. **Dürüstlük sınırını yazın.** *Bu araçları ödevlerimde hangi sınırlar içinde kullanacağım? Nerede duracağım?* sorusuna kısa bir paragrafla yanıt verin.
 
 ::: {.callout-tip}
 ## Teslim ve değerlendirme
@@ -242,12 +332,13 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâ araçlarını bilinçli
 
 # Özet
 
-- **Üretici yapay zekâ** yeni içerik üretir: metin, görsel, ses, video, kod.
-- **Araç türleri:** sohbet arayüzü metni; görsel ve belge özeti için ayrı araçlar.
-- **İstem** kalitesi sonucu belirler: görev, bağlam, biçim, uzunluk ve örnek bileşenleri.
-- **Doğrulama:** kaynak iste, bağımsız kaynakla karşılaştır, sayı–tarihi kontrol et, kendin yaz.
-- **Akademik dürüstlük:** öğrenmek için kullanmak uygun; ödevi yazdırıp kendi işiniz gibi sunmak **intihaldir**.
-- **Gizlilik:** kişisel veri, başkasının bilgisi, kurumsal belge ve parola araca verilmemelidir.
+- **Üretici yapay zekâ** metin, görsel, ses, video, kod, sunu üretir; **olasılıkla** çalışır.
+- **Araçlar:** sohbet arayüzü; belgeye dayalı Gemini Notebook (kaynağınızdan özet, çalışma rehberi, bilgi kartı, soru, zihin haritası, slayt taslağı, sesli özet).
+- **İstem:** görev, bağlam, biçim, uzunluk, örnek; metin dışı istemlerde de geçerli.
+- **Doğrulama:** kaynak iste, bağımsız kaynakla karşılaştır, sayı–tarihi kontrol et, kendin yaz; görsel, ses, videoda da uydurma olabilir, telifi gözet.
+- **Ajan:** dosyaları, PDF ve hesap tablosunu, tarayıcıyı kullanır; MCP köprüleriyle programlarla çalışabilir, diyagram ve sunu üretir, program yazabilir. Çok adımlı işi adım adım kontrol edin; geri alınması zor işleri onayınız olmadan yaptırmayın.
+- **Akademik dürüstlük:** öğrenmek için kullanmak uygun; ödevi hazırlatıp kendi işiniz gibi sunmak **akademik dürüstlük ihlalidir**.
+- **Gizlilik:** kişisel veri, başkasının bilgisi, kurumsal belge, parola ve ödev/tez metni araca verilmemelidir.
 - **Cevap makinesi değil, çalışma arkadaşı:** önce kendiniz düşünün.
 
 # Kendini Sınama Soruları
@@ -257,9 +348,11 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâ araçlarını bilinçli
 3. "Bana ödev yaz" istemi neden zayıftır?
 4. Yapay zekâ çıktısını doğrulamanın dört adımı nedir?
 5. Yapay zekânın verdiği kaynak künyesi neden güvenilir sayılmaz?
-6. Yapay zekâyı kullanmanın hangi biçimi intihal sayılır?
-7. Yapay zekâ araçlarına yazılmaması gereken dört bilgi türünü sıralayın.
+6. Yapay zekâyı kullanmanın hangi biçimi akademik dürüstlük ihlali sayılır?
+7. Yapay zekâ araçlarına yazılmaması gereken **beş** bilgi türünü sıralayın.
 8. Yapay zekâ öğrenmeyi nasıl zorlaştırabilir?
+9. Gemini Notebook gibi belgeye dayalı bir araç, genel bir sohbet botundan nasıl ayrılır?
+10. Araç kullanan yapay zekâ (ajan) ne demektir; geri alınması zor işlerde ne yapılmalıdır?
 
 # Kaynaklar
 
@@ -267,5 +360,6 @@ Bu uygulama notla değerlendirilmez. Amacı, yapay zekâ araçlarını bilinçli
 - **Üniversitenizin akademik dürüstlük ve intihal politikası** — yapay zekâ kullanımına ilişkin kurallar.
 - **Kişisel Verileri Koruma Kurumu (KVKK)** — kişisel verilerin korunması. (kvkk.gov.tr)
 - **Kullandığınız yapay zekâ aracının gizlilik koşulları** — verilerinizin nasıl kullanıldığı.
+- **OpenAI — Verilerinizin model performansını iyileştirmek için nasıl kullanıldığı (help.openai.com)** — örnek künye.
 
-**Görsel kaynakları:** Bu haftanın şemaları bu ders için hazırlanmıştır; iki ekran görüntüsü için yer tutucu bırakılmıştır, görüntüleri kullanıcı ekleyecektir. Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
+**Görsel kaynakları:** Bu haftanın şemaları bu ders için hazırlanmıştır; kaynak doğrulama şeması temsilî bir örnektir; Gemini Notebook ekran görüntüsü, sohbet ekran görüntüsü ve ChatGPT yardım sayfası karesi (Türkçe, help.openai.com) kullanıcı tarafından sağlanmıştır. Haftaya özel ek okuma önerileri ve güncel bağlantılar, dersin çevrimiçi ortamında ayrıca paylaşılır.
