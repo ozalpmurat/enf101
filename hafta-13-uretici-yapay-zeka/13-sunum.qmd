@@ -16,7 +16,7 @@ format:
 - Çıktıyı doğrulama adımlarını uygular.
 - Akademik dürüstlük sınırlarını bilir.
 - Araca verilmemesi gereken bilgileri ayırt eder.
-- Yapay zekâyı öğrenme aracı olarak kullanır.
+- Yapay zekâyı öğrenme ve iş yapma aracı olarak kullanır.
 
 # Üretici Yapay Zekâ
 
@@ -119,15 +119,15 @@ Cevap, kaynağın doğruluğu ve tamlığı kadar iyidir; kaynağı yanlış yor
 \hline
 \textbf{Bileşen} & \textbf{Örnek} \\
 \hline
-\textbf{Görev} & “Özetle”, “Karşılaştır” \\
+\textbf{Görev} & “Özetle”, “Karşılaştır”, “Rapor yaz”, “Araştır” \\
 \hline
 \rowcolor{lightbg} \textbf{Bağlam} (kim için, hangi amaçla, hangi düzeyde) & “Birinci sınıf, teknik bilgisi olmayan” \\
 \hline
-\textbf{Biçim} & “Madde madde yaz”, “tablo ya da paragraf” \\
+\textbf{Biçim} & “Madde madde yaz”, “tablo ya da paragraf”, “yönetici özeti” \\
 \hline
-\rowcolor{lightbg} \textbf{Uzunluk} & “Her başlık en fazla 12 kelime” \\
+\rowcolor{lightbg} \textbf{Uzunluk} & “Her başlık en fazla 12 kelime”, “en fazla 2 sayfa PDF” \\
 \hline
-\textbf{Örnek} & “Şu tonda yaz: ‘sıcak ve öğretici’” \\
+\textbf{Örnek} & “Şu tonda yaz: ‘akademik’, ‘resmî’ ya da ‘sıcak ve öğretici’” \\
 \hline
 \end{tabular}
 \end{center}
@@ -139,10 +139,20 @@ Cevap, kaynağın doğruluğu ve tamlığı kadar iyidir; kaynağı yanlış yor
 
 ## Görsel İstemde Zayıf ve Güçlü
 
+```{=latex}
+\noindent\begin{minipage}{0.82\textwidth}
+```
+
 Aynı bileşenler metin dışındaki istemlerde (görsel, video, vb.) de işe yarar:
 
 - **Zayıf:** "Bir kapak resmi çiz."
 - **Güçlü:** "Birinci sınıf öğrencilerine yönelik bir ders sunusunun kapağı için yatay bir görsel oluştur: açık renk zemin, ortada bir dizüstü bilgisayar ve yanında bir yapay zekâ simgesi olsun; yazı olmasın, sade bir çizim olsun."
+
+İstem adım adım iyileştirilebilir; her yeni deneme ek **token** maliyeti getirir.
+
+```{=latex}
+\end{minipage}
+```
 
 # Çıktıyı Doğrulama
 
@@ -179,9 +189,9 @@ Verdiği künyeyi aramada bulamıyorsanız kullanmayın.
 \hline
 \textbf{Kullanım} & \textbf{Değerlendirme} \\
 \hline
-Konuyu anlamak için soru sormak & \textcolor{navy}{Uygun} \\
+Konuyu anlamak için soru sormak (ör. bir kavramı örnekle sormak) & \textcolor{navy}{Uygun} \\
 \hline
-\rowcolor{lightbg} Kavramı farklı biçimde açıklamasını istemek & \textcolor{navy}{Uygun} \\
+\rowcolor{lightbg} Kavramı farklı biçimde açıklamasını istemek (ör. bileşen diyagramı, zaman çizelgesi istemek) & \textcolor{navy}{Uygun} \\
 \hline
 Yazdığınız metni dil bilgisi açısından düzelttirmek & \textcolor{navy}{Uygun (kurum politikasına bağlı)} \\
 \hline
@@ -282,11 +292,19 @@ Bunlar tek adımlık istekler. **Ajan** ise araçlarla çok adımlı bir işi ba
 
 Yapay zekâya yalnızca soru sorulmaz; **dosya, tarayıcı** gibi araçlar verilerek çok adımlı bir iş baştan sona yaptırılabilir: bir belgeyi düzenlemek, bir hesap tablosunu toparlamak. Böyle araç kullanan yapay zekâya **ajan** denir.
 
+```{=latex}
+\vspace{-0.25cm}
+```
+
 Model metni üretir; ajan bunu dosya ve klasörlerinizde işe dönüştürür.
+
+```{=latex}
+\vspace{-0.2cm}
+```
 
 ![](gorseller/diagram-ajan.png){width=70%}
 
-Ajan ortamlarına örnek: **OpenAI Codex**, **Claude Desktop**, **OpenCode** (açık kaynak). Adlar örnektir.
+**OpenAI Codex**, **Claude Desktop** gibi çok bilinen kapalı kaynaklı ajan uygulamalarının yanında **OpenCode** gibi açık kaynaklı uygulamalar da vardır. OpenCode'da ücretsiz modeller de vardır; deneme aşamasında bunlar kullanılabilir.
 
 ## Ajanın Çalıştığı Şeyler
 

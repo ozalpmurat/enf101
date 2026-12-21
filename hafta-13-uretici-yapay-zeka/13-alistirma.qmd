@@ -100,11 +100,11 @@ E) Cevabı düşünmeden alındığında öğrenmeyi engelleyerek
 | 1 | B | Üretici modeller sınıflandırmak veya tahmin etmek yerine yeni içerik üretir: metin, görsel, ses, video, kod. |
 | 2 | C | Görev, bağlam, biçim ve uzunluk belirtilmiş istem en güçlüsüdür. Diğerleri belirsizdir. |
 | 3 | D | İyi bir istemde görev, bağlam, biçim, uzunluk ve örnek bulunur; aracın markası istemin bileşeni değildir. |
-| 4 | E | Dört adımın ilki E seçeneğindedir: çıktının kaynağını sormak. Kaynağı bağımsız bir kaynakla karşılaştırmak ikinci adımdır; verilen kaynağın da uydurma olabileceği unutulmamalıdır. |
+| 4 | E | Doğru yanıt E'dir: çıktının kaynağını sormak. Kaynağı bağımsız bir kaynakla karşılaştırmak ikinci adımdır; verilen kaynağın da uydurma olabileceği unutulmamalıdır. |
 | 5 | B | Model, olmayan bir kitap veya makaleyi gerçekmiş gibi sunabilir; bu yüzden kaynak künyesi mutlaka doğrulanmalıdır. |
 | 6 | A | Yapay zekâyı öğrenme amacıyla kullanmak uygundur. B, C ve E kendi emeği olmayanı kendi işi gibi sunmak olduğundan akademik dürüstlük ihlalidir; D ise ödevi yapay zekâya yaptırmak uygun olmadığından yanlıştır. |
 | 7 | C | Başkasına ait kişisel veriler gizlilik ihlali oluşturur; araca yazılmamalıdır. |
-| 8 | E | Doğru gerekçe E seçeneğindedir: cevabı düşünmeden olduğu gibi almak, öğrenmeyi kolaylaştırmak yerine engeller. |
+| 8 | E | Doğru yanıt E'dir: cevabı düşünmeden olduğu gibi almak, öğrenmeyi kolaylaştırmak yerine engeller. |
 | 9 | Doğru | Kendi emeği olmayan metni kendi çalışmanız gibi sunmak akademik dürüstlüğe aykırıdır; kurallara göre intihal veya başka bir akademik ihlal olarak değerlendirilir. |
 | 10 | Yanlış | Modeller inandırıcı çıktı üretmek üzere eğitilir; akıcılık doğruluk anlamına gelmez. |
 
