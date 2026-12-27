@@ -56,7 +56,7 @@ Mobil cihazlar hayatımızı kolaylaştırır ama sürekli **veri toplar**. Bili
 
 3\. haftada mobil **işletim sistemlerini** tanımıştık: Android ve iOS. Burada ise **ekosisteme** bakıyoruz.
 
-**Uygulama ekosistemi**, bir mobil işletim sistemi etrafında oluşan cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetler bütünüdür. Android birden çok üreticinin cihazında çalışır; açık kaynaklı temeli **AOSP**'dir. Ancak Google Play Hizmetleri ve bazı Google uygulamaları kapalı kaynaklıdır. iOS ise Apple tarafından geliştirilen ve yalnızca Apple cihazlarında çalışan kapalı kaynak bir işletim sistemidir. Bu yüzden iki ekosistem açıklık ve denetim bakımından farklıdır.
+**Uygulama ekosistemi**, bir mobil işletim sistemi etrafında oluşan cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetler bütünüdür.
 
 ![Mobil ekosistemin parçaları arasındaki ilişkiler](gorseller/diagram-ekosistem.png){width=85%}
 
@@ -353,7 +353,7 @@ Bu uygulama notla değerlendirilmez. Amacı, dönem boyunca öğrendiklerinizi k
 
 # Özet
 
-- **Mobil ekosistem**; cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetlerden oluşur. Android'in temeli AOSP açık kaynaktır; Google'ın bazı hizmet ve uygulamaları kapalı kaynaktır. Resmî mağazalar riski azaltır ama güvenlik garantisi vermez.
+- **Mobil ekosistem**; cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetlerden oluşur. Resmî mağazalar riski azaltır ama güvenlik garantisi vermez.
 - **Uygulama izinleri** gerekli, orantılı ve zaman bakımından değerlendirilmelidir.
 - **Senkronizasyon** kolaylık sağlar ama **yedek değildir**; silme diğer cihazlara yansıyabilir, çöp kutusu veya sürüm geçmişi bağımsız yedeğin yerini tutmaz.
 - **Mobil güvenlik** için ekran kilidi, güncelleme, kayıp cihaz önlemleri ve genel ağlarda dikkat gerekir.

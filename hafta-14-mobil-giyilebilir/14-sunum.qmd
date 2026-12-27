@@ -38,8 +38,6 @@ Mobil cihazlar: tablet ve katlanabilir telefon.
 
 Bir mobil işletim sistemi etrafında cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetler.
 
-Android'in temeli açık kaynak **AOSP**'dir; Google Play Hizmetleri kapalı kaynaktır. **iOS** yalnızca Apple cihazlarında çalışır.
-
 ## Uygulamaları Resmî Mağazadan Yükleyin
 
 Mağaza dışı uygulamalar (kırılmış/crackli ya da premium sürümü izinsiz açılmış) cihazınızı ve hesaplarınızı riske atar. Resmî mağazalar da güvenlik garantisi vermez; denetim riski azaltır ama bitirmez. Geliştiriciye, izinlere, yorumlara ve güncelleme geçmişine bakın.
