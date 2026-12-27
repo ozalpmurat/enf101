@@ -67,13 +67,13 @@ ax.text(SOL_X + PANEL_W / 2, PANEL_Y + PANEL_H - 0.36, "SENKRONİZASYON",
         ha="center", va="center", fontsize=BASLIK_FS, color=LAC,
         fontweight="bold", zorder=2)
 
-cihazlar = [("Telefon", 3.20), ("Dizüstü", 2.45), ("Tablet", 1.70)]
+cihazlar = [("Telefon", 3.15), ("Dizüstü", 2.35), ("Tablet", 1.55)]
 for ad, cy in cihazlar:
     kutu(fig, ax, SOL_X + 0.25, cy - 0.27, 1.70, 0.54, ad)
-    ax.add_patch(FancyArrowPatch((SOL_X + 2.02, cy), (SOL_X + 3.38, 2.45),
-                 arrowstyle="<|-|>", mutation_scale=10, linewidth=1.1,
-                 color=MAVI, connectionstyle="arc3,rad=0.0", zorder=1))
-kutu(fig, ax, SOL_X + 3.40, 1.72, 2.35, 1.48, "Bulut\nhesabı",
+    ax.add_patch(FancyArrowPatch((SOL_X + 2.08, cy), (SOL_X + 3.62, cy),
+                 arrowstyle="<|-|>", mutation_scale=9, linewidth=1.1,
+                 color=MAVI, zorder=1))
+kutu(fig, ax, SOL_X + 3.65, 1.15, 2.15, 2.55, "Bulut\nhesabı",
      fs=8.2, bold=True)
 
 ax.text(SOL_X + PANEL_W / 2, 0.82, "Aynı veri her cihazda.",
@@ -81,7 +81,7 @@ ax.text(SOL_X + PANEL_W / 2, 0.82, "Aynı veri her cihazda.",
 ax.text(SOL_X + PANEL_W / 2, 0.50, "Birinde silinen, hepsinden silinir.",
         ha="center", va="center", fontsize=ALT_FS, color=GRI, zorder=2)
 
-# Sağ panel: ayrı kopya
+# Sağ panel: ayrı kopyalar (birden fazla yedek noktası; 3-2-1 kuralı)
 ax.add_patch(FancyBboxPatch((SAG_X, PANEL_Y), PANEL_W, PANEL_H,
              boxstyle="round,pad=0.02,rounding_size=0.09",
              linewidth=1.2, edgecolor=LAC, facecolor="white", zorder=1))
@@ -89,28 +89,33 @@ ax.text(SAG_X + PANEL_W / 2, PANEL_Y + PANEL_H - 0.36, "YEDEKLEME",
         ha="center", va="center", fontsize=BASLIK_FS, color=LAC,
         fontweight="bold", zorder=2)
 
-kutu(fig, ax, SAG_X + 0.30, 2.12, 1.75, 0.80, "Veri")
-ax.add_patch(FancyArrowPatch((SAG_X + 2.13, 2.52), (SAG_X + 3.10, 2.52),
-             arrowstyle="-|>", mutation_scale=11, linewidth=1.2,
-             color=MAVI, zorder=1))
-kutu(fig, ax, SAG_X + 3.12, 1.90, 2.62, 1.24, "Yedek\n(ayrı kopya)",
-     fs=8.2, bold=True)
+# Kaynak veri solda; sağda üç ayrı yedek kopyası
+kutu(fig, ax, SAG_X + 0.30, 1.31, 1.45, 1.98, "Veri")
+yedek_x = SAG_X + 3.10
+for i, cy in ((1, 3.00), (2, 2.30), (3, 1.60)):
+    kutu(fig, ax, yedek_x, cy - 0.29, 2.55, 0.58, f"Yedek {i}", bold=True)
+    ax.add_patch(FancyArrowPatch((SAG_X + 1.78, cy), (yedek_x - 0.03, cy),
+                 arrowstyle="-|>", mutation_scale=10, linewidth=1.2,
+                 color=MAVI, zorder=1))
 
-ax.text(SAG_X + PANEL_W / 2, 0.82, "Ayrı bir kopya.",
+ax.text(SAG_X + PANEL_W / 2, 0.82, "Ayrı kopyalar: biri bozulsa da diğerleri kalır.",
         ha="center", va="center", fontsize=ALT_FS, color=GRI, zorder=2)
-ax.text(SAG_X + PANEL_W / 2, 0.50, "Silinen dosya yedekte durur.",
+ax.text(SAG_X + PANEL_W / 2, 0.50, "3 kopya, 2 ortam, 1 uzakta.",
         ha="center", va="center", fontsize=ALT_FS, color=GRI, zorder=2)
 
 if "--kontrol" in sys.argv:
     sorun = 0
     denetim = [
         ("Telefon", 1.70, KUTU_FS), ("Dizüstü", 1.70, KUTU_FS),
-        ("Tablet", 1.70, KUTU_FS), ("Bulut\nhesabı", 2.35, 8.2),
-        ("Veri", 1.75, KUTU_FS), ("Yedek\n(ayrı kopya)", 2.62, 8.2),
+        ("Tablet", 1.70, KUTU_FS), ("Bulut\nhesabı", 2.15, 8.2),
+        ("Veri", 1.45, KUTU_FS),
+        ("Yedek 1", 2.55, KUTU_FS), ("Yedek 2", 2.55, KUTU_FS),
+        ("Yedek 3", 2.55, KUTU_FS),
         ("SENKRONİZASYON", PANEL_W - 0.3, BASLIK_FS),
         ("YEDEKLEME", PANEL_W - 0.3, BASLIK_FS),
         ("Birinde silinen, hepsinden silinir.", PANEL_W - 0.3, ALT_FS),
-        ("Silinen dosya yedekte durur.", PANEL_W - 0.3, ALT_FS),
+        ("Ayrı kopyalar: biri bozulsa da diğerleri kalır.", PANEL_W - 0.3, ALT_FS),
+        ("3 kopya, 2 ortam, 1 uzakta.", PANEL_W - 0.3, ALT_FS),
     ]
     for metin, genislik, fs in denetim:
         for satir in metin.split("\n"):

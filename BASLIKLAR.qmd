@@ -396,17 +396,14 @@ format:
   - Hangi veriler toplanır?
   - Sağlık verisi ve gizlilik
 - Nesnelerin İnterneti (IoT)
+  - Bulut tabanlı çalışma
   - Faydaları
-  - Riskleri
+  - IoT riskleri
 - Dijital İyi Olma Hali
 - Teknolojinin Toplumsal Etkileri
   - Dijital uçurum
-  - Diğer alanlar
+  - Teknolojinin etkilediği diğer alanlar
 - Uygulama: Kendi Dijital Dengenizi Değerlendirin
-  - Adım 1 — Ekran sürenizi inceleyin
-  - Adım 2 — Bildirimlerinizi düzenleyin
-  - Adım 3 — Bir cihazınızın izinlerini gözden geçirin
-  - Adım 4 — Kısa bir değerlendirme yazın
 - Özet
 - Kendini Sınama Soruları
 - Kaynaklar

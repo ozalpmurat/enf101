@@ -84,7 +84,7 @@ E) Varsayılan parolayı değiştirmek
 
 **8.** "Dijital uçurum" kavramı neyi ifade eder?\
 A) İnternet hızındaki dalgalanmaları\
-B) Erişim, cihaz ve beceri bakımından bireyler arasındaki eşitsizliği\
+B) Erişim, dijital beceri ve fırsatlar bakımından bireyler arasındaki eşitsizliği\
 C) Yazılım sürümleri arasındaki farkı\
 D) Ekran çözünürlüğündeki farkı\
 E) Cihaz fiyatlarındaki artışı
@@ -101,14 +101,14 @@ E) Cihaz fiyatlarındaki artışı
 
 | Soru | Cevap | Kısa gerekçe |
 |:-----|:------|:----------------------------------------------------------------------------------------------------------------------------------|
-| 1 | A | Resmî mağazalar bir denetimden geçer ve uygulamalar gerektiğinde kaldırılabilir. Mağaza dışı kurulumlar en yaygın zararlı yazılım kaynağıdır. |
+| 1 | A | Resmî mağazalar bir denetimden geçer ve uygulamalar gerektiğinde kaldırılabilir. Mağaza dışı uygulama kurulumları en yaygın zararlı yazılım kaynağıdır. |
 | 2 | E | Doğru değerlendirme E seçeneğindedir: not alma uygulamasının işini yapmak için kişiler listesine ihtiyacı yoktur; bu izin işlevle orantısızdır. |
 | 3 | C | Senkronizasyon aynı veriyi bütün cihazlarda eşitler; yedekleme ise verinin ayrı bir kopyasını saklar. |
 | 4 | B | Telefon numarası birçok hesabın parola sıfırlama ve doğrulama yoludur; telefon ele geçirilirse hesaplar risk altına girer. |
 | 5 | D | Giyilebilir cihazlar hareket, nabız, oksijen ve konum gibi veriler toplar; banka bakiyesine erişemez. |
 | 6 | D | Sağlık verisi özel nitelikli kişisel veridir ve daha sıkı korunur. |
 | 7 | E | Temel önlem E seçeneğindedir: akıllı cihazlar genellikle varsayılan parolayla gelir ve bu parolalar bilinir; ilk iş parolayı değiştirmektir. |
-| 8 | B | Dijital uçurum, dijital olanaklara erişim ve kullanım bakımından ortaya çıkan eşitsizlikleri anlatır. |
+| 8 | B | Dijital uçurum; İnternet ve cihaza erişim, dijital beceri ve fırsatlar bakımından ortaya çıkan eşitsizlikleri anlatır. |
 | 9 | Yanlış | Senkronizasyon veriyi her yerde eşitler; yanlışlıkla silinen bir dosya bütün cihazlardan silinir. Yedek ayrı bir kopyadır. |
 | 10 | Doğru | Aynı araç bir kişi için öğrenme, bir başkası için zaman kaybı olabilir; belirleyici olan kullanım biçimidir. |
 

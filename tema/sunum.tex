@@ -43,11 +43,28 @@
 % şablonundan basılır (Quarto bunu `\insertsection` ile tanımlar, bkz. üretilen
 % .tex). Bölüm adı burada büyük harfe çevrilir; başka hiçbir slayt etkilenmez.
 % Türkçe büyük harf eşlemesi (i→İ, ı→I) babel'in `turkish` diliyle gelir.
+% İsteğe bağlı iki ek satır: \enfsectionsubtitle küçük gri açıklama,
+% \enfsectionsecondline ise bölüm başlığıyla aynı boyutta ikinci başlık.
+% Bölümden önce \gdef... ile doldurulur (önceki slaytın çerçevesi kapanırken
+% kaybolmaması için global tanım); şablon bir kez basınca temizlenir.
+\newcommand{\enfsectionsubtitle}{}
+\newcommand{\enfsectionsecondline}{}
 \setbeamertemplate{section page}{%
   \centering
   \begin{beamercolorbox}[sep=12pt,center]{section title}
     \usebeamerfont{section title}\MakeUppercase{\insertsection}\par
+    \if\relax\detokenize\expandafter{\enfsectionsecondline}\relax
+    \else
+      \vskip0.18em
+      {\usebeamerfont{section title}\enfsectionsecondline\par}%
+    \fi
   \end{beamercolorbox}%
+  \if\relax\detokenize\expandafter{\enfsectionsubtitle}\relax
+  \else
+    {\small\color{bseugrey}\enfsectionsubtitle\par}%
+  \fi
+  \gdef\enfsectionsubtitle{}%
+  \gdef\enfsectionsecondline{}%
 }
 
 % ---- renk düğümleri ----
