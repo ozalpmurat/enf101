@@ -38,9 +38,11 @@ Mobil cihazlar: tablet ve katlanabilir telefon.
 
 Bir mobil işletim sistemi etrafında cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetler.
 
+Android'in temeli açık kaynak **AOSP**'dir; Google Play Hizmetleri kapalı kaynaktır. **iOS** yalnızca Apple cihazlarında çalışır.
+
 ## Uygulamaları Resmî Mağazadan Yükleyin
 
-Mağaza dışı uygulamalar (kırılmış/crackli ya da premium sürümü izinsiz açılmış) cihazınızı ve hesaplarınızı riske atar. Resmî mağazalar da kusursuz değildir; ama en azından bir denetimden geçer.
+Mağaza dışı uygulamalar (kırılmış/crackli ya da premium sürümü izinsiz açılmış) cihazınızı ve hesaplarınızı riske atar. Resmî mağazalar da güvenlik garantisi vermez; denetim riski azaltır ama bitirmez. Geliştiriciye, izinlere, yorumlara ve güncelleme geçmişine bakın.
 
 ::: {.callout-warning}
 **Mağaza dışı uygulama kurulumu en yaygın zararlı yazılım kaynağıdır.**
@@ -89,7 +91,7 @@ Android'de mikrofon izni isteği.
 **Riskleri:**
 
 - Hesap ele geçirilirse **bütün cihazlara** erişilir
-- Yanlışlıkla silinen dosya **her yerden** silinir
+- Bir cihazda yanlışlıkla silinen dosya **diğer cihazlara** yansıyabilir
 - Yanlış hesapla eşitlenirse veri karışır
 
 ![](gorseller/diagram-veri-esitlenmesi.png){width=82%}
@@ -98,7 +100,7 @@ Android'de mikrofon izni isteği.
 
 ![](gorseller/diagram-senkronizasyon.png){width=88%}
 
-**Senkronizasyon** aynı veriyi her yerde gösterir; **yedek** ayrı bir kopya saklar.
+**Senkronizasyon** aynı veriyi her yerde gösterir; **yedek** ayrı bir kopya saklar. Çöp kutusu veya sürüm geçmişi bağımsız yedeğin yerini tutmaz.
 
 Yedekleme konusunda, **4. haftanın 3-2-1 kuralını hatırlayın.**
 
@@ -117,9 +119,9 @@ Hangi verilerin eşitlendiğini ayarlardan görün; gereksiz eşitlemeyi kapatı
 - **Ekran kilidi:** parola, desen veya biyometrik
 - **Otomatik güncelleme:** açık olsun
 - **Kayıp cihaz önlemi:** uzaktan bul, kilitle, sil
-- **Genel şarj noktaları:** tanımadığınız USB'den şarj etmeyin
-- **Genel WiFi'da hassas işlem yapmayın** (5. hafta)
-- **Bluetooth'u kapatın** (5. hafta)
+- **Genel şarj noktaları:** mümkünse kendi adaptörünüzü kullanın; tanımadığınız USB'ye güvenmeyin
+- **Genel Wi-Fi'da dikkatli olun:** ağı doğrulayın; hassas işlemleri HTTPS'te yapın (5. hafta)
+- **Bluetooth:** açık olması tek başına risk değildir; kullanmadığınızda kapatın, tanımadığınız cihazlarla eşleşmeyin (5. hafta)
 - **Kayıtlı ağları temizleyin**
 
 ## Telefonunuz Kurtarma Yolunuzdur
@@ -149,7 +151,9 @@ Bu yüzden **ekran kilidi** ve **SIM PIN'i** açık olmalıdır. Hesaplarınızd
 | Cilt sıcaklığı | Sıcaklık değişimleri |
 :::
 
-Tek başına önemsiz görünen bu veriler, bir araya geldiğinde **ayrıntılı bir profil** oluşturur.
+::: {.callout-warning}
+**Ölçümler tıbbi teşhis değildir.** Bir araya gelen veriler ayrıntılı bir profil oluşturur; ancak nabız, SpO2, uyku ve stres tahminleri farklı doğruluk düzeylerindedir.
+:::
 
 ## Giyilebilir Cihazlar
 
@@ -179,7 +183,7 @@ Sorulacak sorular:
 
 ![](gorseller/ekran-enabiz-paylasim-kart.png){width=60%}
 
-Sağlık verisini kimin göreceğini siz seçersiniz; adınız çağrı ekranlarında yıldızlanabilir. **İki aşamalı giriş** (10. hafta) açık olmalı.
+Sağlık verisini kimin göreceğini siz seçersiniz; adınız çağrı ekranlarında yıldızlanabilir. Paylaşımı tamamen kapatmak mahremiyeti artırır; acil durumda hekime erişimi zorlaştırabilir. **İki aşamalı giriş** (10. hafta) açık olmalı.
 
 ## Gizlilik Politikasını Okuyun
 
@@ -209,7 +213,7 @@ Akıllı televizyon, priz, kamera, sesli asistan, kombi termostatı; sıcaklık,
 
 ![](gorseller/diagram-iot-akis.png){width=92%}
 
-Sensör verisi ev ağı ve İnternet üzerinden üreticinin bulut sunucusuna gider; uygulama oradan okur, kumanda ters yönde gelir.
+Sensör verisi buluta gider; uygulama oradan okur, kumanda ters yönde gelir. Bazı cihazlar ev ağında yerel olarak veya yerel kontrol merkeziyle çalışabilir. Bulut, İnternet'e ve sağlayıcıya bağımlılık oluşturur.
 
 ## IoT Riskleri
 
@@ -220,14 +224,12 @@ Sensör verisi ev ağı ve İnternet üzerinden üreticinin bulut sunucusuna gid
 \rowcolors{2}{white}{lightbg}
 \begin{tabular}{@{}>{\raggedright\arraybackslash}p{\dimexpr0.28\linewidth-2\tabcolsep\relax}>{\raggedright\arraybackslash}p{\dimexpr0.72\linewidth-2\tabcolsep\relax}@{}}
 \toprule
-\textbf{Risk} & \textbf{Ne demek} \\
+\textbf{Risk grubu} & \textbf{Örnekler} \\
 \midrule
-Zayıf güvenlik & Varsayılan parola; cihaz yazılımı güncelleme almaz \\
-Sürekli veri ve ses kaydı & Her cihaz veri toplar; sesli asistan kayıtları buluta gidebilir \\
-Kamera riski & Yanlış yapılandırma dışarıdan izlenmeye yol açar; Shodan'da listelenebilir \\
-Ağa giriş kapısı & Güvensiz cihaz ev ağına kapı olabilir \\
-Bulut bağımlılığı ve veri mahremiyeti & Bulut kesilince kontrol durabilir; veriler üretici veya üçüncü taraflarca görülebilir \\
-Kötüye kullanım & Ele geçirilen cihaz zombi olup başka sistemlere saldırı veya kripto madenciliği için kullanılabilir; yavaşlar, ısınır (10. hafta) \\
+Cihaz güvenliği & Varsayılan parola; güncelleme almayan yazılım; yanlış yapılandırılmış kameralar \\
+Veri gizliliği & Sürekli veri toplama; ses ve görüntü kayıtları; buluttaki verilere erişim \\
+Ağ güvenliği & Zombi cihaz/botnet: saldırı, sahte reklam, trafik aktarma, kripto madenciliği; ev ağına giriş kapısı \\
+Hizmet bağımlılığı & İnternet veya üretici bulutu kesilince uzaktan kontrol ve bildirimler durabilir \\
 \bottomrule
 \end{tabular}
 \rowcolors{2}{white}{white}
@@ -238,6 +240,7 @@ Kötüye kullanım & Ele geçirilen cihaz zombi olup başka sistemlere saldırı
 
 - **Shodan**, İnternet'e açık cihazların servis bilgilerini dizinleyen bir arama motorudur.
 - Yanlış yapılandırılmış kameralar, yönlendiriciler ve yazıcılar bu dizinlerde görünebilir.
+- **Listelenmek ele geçirildiği anlamına gelmez**; ancak açık servisler yanlış yapılandırılırsa hedef alınabilir.
 - Kendi cihazınızın dışarıdan görünüp görünmediğini kontrol edin; **başkasının cihazına erişmek suçtur.**
 
 ::: {.callout-warning}
@@ -250,7 +253,7 @@ Kötüye kullanım & Ele geçirilen cihaz zombi olup başka sistemlere saldırı
 - Örnek: 2023'te bazı Android TV kutularında zararlı yazılım; 2026'da üreticinin fabrika yazılımına gizlenmiş zararlı bir ağ.
 - Kısacası cihaz, daha kutusundan çıktığı anda kötü niyetli birinin kontrolüne açık olabilir.
 - Amaç: reklam sahtekârlığı yapmak, başkalarının İnternet bağlantısını kullanmak ve veri çalmak.
-- Risk yalnızca cihaz sonradan ele geçirilirse değil, **yazılımı baştan güvenilmezse** de vardır.
+- Risk yalnızca cihaz sonradan ele geçirilirse değil, **yazılımı baştan güvenilmezse** de vardır; üretici yazılımının güvenilirliği cihaz güvenliğinin parçasıdır.
 
 ## Akıllı Cihazlar İçin Üç Kural
 
@@ -265,7 +268,7 @@ Kötüye kullanım & Ele geçirilen cihaz zombi olup başka sistemlere saldırı
 - **Ekran süresi:** ne kadar zaman geçirdiğinizi bilin
 - **Bildirim yönetimi:** gereksizleri kapatın
 - **Kontrol aralıkları:** belirli aralıklarla kontrol edin
-- **Uyku:** gece ekran kullanımı uykuyu etkiler
+- **Uyku:** geç saatte ekran ışığı, uyarıcı içerik, bildirim ve uykuyu erteleme düzenini etkiler
 - **Karşılaştırma tuzağı:** herkes en iyi hâlini paylaşır; kendinizle karşılaştırın
 - **Çevrimdışı zaman** da planlanmalı
 :::
@@ -284,6 +287,8 @@ Aynı araç bir kişi için öğrenme, bir başkası için zaman kaybı olabilir
 
 İşte tam da bu yüzden bu dersin amacı, teknolojiyi daha **bilinçli** kullanmanıza yardımcı olabilecek bir temel sunmaktı.
 
+**Kendinize sorun:** En çok kullandığınız uygulamada geçirdiğiniz zamanın ne kadarı bilinçli tercihiniz, ne kadarı bildirim ve otomatik içerik akışı yönlendirmesi?
+
 ```{=latex}
 \gdef\enfsectionsubtitle{Dijital uçurum ve teknolojinin toplumdaki etkileri}
 ```
@@ -294,11 +299,11 @@ Aynı araç bir kişi için öğrenme, bir başkası için zaman kaybı olabilir
 
 ![](gorseller/diagram-dijital-ucurum.png){width=92%}
 
-Dijital uçurum üç boyutta yaşanır: İnternet ve cihaza erişim, bunları kullanma becerisi, eğitim ve iş gibi fırsatlardan yararlanma. Bu boyutlar birbirini etkiler; biri zayıfsa diğerleri de sınırlanır. Bu yüzden dijital uçurum eğitime, işe ve toplumsal hayata katılımı doğrudan etkiler.
+Dijital uçurum üç boyutta yaşanır: erişim, dijital beceri ve sonuçlar. Bu boyutlar birbirini etkiler. Örneğin aynı çevrimiçi derse erişen iki öğrenci, becerileri farklı olduğu için farklı sonuçlar elde edebilir.
 
 ## Teknolojinin Etkilediği Alanlar
 
-Dijital uçurumun yanında teknoloji; çalışma, eğitim, mahremiyet, iletişim, toplumsal katılım ve üretimi de değiştiriyor.
+Teknoloji birçok alanı değiştiriyor:
 
 ```{=latex}
 \begin{center}
@@ -309,7 +314,7 @@ Dijital uçurumun yanında teknoloji; çalışma, eğitim, mahremiyet, iletişim
 \toprule
 \textbf{Alan} & \textbf{Bugün ne değişti?} \\
 \midrule
-Çalışma hayatı & Uzaktan çalışma yaygınlaştı; yeni beceriler öne çıktı \\
+Çalışma hayatı & Uzaktan çalışma yaygınlaştı; yapay zekâ bazı işleri dönüştürüyor \\
 Eğitim & Çevrimiçi kaynaklar arttı; dijital beceri gerekli oldu \\
 Mahremiyet & Daha çok veri toplanıyor; sınırı tartışılıyor \\
 İletişim & Hızlandı ama yanlış bilgi ve yankı odaları arttı \\
@@ -321,7 +326,7 @@ Otomasyon & Rutin işler makineye geçiyor; yeni beceriler gerekiyor \\
 \end{center}
 ```
 
-**Her etkinin iki yönü var:** Aynı teknoloji hem fırsat hem eşitsizlik doğurabilir.
+**Her etkinin iki yönü var.** Yapay zekâ bazı işleri dönüştürürken yeni beceriler doğuruyor. **Algoritmalar** benzer içerikleri öne çıkarınca **yankı odası** oluşur; farklı görüşlere erişim azalabilir.
 
 # Kapanış
 

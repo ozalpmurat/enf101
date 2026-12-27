@@ -78,7 +78,7 @@ kutu(fig, ax, SOL_X + 3.65, 1.15, 2.15, 2.55, "Bulut\nhesabı",
 
 ax.text(SOL_X + PANEL_W / 2, 0.82, "Aynı veri her cihazda.",
         ha="center", va="center", fontsize=ALT_FS, color=GRI, zorder=2)
-ax.text(SOL_X + PANEL_W / 2, 0.50, "Birinde silinen, hepsinden silinir.",
+ax.text(SOL_X + PANEL_W / 2, 0.50, "Silme diğer cihazlara da yansıyabilir.",
         ha="center", va="center", fontsize=ALT_FS, color=GRI, zorder=2)
 
 # Sağ panel: ayrı kopyalar (birden fazla yedek noktası; 3-2-1 kuralı)
@@ -113,7 +113,7 @@ if "--kontrol" in sys.argv:
         ("Yedek 3", 2.55, KUTU_FS),
         ("SENKRONİZASYON", PANEL_W - 0.3, BASLIK_FS),
         ("YEDEKLEME", PANEL_W - 0.3, BASLIK_FS),
-        ("Birinde silinen, hepsinden silinir.", PANEL_W - 0.3, ALT_FS),
+        ("Silme diğer cihazlara da yansıyabilir.", PANEL_W - 0.3, ALT_FS),
         ("Ayrı kopyalar: biri bozulsa da diğerleri kalır.", PANEL_W - 0.3, ALT_FS),
         ("3 kopya, 2 ortam, 1 uzakta.", PANEL_W - 0.3, ALT_FS),
     ]

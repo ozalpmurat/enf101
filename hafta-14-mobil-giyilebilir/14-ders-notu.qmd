@@ -56,14 +56,14 @@ Mobil cihazlar hayatımızı kolaylaştırır ama sürekli **veri toplar**. Bili
 
 3\. haftada mobil **işletim sistemlerini** tanımıştık: Android ve iOS. Burada ise **ekosisteme** bakıyoruz.
 
-**Uygulama ekosistemi**, bir mobil işletim sistemi etrafında oluşan cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetler bütünüdür. Android birden çok üreticinin cihazında çalışır ve temeli açık kaynaktır; iOS ise yalnızca tek üreticinin cihazında çalışır ve kapalı kaynaktır. Bu yüzden iki ekosistem açıklık ve denetim bakımından farklıdır.
+**Uygulama ekosistemi**, bir mobil işletim sistemi etrafında oluşan cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetler bütünüdür. Android birden çok üreticinin cihazında çalışır; açık kaynaklı temeli **AOSP**'dir. Ancak Google Play Hizmetleri ve bazı Google uygulamaları kapalı kaynaklıdır. iOS ise Apple tarafından geliştirilen ve yalnızca Apple cihazlarında çalışan kapalı kaynak bir işletim sistemidir. Bu yüzden iki ekosistem açıklık ve denetim bakımından farklıdır.
 
 ![Mobil ekosistemin parçaları arasındaki ilişkiler](gorseller/diagram-ekosistem.png){width=85%}
 
 ::: {.callout-warning}
 ## Uygulamaları resmî mağazadan yükleyin
 
-**Mağaza dışı uygulama kurulumu** (kırılmış/crackli ya da premium sürümü izinsiz açılmış uygulamalar) en yaygın zararlı yazılım kaynakları arasındadır. Resmî mağazalar da kusursuz değildir; ama en azından bir denetimden geçer ve kaldırılabilir.
+**Mağaza dışı uygulama kurulumu** (kırılmış/crackli ya da premium sürümü izinsiz açılmış uygulamalar) en yaygın zararlı yazılım kaynakları arasındadır. Resmî mağazalar da güvenlik garantisi vermez; denetimler riski azaltır ama tamamen ortadan kaldırmaz. Bu yüzden uygulamanın geliştiricisine, izinlerine, yorumlara ve güncelleme geçmişine de bakmak gerekir.
 :::
 
 # Uygulama İzinleri
@@ -101,7 +101,7 @@ Bulut depolamanın ne olduğunu ve temel olanaklarını 4. haftada gördük; bur
 **Riskleri:**
 
 - **Hesap ele geçirilirse** bütün cihazlardaki veriye erişilir.
-- **Yanlışlıkla silinen** bir dosya bütün cihazlardan silinir.
+- **Bir cihazda yanlışlıkla silinen** dosya, senkronize edilirse diğer cihazlara da yansıyabilir.
 - **Yedek yanlış hesapla eşitlenirse** veri karışır.
 - **Bulut sağlayıcısı** verinin bir kopyasını tutar.
 
@@ -112,7 +112,7 @@ Bulut depolamanın ne olduğunu ve temel olanaklarını 4. haftada gördük; bur
 ::: {.callout-warning}
 ## Senkronizasyon yedek değildir
 
-Senkronizasyon "aynı veriyi her yerde gösterme", yedekleme ise "verinin ayrı bir kopyasını saklama"dır. Yedekleme konusunda, **4. haftanın 3-2-1 kuralını hatırlayın.**
+Senkronizasyon "aynı veriyi her yerde gösterme", yedekleme ise "verinin ayrı bir kopyasını saklama"dır. Bazı hizmetler çöp kutusu veya sürüm geçmişi sunar; ancak bunlar bağımsız yedeğin yerini tutmaz. Yedekleme konusunda, **4. haftanın 3-2-1 kuralını hatırlayın.**
 :::
 
 ![Örnek görsel: iOS'ta hesap senkronizasyon ayarları: Mail, Kişiler, Takvimler, Notlar](gorseller/ekran-senkronizasyon-ayari.png){width=40%}
@@ -124,9 +124,9 @@ Senkronizasyon "aynı veriyi her yerde gösterme", yedekleme ise "verinin ayrı 
 - **Ekran kilidi kullanın:** parola, desen veya biyometrik. Basit desenler kolayca tahmin edilir.
 - **Otomatik güncellemeyi açın:** mobil işletim sistemleri düzenli güvenlik yaması yayınlar.
 - **Kayıp cihaz önlemini alın:** uzaktan bulma, kilitleme ve silme özelliklerini açın.
-- **Genel şarj noktalarına dikkat:** tanımadığınız USB bağlantılarından şarj etmeyin; kendi adaptörünüzü kullanın.
-- **Genel WiFi'da hassas işlem yapmayın** (5. hafta).
-- **Bluetooth'u kullanmadığınızda kapatın** (5. hafta).
+- **Genel şarj noktalarına dikkat:** Mümkünse kendi adaptörünüzü kullanın; tanımadığınız USB bağlantılarına güvenmeyin.
+- **Genel Wi-Fi'da dikkatli olun:** Bağlandığınız ağın gerçekliğini doğrulayın; hassas işlemleri HTTPS bağlantılı sitelerde yapın (5. hafta).
+- **Bluetooth:** Açık olması tek başına güvenlik açığı değildir; kullanmadığınızda kapatın ve tanımadığınız cihazlarla eşleşmeyin (5. hafta).
 - **Kayıtlı kablosuz ağları temizleyin:** tanımadığınız ağları silin.
 
 ::: {.callout-tip}
@@ -139,7 +139,7 @@ Bu yüzden telefonunuzda **ekran kilidi** ve **SIM kart PIN'i** açık olmalıd�
 
 # Giyilebilir Teknolojiler
 
-**Giyilebilir teknoloji**, vücutta taşınan ve genellikle sensörlerle veri toplayan cihazlardır: akıllı saat, bileklik, akıllı kulaklık, akıllı gözlük.
+**Giyilebilir teknoloji**, vücutta taşınan ve genellikle sensörlerle veri toplayan cihazlardır: akıllı saat, bileklik, akıllı kulaklık gibi.
 
 ![Giyilebilir cihazlarda sensör verisinin izlediği yol](gorseller/diagram-giyilebilir.png){width=75%}
 
@@ -158,6 +158,12 @@ Bu yüzden telefonunuzda **ekran kilidi** ve **SIM kart PIN'i** açık olmalıd�
 
 Bu veriler, tek başına önemsiz görünse de bir araya geldiklerinde **çok ayrıntılı bir sağlık ve davranış profili** oluşturur.
 
+::: {.callout-warning}
+## Ölçümler tıbbi teşhis değildir
+
+Akıllı saat ve bilekliklerin nabız, SpO2, uyku ve stres gibi ölçümleri her zaman tıbbi cihaz doğruluğunda değildir; farklı doğruluk düzeyleri vardır. Özellikle stres ve uyku evresi çoğunlukla dolaylı ölçümlerden elde edilen tahminlerdir; bu veriler tek başına tıbbi teşhis olarak değerlendirilmemelidir.
+:::
+
 ::: {#fig-giyilebilir layout-ncol=4}
 ![Akıllı saat](gorseller/foto-akilli-saat.jpg){width=90%}
 
@@ -170,7 +176,7 @@ Bu veriler, tek başına önemsiz görünse de bir araya geldiklerinde **çok ay
 Giyilebilir cihazlar: akıllı saat, bileklik, akıllı kulaklık ve akıllı gözlük.
 :::
 
-Bu yaygın örneklerin yanında **akıllı yüzük**, **beyin dalgası bandı (EEG)**, **akıllı kumaş** ve **robotik dış iskelet** gibi daha az bilinen cihazlar da var. **Cilt üstü sensörler / elektronik dövme** ve **akıllı kontakt lensle gözyaşından ölçüm** gibi çalışmalar ise hâlâ araştırma/prototip aşamasında. Bunların bir kısmı tüketici ürünü, bir kısmı hekim kontrolünde medikal cihaz; hepsinde aynı gizlilik soruları geçerli: hangi veri toplanıyor, kim görecek, ne kadar saklanıyor?
+En yaygın örnekler **akıllı saat ve bileklik**tir. **Akıllı gözlük, akıllı yüzük ve akıllı kumaş** alternatif örneklerdir. **Beyin dalgası bandı (EEG)**, **elektronik dövme (cilt üstü sensörler)** ve **akıllı kontakt lensle gözyaşından ölçüm** çoğunlukla araştırma/prototip aşamasındadır. **Robotik dış iskelet** ise harekette destek sağlayan farklı bir kullanım alanıdır. Bunların bir kısmı tüketici ürünü, bir kısmı tıbbi cihazdır; hepsinde aynı gizlilik soruları geçerlidir: hangi veri toplanıyor, kim görecek, ne kadar saklanıyor?
 
 ::: {#fig-giyilebilir-yeni layout-ncol=3}
 ![Akıllı yüzük](gorseller/foto-akilli-yuzuk.jpg){width=90%}
@@ -199,7 +205,7 @@ Sorulacak sorular:
 \item \textbf{Silmek isterseniz silinebiliyor mu?}
 \end{itemize}
 
-Bunu bir örnekle somutlaştıralım. \textbf{e-Nabız}'ın \textit{Güvenlik} ekranı, sağlık verilerinizi hangi hekimlerin görebileceğini seçmenize izin verir: hiç kimse, aile hekimi, muayene olduğunuz hekim, muayene olduğunuz hastanedeki tüm hekimler. “Diğer Seçenekler”de adınızın çağrı ekranlarında yıldızlanarak gösterilmesini isteyebilirsiniz; “İki Aşamalı Giriş”i de açabilirsiniz (10. hafta). Bu bir denge işidir: paylaşımı tamamen kapatmak güvenli görünür ama acil bir durumda hekimin sağlık geçmişinize erişememesine yol açar. Ekran görüntüsünde iki aşamalı giriş kapalıdır; açık olmalıdır.
+Bunu bir örnekle somutlaştıralım. \textbf{e-Nabız}'ın \textit{Güvenlik} ekranı, sağlık verilerinizi hangi hekimlerin görebileceğini seçmenize izin verir: hiç kimse, aile hekimi, muayene olduğunuz hekim, muayene olduğunuz hastanedeki tüm hekimler. “Diğer Seçenekler”de adınızın çağrı ekranlarında yıldızlanarak gösterilmesini isteyebilirsiniz; “İki Aşamalı Giriş”i de açabilirsiniz (10. hafta). Bu bir denge işidir: paylaşımı tamamen kapatmak mahremiyeti artırır; ancak acil bir durumda hekimin sağlık geçmişinize erişimini zorlaştırabilir. Paylaşım ayarları, mahremiyet ile sağlık hizmetinin gereksinimleri birlikte düşünülerek yapılmalıdır. Ekran görüntüsünde iki aşamalı giriş kapalıdır; açık olmalıdır.
 \end{minipage}\hfill
 \begin{minipage}[t]{0.37\linewidth}\vspace{0pt}\centering
 \includegraphics[width=0.88\linewidth]{gorseller/ekran-enabiz-paylasim.png}
@@ -236,7 +242,7 @@ IoT cihazları İnternet'e bağlanır ve sürekli veri toplar.
 
 ## Bulut tabanlı çalışma
 
-Bu cihazların çoğu **bulut tabanlı** çalışır: sensör verisi ev ağı ve İnternet üzerinden üreticinin bulut sunucusuna gider; uygulama bu veriyi oradan okur, siz de telefondan görürsünüz veya cihazı kumanda edersiniz. Evde sürekli açık bir sunucu gerekmez; ancak veri evden çıkar ve üreticinin ya da üçüncü tarafların erişimine açılır. Veri buluta doğru, kumanda komutu ise ters yönde gider.
+Bu cihazların bir kısmı **bulut tabanlı** çalışır: sensör verisi ev ağı ve İnternet üzerinden üreticinin bulut sunucusuna gider; uygulama bu veriyi oradan okur, siz de telefondan görürsünüz veya cihazı kumanda edersiniz. Bazı IoT cihazları ise yalnızca ev ağı içinde yerel olarak çalışabilir veya yerel bir kontrol merkezi kullanabilir. Bulut tabanlı sistemler uzaktan erişim kolaylığı sağlar; ancak İnternet bağlantısına ve hizmet sağlayıcısına bağımlılık oluşturur. Veri evden çıkar ve üreticinin ya da üçüncü tarafların erişimine açılır. Veri buluta doğru, kumanda komutu ise ters yönde gider.
 
 ![Bulut tabanlı IoT çalışma mimarisi](gorseller/diagram-iot-akis.png){width=85%}
 
@@ -249,29 +255,25 @@ Bu cihazların çoğu **bulut tabanlı** çalışır: sensör verisi ev ağı ve
 
 ## IoT riskleri
 
-::: {tbl-colwidths="[23,77]"}
-| Risk | Ne demek |
+::: {tbl-colwidths="[25,75]"}
+| Risk grubu | Örnekler |
 |:---|:---|
-| **Zayıf güvenlik** | Bu cihazlar genellikle varsayılan parolayla gelir; cihaz yazılımı düzenli güvenlik güncellemesi almaz |
-| **Sürekli veri** | Kullandığınız her cihaz veri toplar |
-| **Ses kaydı** | Sesli asistanlar bir uyandırma sözcüğünü bekler; kayıtlar buluta gidebilir |
-| **Kamera riski** | Yanlış yapılandırılan (varsayılan parola, açık port) kameralar **Shodan** gibi cihaz arama motorlarında listelenebilir; bu da dışarıdan izlenme riskini artırır |
-| **Ağa giriş kapısı** | Güvensiz bir cihaz, ev ağınıza giriş kapısı olabilir |
-| **Bulut bağımlılığı** | İnternet veya üreticinin bulutu kesilince uzaktan kontrol ve bildirimler durabilir |
-| **Bulut verisi ve mahremiyet** | Sensör verileri üreticinin bulutunda saklanır; üretici, üçüncü taraflar veya hesabı ele geçirenler erişebilir |
-| **Kötüye kullanım** | Ele geçirilen cihaz **zombi** hâline gelip **botnet**'e katılabilir; başka sistemlere saldırı veya kripto madenciliği için kullanılabilir. Cihaz yavaşlar, ısınır, elektrik tüketir (10. hafta) |
+| **Cihaz güvenliği** | Varsayılan parola; cihaz yazılımı güncelleme almaz; yanlış yapılandırılmış kameralar |
+| **Veri gizliliği** | Sürekli veri toplama; ses ve görüntü kayıtları; buluttaki verilere üretici veya üçüncü tarafların erişimi |
+| **Ağ güvenliği** | Zombi cihaz/botnet (başka sistemlere saldırı, sahte reklam, trafik aktarma, kripto madenciliği); ev ağına giriş kapısı |
+| **Hizmet bağımlılığı** | İnternet kesintisi; üretici bulutunun kapanması; uzaktan kontrol ve bildirimlerin durması |
 :::
 
 ::: {.callout-warning}
 ## Shodan ve açık cihazlar
 
-**Shodan**, İnternet'e açık cihazların servis bilgilerini tarayıp dizinleyen bir arama motorudur. Yanlış yapılandırılmış kameralar, yönlendiriciler ve yazıcılar bu tür dizinlerde görünebilir. Kendi cihazınızın dışarıdan görünüp görünmediğini kontrol etmek için kullanılabilir; **başkasının cihazına erişmeye çalışmak izinsiz erişimdir ve suçtur.**
+**Shodan**, İnternet'e açık cihazların servis bilgilerini tarayıp dizinleyen bir arama motorudur. Yanlış yapılandırılmış kameralar, yönlendiriciler ve yazıcılar bu tür dizinlerde görünebilir. Bir cihazın Shodan'da listelenmesi ele geçirildiği anlamına gelmez; ancak İnternet'e açık servisler yanlış yapılandırıldığında saldırganlar tarafından hedef alınabilir. Kendi cihazınızın dışarıdan görünüp görünmediğini kontrol etmek için kullanılabilir; **başkasının cihazına erişmeye çalışmak izinsiz erişimdir ve suçtur.**
 :::
 
 ::: {.callout-warning}
 ## Fabrika yazılımı her zaman güvenilir olmayabilir
 
-Bazı IoT cihazları fabrika çıkışında zararlı yazılımla veya cihaza gizlice erişim sağlayan bir yolla gelebilir. Örneğin 2023'te bazı Android TV kutularında zararlı yazılım bulundu; 2026'da ise üreticinin fabrika yazılımına gizlenmiş bir zararlı yazılım ağı ortaya çıkarıldı. Bu yazılımlar reklam sahtekârlığı yapmak, cihazı başkalarının İnternet bağlantısını kullanmasına açmak ve veri çalmak için kullanıldı. Kısacası cihaz, daha kutusundan çıktığı anda kötü niyetli birinin kontrolüne açık olabilir; risk yalnızca cihaz sonradan ele geçirilirse değil, yazılımı baştan güvenilmezse de ortaya çıkar.
+Bazı IoT cihazları fabrika çıkışında zararlı yazılımla veya cihaza gizlice erişim sağlayan bir yolla gelebilir. Örneğin 2023'te bazı Android TV kutularında zararlı yazılım bulundu; 2026'da ise üreticinin fabrika yazılımına gizlenmiş bir zararlı yazılım ağı ortaya çıkarıldı. Bu yazılımlar reklam sahtekârlığı yapmak, cihazı başkalarının İnternet bağlantısını kullanmasına açmak ve veri çalmak için kullanıldı. Kısacası cihaz, daha kutusundan çıktığı anda kötü niyetli birinin kontrolüne açık olabilir; risk yalnızca cihaz sonradan ele geçirilirse değil, yazılımı baştan güvenilmezse de ortaya çıkar. Bu yüzden üretici yazılımının güvenilirliği de cihaz güvenliğinin bir parçasıdır.
 :::
 
 ::: {.callout-tip}
@@ -291,17 +293,19 @@ Bu dönem boyunca teknolojiyi **kullanmayı** öğrendik. Son olarak **onunla na
 - **Ekran süresi:** Ne kadar zaman geçirdiğinizi bilin. Çoğu cihaz bunu ölçer.
 - **Bildirim yönetimi:** Her bildirim dikkatinizi böler. Gereksiz bildirimleri kapatın.
 - **Kontrol aralıkları:** Telefonu sürekli değil, belirli aralıklarla kontrol edin.
-- **Uyku:** Ekran ışığı ve gece kullanımı uyku kalitesini etkiler.
+- **Uyku:** Geç saatlerde ekran ışığı ve kullanımı, uyarıcı içerikler, bildirimler ve uyku saatini erteleme uyku düzenini etkileyebilir.
 - **Karşılaştırma tuzağı:** Sosyal medyada insanlar hayatlarının en iyi hâlini paylaşır; kendinizi başkalarının seçilmiş kareleriyle değil, kendi hedeflerinizle karşılaştırın.
 - **Çevrimdışı zaman:** Teknoloji dışında kalan zaman da planlanmalıdır.
 
-![Android'de Dijital Denge: ekran süresi, kilit açma ve bildirim sayıları (solda); haftalık kullanım grafiği ve uygulama süreleri (sağda)](gorseller/ekran-sure-raporu.png){width=85%}
+![Android'de Dijital Denge: ekran süresi, kilit açma ve bildirim sayıları (solda); haftalık kullanım grafiği ve uygulama süreleri (sağda)](gorseller/ekran-sure-raporu.png){width=62%}
 
 ::: {.callout-note}
 ## Teknoloji ne iyidir ne kötüdür
 
 Teknoloji kendi başına iyi ya da kötü değildir; **nasıl kullanıldığına** bağlıdır. Aynı araç bir kişi için öğrenme, bir başkası için zaman kaybı olabilir; işte tam da bu yüzden bu dersin amacı, teknolojiyi daha **bilinçli** kullanmanıza yardımcı olabilecek bir temel sunmaktı.
 :::
+
+**Kendinize sorun:** En çok kullandığınız uygulamada geçirdiğiniz zamanın ne kadarı bilinçli tercihiniz, ne kadarı bildirim ve otomatik içerik akışı yönlendirmesi?
 
 ```{=latex}
 \needspace{12\baselineskip}
@@ -322,7 +326,7 @@ Dijital uçurumun yanında teknoloji; çalışma, eğitim, mahremiyet, iletişim
 ::: {tbl-colwidths="[25,75]"}
 | Alan | Ne değişti? |
 |:---|:---|
-| **Çalışma hayatı** | Uzaktan çalışma yaygınlaştı; yeni beceriler öne çıktı |
+| **Çalışma hayatı** | Uzaktan çalışma yaygınlaştı; yapay zekâ bazı işleri dönüştürüyor |
 | **Eğitim** | Çevrimiçi kaynaklar arttı; dijital beceri gerekli oldu |
 | **Mahremiyet** | Daha çok veri toplanıyor; sınırı tartışılıyor |
 | **İletişim** | Hızlandı ama yanlış bilgi ve yankı odaları arttı |
@@ -330,7 +334,7 @@ Dijital uçurumun yanında teknoloji; çalışma, eğitim, mahremiyet, iletişim
 | **Otomasyon** | Rutin işler makineye geçiyor; yeni beceriler gerekiyor |
 :::
 
-Bu etkilerin hepsi aynı anda hem olumlu hem olumsuz yön içerir. Çevrimiçi kaynaklar bilgiye erişimi kolaylaştırırken dijital becerisi olmayanları geride bırakabilir; otomasyon rutin işleri hafifletirken bazı meslekleri dönüşüme zorlayabilir.
+Bu etkilerin hepsi aynı anda hem olumlu hem olumsuz yön içerir. **Yapay zekâ** bazı işleri dönüştürürken yeni beceriler de doğurur. Sosyal medyada **algoritmalar** benzer içerikleri öne çıkarınca **yankı odası** oluşur ve farklı görüşlere erişim azalabilir. Dijital uçurum yalnızca cihaz ve İnternet erişimi değildir; aynı çevrimiçi derse erişen iki öğrenci, dijital becerileri farklı olduğu için farklı sonuçlar elde edebilir. Çevrimiçi kaynaklar bilgiye erişimi kolaylaştırırken dijital becerisi olmayanları geride bırakabilir; otomasyon rutin işleri hafifletirken bazı meslekleri dönüşüme zorlayabilir.
 
 # Uygulama: Kendi Dijital Dengenizi Değerlendirin
 
@@ -349,14 +353,14 @@ Bu uygulama notla değerlendirilmez. Amacı, dönem boyunca öğrendiklerinizi k
 
 # Özet
 
-- **Mobil ekosistem**; uygulama mağazası, geliştiriciler ve hizmetlerden oluşur; uygulamalar resmî mağazadan yüklenmelidir.
+- **Mobil ekosistem**; cihaz üreticileri, uygulama mağazası, geliştiriciler ve hizmetlerden oluşur. Android'in temeli AOSP açık kaynaktır; Google'ın bazı hizmet ve uygulamaları kapalı kaynaktır. Resmî mağazalar riski azaltır ama güvenlik garantisi vermez.
 - **Uygulama izinleri** gerekli, orantılı ve zaman bakımından değerlendirilmelidir.
-- **Senkronizasyon** kolaylık sağlar ama **yedek değildir**; hesap ele geçirilirse bütün cihazlar risk altındadır.
-- **Mobil güvenlik** için ekran kilidi, güncelleme, kayıp cihaz önlemleri ve genel şarj noktalarından kaçınma gerekir.
-- **Giyilebilir cihazlar** hareket, nabız, uyku ve konum verisi toplar; **sağlık verisi özel nitelikli** kişisel veridir.
-- **Nesnelerin İnterneti** kolaylık sağlar ama varsayılan parola, güncelleme almayan cihaz yazılımı, bulut bağımlılığı ve veri mahremiyeti riski taşır.
-- **Dijital iyi olma hali**, teknolojiyle dengeli bir ilişki kurmayı gerektirir.
-- **Toplumsal etkiler** — dijital uçurum, çalışma hayatı, mahremiyet — hem olumlu hem olumsuz yönler içerir.
+- **Senkronizasyon** kolaylık sağlar ama **yedek değildir**; silme diğer cihazlara yansıyabilir, çöp kutusu veya sürüm geçmişi bağımsız yedeğin yerini tutmaz.
+- **Mobil güvenlik** için ekran kilidi, güncelleme, kayıp cihaz önlemleri ve genel ağlarda dikkat gerekir.
+- **Giyilebilir cihazlar** hareket, nabız, uyku ve konum verisi toplar; ölçümleri tıbbi teşhis değildir ve **sağlık verisi özel nitelikli** kişisel veridir.
+- **Nesnelerin İnterneti** kolaylık sağlar; cihaz güvenliği, veri gizliliği, ağ güvenliği (botnet) ve hizmet bağımlılığı riski taşır.
+- **Dijital iyi olma hali**, ekran süresi, bildirimler ve uyku düzeni gibi konularda dengeli bir ilişki kurmayı gerektirir.
+- **Toplumsal etkiler** — dijital uçurum, yapay zekâ ve çalışma hayatı, algoritmalar ve fırsat eşitsizliği — hem olumlu hem olumsuz yönler içerir.
 
 # Kendini Sınama Soruları
 
@@ -364,10 +368,10 @@ Bu uygulama notla değerlendirilmez. Amacı, dönem boyunca öğrendiklerinizi k
 2. Bir uygulama izni isterken sorulacak üç soru nedir?
 3. Senkronizasyonun yedeklemeden farkı nedir?
 4. Kayıp bir telefonda alınacak iki önlem nedir?
-5. Giyilebilir cihazlar hangi tür verileri toplar? Üç örnek verin.
+5. Giyilebilir cihazlar hangi tür verileri toplar? Bu ölçümler neden kesin tıbbi teşhis olarak değerlendirilmemelidir?
 6. Sağlık verisi neden özel nitelikli kişisel veri sayılır?
-7. Akıllı ev cihazları için üç güvenlik kuralı yazın.
-8. Teknolojinin toplumsal etkilerine üç örnek verin (birer olumlu/olumsuz yönüyle).
+7. Akıllı ev cihazları için üç güvenlik kuralı yazın. Bulut tabanlı bir IoT cihazında İnternet veya üretici hizmeti kesilirse ne gibi sonuçlar ortaya çıkabilir?
+8. Yapay zekâ, algoritmalar ve teknolojiye erişim açısından toplumsal etkilere birer örnek verin.
 
 ```{=latex}
 % Kaynaklar başlığı sayfa sonunda tek başına kalmasın (AGENTS §6 düzen kuralı).
@@ -380,13 +384,13 @@ Bu uygulama notla değerlendirilmez. Amacı, dönem boyunca öğrendiklerinizi k
 \small
 ```
 
-- **Kişisel Verileri Koruma Kurumu (KVKK)** — özel nitelikli veriler ve sağlık verisi. (kvkk.gov.tr)
-- **USOM** — mobil cihaz ve IoT güvenliği uyarıları. (usom.gov.tr)
-- **BTK** — İnternet'in bilinçli kullanımı ve dijital denge. (btk.gov.tr)
-- **Avrupa Birliği DigComp çerçevesi** — dijital iyi olma hali ve güvenlik alanı. (joint-research-centre.ec.europa.eu)
-- **Google Threat Intelligence Group** — fabrika yazılımına gömülü zararlı yazılım ağı (2026). (cloud.google.com)
-- **Electronic Frontier Foundation (EFF)** — Android TV kutularında fabrika yazılımıyla gelen zararlı yazılım (2023). (eff.org)
-- **Microsoft Security Blog** — IoT cihazlarını hedefleyen kripto madenciliği kampanyası (2023). (microsoft.com)
+- **Kişisel Verileri Koruma Kurumu (KVKK)** — özel nitelikli veriler ve sağlık verisi. [Özel Nitelikli Kişisel Verilerin İşlenmesine İlişkin Rehber](https://kvkk.gov.tr/Icerik/8184/Ozel-Nitelikli-Kisisel-Verilerin-Islenmesine-Iliskin-Rehber)
+- **USOM** — mobil cihaz ve IoT güvenliği uyarıları. [usom.gov.tr](https://www.usom.gov.tr/)
+- **BTK** — İnternet'in bilinçli kullanımı ve dijital denge. [btk.gov.tr](https://www.btk.gov.tr/)
+- **Avrupa Birliği DigComp çerçevesi** — dijital iyi olma hali ve güvenlik alanı. [DigComp](https://joint-research-centre.ec.europa.eu/scientific-activities/key-competences-lifelong-learning/digital-competence-framework-digcomp_en)
+- **Google Threat Intelligence Group** — fabrika yazılımına gömülü zararlı yazılım ağı (2026). [Google Cloud Blog (2026)](https://cloud.google.com/blog/topics/threat-intelligence/shutting-the-door-on-the-xcpe-botnet)
+- **Electronic Frontier Foundation (EFF)** — Android TV kutularında fabrika yazılımıyla gelen zararlı yazılım (2023). [Android TV Boxes Sold on Amazon Come Pre-Loaded with Malware](https://www.eff.org/deeplinks/2023/05/android-tv-boxes-sold-amazon-come-pre-loaded-malware)
+- **Microsoft Security Blog** — IoT cihazlarını hedefleyen kripto madenciliği kampanyası (2023). [IoT devices and Linux-based systems targeted by OpenSSH trojan campaign](https://www.microsoft.com/en-us/security/blog/2023/06/22/iot-devices-and-linux-based-systems-targeted-by-openssh-trojan-campaign/)
 
 ```{=latex}
 \begin{sloppypar}
