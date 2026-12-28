@@ -22,11 +22,9 @@ format:
 
 # Mobil Ekosistem
 
-## Nereden Geliyoruz?
+## Mobil Cihazlar
 
-3\. haftada mobil **işletim sistemlerini** tanıdık. Geçen hafta üretici yapay zekâ araçlarını, çıktıları doğrulamayı ve dürüstlüğü konuştuk.
-
-Bu hafta mobil cihazları **cihaz ve veri olarak** ele alıyoruz.
+Mobil cihaz, taşınabilir ve genellikle dokunmatik arayüzlü bilgisayardır: telefon, tablet, akıllı saat.
 
 ![](gorseller/foto-tablet.jpg){width=34%} ![](gorseller/foto-katlanabilir-telefon.jpg){width=34%}
 
@@ -341,6 +339,6 @@ Notla değerlendirilmez.
 
 Bu dersin amacı yalnızca araçları öğretmek değildi.
 
-**Teknolojiyi sorgulayan, bilinçli ve sorumlu bir kullanıcı** olmanızı sağlamaktı.
+**Teknolojiyi sorgulayan, bilinçli ve sorumlu bir kullanıcı** olmanız için elimizden geleni yapmaktı.
 
 Bu bakışı koruyun.
